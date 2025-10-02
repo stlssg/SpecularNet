@@ -1,0 +1,26 @@
+<annotation>
+	<folder>depositfiles.com</folder>
+	<filename>shot.png</filename>
+	<path>/Users/zhangyifan/Downloads/alexa-screenshots/depositfiles.com/shot.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1080</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>button</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>678</xmin>
+			<ymin>304</ymin>
+			<xmax>736</xmax>
+			<ymax>330</ymax>
+		</bndbox>
+	</object>
+</annotation>

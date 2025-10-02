@@ -1,0 +1,93 @@
+<html lang="en" style="height: auto;"><head>
+    <meta charset="utf-8">    <title>Sign In</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sign in to start your session">
+
+    <link href="https://1.bp.blogspot.com/-hRCEdWnDkBs/W195vH9lzcI/AAAAAAAACXU/32PCNF7okTsXCS3p1unMirCljDBXxkIagCLcBGAs/s1600/PicsArt_07-31-02.15.00%255B1%255D.jpg" type="image/x-icon" rel="icon"><link href="https://1.bp.blogspot.com/-hRCEdWnDkBs/W195vH9lzcI/AAAAAAAACXU/32PCNF7okTsXCS3p1unMirCljDBXxkIagCLcBGAs/s1600/PicsArt_07-31-02.15.00%255B1%255D.jpg" type="image/x-icon" rel="shortcut icon">
+    <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,300italic,400italic,600italic" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cuturl.in/build/css/dashboard.min.css?ver=5.3.0">
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script type="text/javascript" async="" src="https://www.gstatic.com/recaptcha/releases/MuIyr8Ej74CrXhJDQy37RPBe/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-rxGZvg8Gdn3mgkwZjiW/lYDbAOnTpSluTNQ2InCrzanOoXT6H/CMKNjLfpfo7x0s"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-102541512-3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-102541512-3');
+</script>
+
+</head><body class="login-page" style="height: auto;"><center>
+<iframe scrolling="no" frameborder="0" src="//mellowads.com/view/E48D00A45F8D" style="overflow:hidden;width:300px;height:250px;"></iframe>
+</center>
+    
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="//oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+    <script src="//oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+
+
+<div class="login-box">
+    <div class="login-logo">
+        <a href="/"><img src="https://4.bp.blogspot.com/-jgpME1trITU/W195Cj-ZjNI/AAAAAAAACXM/dw3TC5nG3CwoeLMq1jZoN8U2qWftpRfmACLcBGAs/s1600/PicsArt_07-31-02.14.55%255B1%255D.jpg" alt="CutUrl.In"></a>
+    </div>
+    <!-- /.login-logo -->
+    <div class="login-box-body">
+        
+        
+<p class="login-box-msg">Sign in to start your session</p>
+
+<form method="post" accept-charset="utf-8" id="signin-form" action="/auth/signin"><div style="display:none;"><input type="hidden" name="_method" value="POST"><input type="hidden" name="_csrfToken" autocomplete="off" value="4370f20a60157a9d77e73ab97fb957c234e3e9fa3399babe7cd09736da20ee2f64cd450230a59817f4b48f1897ec7c164dff2adc4eac3bd9654883859017335e"></div>
+<div class="form-group text  required"><input type="text" name="username" placeholder="Username or email address" class="form-control" required="required" maxlength="150" id="username" value=""></div>
+<div class="form-group password  required"><input type="password" name="password" placeholder="Password" class="form-control" required="required" id="password" value=""></div>
+
+<button class="btn btn-primary btn-block btn-flat btn-captcha" id="invisibleCaptchaSignin" type="submit">Sign In</button>
+<div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="bef2321b67d7f69efcf02d51817852b4dcbfda26%3A"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value="adcopy_challenge%7Cadcopy_response%7Ccoinhive-captcha-token%7Cg-recaptcha-response"></div></form>
+<div class="social-auth-links text-center">
+    <p>- OR -</p>
+
+            <form name="post_640bf29996768165473026" style="display:none;" method="post" action="/social-auth/login/facebook"><input type="hidden" name="_method" value="POST"><input type="hidden" name="_csrfToken" autocomplete="off" value="4370f20a60157a9d77e73ab97fb957c234e3e9fa3399babe7cd09736da20ee2f64cd450230a59817f4b48f1897ec7c164dff2adc4eac3bd9654883859017335e"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="624151d662f73abcdfc269e9eb1ffe1c6a205a3f%3A"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><a href="#" class="btn btn-block btn-social btn-facebook" style="margin-bottom: 5px;" onclick="document.post_640bf29996768165473026.submit(); event.returnValue = false; return false;"><i class="fa fa-facebook"></i> Sign in with Facebook</a>    
+    
+    </div>
+
+<a href="/auth/forgot-password">I forgot my password</a>
+<br>
+    <a href="/auth/signup" class="text-center">Register a new membership</a>
+
+
+    </div>
+    <!-- /.login-box-body -->
+</div>
+<!-- /.login-box -->
+
+<footer>
+    <div class="container text-center">
+            </div>
+</footer>
+
+<script type="text/javascript">
+  /* <![CDATA[ */
+  var app_vars = {"base_url":"https:\/\/cuturl.in\/","language":"en_US","copy":"Copy","copied":"Copied!","user_id":null,"home_shortening_register":"no","enable_captcha":"yes","captcha_type":"recaptcha","reCAPTCHA_site_key":"6LddXmcUAAAAALURnKRz1Yozf2zgchGwWfX4t3O_","invisible_reCAPTCHA_site_key":"","solvemedia_challenge_key":"","coinhive_site_key":"","coinhive_hashes":"1024","captcha_short_anonymous":"0","captcha_shortlink":"yes","captcha_signin":"no","captcha_signup":"yes","captcha_forgot_password":"yes","captcha_contact":"yes","counter_value":"15","counter_start":"DOMContentLoaded","get_link":"Get Link","getting_link":"Getting link...","skip_ad":"Skip Ad","force_disable_adblock":"1","please_disable_adblock":"Please disable Adblock to proceed to the destination page.","cookie_notification_bar":false,"cookie_message":"This website uses cookies to ensure you get the best experience on our website. <a href='https:\/\/cuturl.in\/pages\/privacy' target='_blank'><b>Learn more<\/b><\/a>","cookie_button":"Got it!"};
+  /* ]]> */
+</script>
+
+<script src="https://cuturl.in/js/ads.js"></script><div id="test-block" style="display: none;"></div><script src="https://cuturl.in/build/js/dashboard.min.js?ver=5.3.0"></script>
+    <script src="https://www.google.com/recaptcha/api.js?onload=onloadRecaptchaCallback&amp;render=explicit" async="" defer=""></script>
+
+
+
+
+<script>
+  var url_href = window.location.href;
+  if (url_href.substr(-1) === '#') {
+    history.pushState('', document.title, url_href.substr(0, url_href.length - 1));
+  }
+</script>
+
+
+
+</body></html>

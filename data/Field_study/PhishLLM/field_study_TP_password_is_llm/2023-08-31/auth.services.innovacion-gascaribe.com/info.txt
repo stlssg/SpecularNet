@@ -1,0 +1,1 @@
+https://auth.services.innovacion-gascaribe.com/auth/realms/innovacion/protocol/openid-connect/auth?approval_prompt=force&client_id=ventas&redirect_uri=https%3A%2F%2Fpreview-ventas-439.cl.innovacion-gascaribe.com%2Foauth2%2Fcallback&response_type=code&scope=openid+email&state=f05c536b90032ae5a0332ca960ab874d%3A%2F

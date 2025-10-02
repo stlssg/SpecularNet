@@ -1,0 +1,26 @@
+<annotation>
+	<folder>jid.jorudan.co.jp</folder>
+	<filename>shot.png</filename>
+	<path>/Users/zhangyifan/Downloads/alexa-screenshots/jid.jorudan.co.jp/shot.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1080</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>button</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>551</xmin>
+			<ymin>589</ymin>
+			<xmax>854</xmax>
+			<ymax>652</ymax>
+		</bndbox>
+	</object>
+</annotation>

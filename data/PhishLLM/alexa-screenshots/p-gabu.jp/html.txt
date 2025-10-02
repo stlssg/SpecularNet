@@ -1,0 +1,1025 @@
+<html><head lang="ja" prefix="og: https://ogp.me/ns# fb: https://ogp.me/ns/fb# article: https://ogp.me/ns/article#">
+
+<meta charset="UTF-8">
+<!-- judge noindex meta tag -->
+<meta http-equiv="Content-Style-Type" content="text/css">
+<meta http-equiv="Content-Script-Type" content="text/javascript">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta content="86400" http-equiv="Expires">
+
+
+	<title>ログイン | 777パチガブ</title>
+
+
+<meta name="format-detection" content="telephone=no,email=no">
+
+
+<link rel="shortcut icon" href="https://img.p-gabu.jp/assets/22082501/pc/seven/img/favicon.ico">
+<link rel="apple-touch-icon" href="https://img.p-gabu.jp/assets/22082501/pc/seven/img/touchicon_7go.png">
+
+
+            <link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/reset.css">
+        <link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/reset_7go.css" media="screen,print">
+	<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/style_7go.css" media="screen,print">
+		
+
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/style_modify_csol_7go.css" media="screen,print">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/common/css/wysiwyg.css" media="screen,print">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/modal_areapush.css" media="screen,print">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/slick.css">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/slick-theme.css">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/remodal.css">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/remodal-default-theme.css">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/renewal/style.css">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/style_print.css" media="print">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/serial_toast.css" media="screen,print">
+<link type="text/css" rel="stylesheet" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/localrule.css">
+<!-- polymorphic cache -->
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-905BY33ENN&amp;l=dataLayer&amp;cx=c"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" src="https://img.polymorphicads.jp/api/polyFootprint.js?rd=1662635492021"></script><script type="text/javascript" async="" charset="utf-8" src="https://d-track.send.microad.jp/js/blade_track_jp.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KCZK3H8"></script><script type="text/javascript" src="https://img.polymorphicads.jp/api/polyAds.js"></script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KCZK3H8');</script>
+<!-- End Google Tag Manager -->
+<!--[if lt IE 10]>
+<link rel="stylesheet" type="text/css" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/style_IE9.css">
+<![endif]-->
+<!--[if lt IE 9]>
+<script src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/dist/html5shiv-printshiv.min.js"></script>
+<link rel="stylesheet" type="text/css" href="https://img.p-gabu.jp/assets/22082501/pc/seven/css/style_IE8.css">
+<![endif]-->
+
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script src="https://img.p-gabu.jp/assets/22082501/pc/gw/js/sbi_kuchikomi.js"></script>
+<script src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/remodal.js" type="text/javascript"></script>
+
+
+
+<link href="https://ad.poly.admatrix.jp/polyAd.css?v=dH36y9VB" rel="stylesheet" type="text/css"></head>
+<body class="body-pc">
+	<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KCZK3H8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->	
+
+<div id="HeaderGroup" class="active">
+    <header id="newHeader">
+        <div class="headerInner">
+            <div id="logoArea">
+                <a href="https://p-gabu.jp">
+                    <span class="dispTag1">
+                        <img id="header_pachigabu_logo" src="https://img.p-gabu.jp/assets/22082501/pc/gw/img/logo.png" alt="パチンコ・パチスロまるかじり　777パチガブ">
+                    </span>
+                </a>
+            </div>
+
+            <div class="headerInnerCenter">
+                <div id="searchTypeSelects">
+                    <div class="headerKeywordSearch">
+                        <div class="gadgetSearchKeyword">
+                            <div class="searchTypeSelects">
+                                <div class="searchType">
+                                    <input type="radio" name="search_type" id="headermachineSearch" value="machine" onchange="toggleHeaderSearch('Machine');" checked="">
+                                    <label for="headermachineSearch">機種検索</label>
+                                </div>                                
+                                <div class="searchType">
+                                    <input type="radio" name="search_type" id="headerhallSearch" value="hall" onchange="toggleHeaderSearch('Hall');">
+                                    <label for="headerhallSearch">ホール検索</label>
+                                </div>
+                                <div class="searchType">
+                                    <input type="radio" name="search_type" id="headercontentsSearch" value="contents" onchange="toggleHeaderSearch('Contents'); ">
+                                    <label for="headercontentsSearch">コンテンツ検索</label>
+                                </div>
+                            </div>
+
+                            <div id="headerHallForm" class="headerForm  isHide">
+                                <form action="https://p-gabu.jp/hall/search" method="get" name="hall_search" accept-charset="utf-8">                                <input id="headerhallKeyword" type="text" class="iptTxt headerKeyword" placeholder="ホール名または地域名入力" maxlength="50" name="hall_keyword" value="">                                <input id="where_search_place" name="where_search_place" value="header" type="hidden">                                <input id="hallSubmit" type="image" src="https://img.p-gabu.jp/assets/22082501/pc/seven/img/hall/btn_search.png" class="btn btn-submit" name="hs" value="検索">                                </form>                            </div>
+                            <div id="headerMachineForm" class="headerForm ">
+                                <form action="https://p-gabu.jp/guideworks/machine" method="get" class="header-form" accept-charset="utf-8">                                <input id="header_machine_keyword" type="text" class="iptTxt headerKeyword" placeholder="機種名入力" data-nps="a" data-category-id="machine_category" autocomplete="off" maxlength="50" name="machine_keyword" value="">                                <input id="machineSubmit" type="image" src="https://img.p-gabu.jp/assets/22082501/pc/seven/img/hall/btn_search.png" class="btn btn-submit" name="header_submit" value="検索">                                <input id="form_machine_type" name="machine_type" value="0" type="hidden">                                <input id="machine_category" name="machine_category" value="key_machine" type="hidden">                                <div class="suggest-area" style="display: none;"></div><div class="np-item-suggest" style="display: none;"></div></form>                            </div>
+                            <div id="headerContentsForm" class="headerForm  isHide">
+                                <form action="https://p-gabu.jp/guideworks/contents" method="get" class="header-form" id="header_content_form" accept-charset="utf-8">                                <input id="header_content_keyword" type="text" class="iptTxt headerKeyword" placeholder="キーワードを入力" maxlength="50" name="contents_keyword" value="">                                <input id="contents_submit" type="image" src="https://img.p-gabu.jp/assets/22082501/pc/seven/img/hall/btn_search.png" class="btn btn-submit" name="header_submit" value="検索">                                <input name="machine_type" value="0" type="hidden" id="form_machine_type">                                <input name="s15" value="all_check" type="hidden" id="form_s15">                                </form>                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="header-banner" style="float:right">
+<!-- polymorphic tag -->
+<div id="poly-m-c3f840cccdc3548ea19402a8ddda4bc2" style="margin:0;padding:0;border:none;width:0;height:0;"></div><div id="c3f840cccdc3548ea19402a8ddda4bc2" class="polyAdTargetElem" style="width: 468px; height: auto; margin: 0px auto; padding: 0px; border: none; position: relative;"><div id="poly-block-c3f840cccdc3548ea19402a8ddda4bc2" class="polyAd-block" style="margin: 0px auto; padding: 0px; overflow: hidden; opacity: 1; zoom: 1; border: none; position: relative; width: 468px; height: 60px;"><a href="https://ad.poly.admatrix.jp/api/measure/click?transactionId=fed5e45fe4cb5ed9c4f46708ce6ccac1%3A202209082011&amp;adId=13594&amp;pos=0&amp;selfAd=1" id="polyAnchor-c3f840cccdc3548ea19402a8ddda4bc2" class="polyAnchor" target="_blank" rel="noopener" style="display: block; margin: 0 auto; padding: 0; width:468px; height:60px; border:none;"><img src="https://img.polymorphicads.jp/creative/selfad/a5b9bb9303f91f0a/4e865eb66404c404/d8a425f0b95de85a.jpg" class="polyImage" style="display: block; margin: 0 auto; padding: 0; width:468px; height:60px; border:none;"></a></div><img width="1" height="1" src="https://ad.poly.admatrix.jp/api/measure/position?wh=1080&amp;ww=1920&amp;eh=60&amp;ew=468&amp;ot=20&amp;ol=1125&amp;ph=1469&amp;pw=1905&amp;untId=c3f840cccdc3548ea19402a8ddda4bc2&amp;fm=0&amp;sf=0" style="display: none;"></div><script src="https://ad.poly.admatrix.jp/api/polyAdsLoader.js?adUnitId=c3f840cccdc3548ea19402a8ddda4bc2&amp;p=%7B%22testMode%22%3Afalse%2C%22safeFrame%22%3Afalse%7D" async="" used="1"></script>            </div>
+        </div>
+    </header>
+
+    <nav id="newNavigation" role="navigation">
+        <ul class="gnav">
+            <li><span class="dispTag"><a href="https://p-gabu.jp/hall/list">ホール情報</a></span></li>
+            <li><span class="dispTag"><div>パチンコ<br>パチスロ</div></span>
+                <ul>
+                    <li><a href="https://p-gabu.jp/guideworks/machinecontents">機種情報トップ</a></li>
+                    <li><a href="https://p-gabu.jp/guideworks/newmachinecalendar">新台導入カレンダー</a></li>
+                    <li><a href="https://p-gabu.jp/guideworks/ranking/machine">人気機種ランキング</a></li>
+                    <li><a href="https://p-gabu.jp/guideworks/resetmorning">朝一・リセット</a></li>
+                    <li><a href="https://p-gabu.jp/guideworks/analysis#Ceiling">天井・ゾーン</a></li>
+                    <li><a href="https://p-gabu.jp/guideworks/analysis#Border">ボーダー</a></li>
+                </ul>
+            </li>
+            <li><span class="dispTag"><a href="https://p-gabu.jp/guideworks/video">動画</a></span></li>
+            <li class="over"><span class="dispTag"><div>エンタメ</div></span>
+                <ul>
+                    <li><a href="https://p-gabu.jp/playlist">サウンド</a></li>
+                    <li><a href="https://p-gabu.jp/guideworks/comic">コミック</a></li>
+                    <li><a href="https://p-gabu.jp/guideworks/blogindex">ブログ</a></li>
+                    <li><a href="https://p-gabu.jp/guideworks/feature/10">取材レポート</a></li>
+                </ul>
+            </li>
+            <li><span class="dispTag"><a href="https://p-gabu.jp/sc/592/monogatariseries-project/index.html" target="_blank" rel="noopener noreferrer">製品コンテンツ</a></span></li>
+            <li><span class="dispTag"><div>777CON-PASS<br>カチナビ</div></span>
+                <ul>
+                    <li><a href="https://www.777con-pass.net/" target="_blank" rel="noopener noreferrer">777CON-PASS</a></li>
+                    <li><a href="https://kachinavi.p-gabu.jp/playinfo/landing">カチナビ</a></li>
+                </ul>
+            </li>
+            <li><span class="dispTag"><a href="https://p-gabu.jp/areapushplus">ホール新着<span class="number centering"></span></a></span></li>
+            <li><span class="dispTag"><a href="https://p-gabu.jp/guideworks">ガイド<br>ステーション</a></span></li>
+            <li class="list"><p><a href="#modal">一覧</a></p></li>
+        </ul>
+    </nav>
+</div>
+
+
+	<div id="wrapper">
+
+
+
+<div id="breadcrumbs"><ul class="topic-path"><li itemscope="itemscope"><a href="https://p-gabu.jp">パチスロ・パチンコ情報サイト</a><span>&gt;</span></li><li itemscope="itemscope" class="active">ログイン</li></ul></div><div id="contents" class="column-2 ">
+<script type="text/javascript">
+    $(function() {
+			$('#login, #user_select_login').click(function() {
+				if(form_check()){
+					$('#login').prop("disabled", true);
+					var auto_login = 0;
+					if($("#auto_login:checked").val()) {
+						auto_login = 1;
+					}
+					if($('#user0').length){
+						var user_seq = $('input[name=user_seq]:checked').val();
+					}else{
+						user_seq = '';
+					}
+					if($('#user_selected_flg').length){
+						var user_selected_flg = $("#user_selected_flg:checked").val();
+					}else{
+						user_selected_flg = '';
+					}
+					var params = {
+						 id:$('input[name=email]').val(),
+						 user_seq:user_seq,
+						 user_selected_flg:user_selected_flg,
+						 password:$('input[name=password]').val(),
+						 auto_login:auto_login,
+						 chktkn:$('#chktkn').val() };
+					$.ajax({
+						url: '/api/next/login.json',
+						type: 'POST',
+						data: params,
+						dataType: 'json',
+						success: function(json) {
+							$('#login').prop("disabled", false);
+							if(json.status == '200'){
+								if(json.member.status == 1)
+								{
+									$('#redirect_url').val(json.member.url);
+									location.href = $('#redirect_url').val();
+								}else if(json.member.status == 2){
+									location.href ="/register";
+								}else if(json.member.status == 8){
+									modalOpenID('#modal-window.modal-select-user');
+									$('#chktkn').val(json.chktkn);
+									$("#member_list").empty();
+									$.each(json.member.user_info, function(i, value) {
+										//radioをset	
+										if(i == 0){
+											var radio = '<td><input name="user_seq" id="user'+ i +'" type="radio" value="' + value.select_user_seq + '" checked="checked"></td>';
+										}else{
+											var radio = '<td><input name="user_seq" id="user'+ i +'" type="radio" value="' + value.select_user_seq + '"></td>';
+										}	
+										//プロフィールをセット
+										if(value.myimg_path != ''){
+											var myimg = '<td><label for="user'+ i +'"><span class="img-box"><img id="preview" src="' + value.myimg_path + '" max-width="40" height="60" alt=' + value.user_nickname + ' /></span></label></td>';
+										}else{
+											var myimg = '<td><label for="user'+ i +'"><span class="img-box"><img id="preview" src="https://img.p-gabu.jp/assets/22082501/pc/seven/img/no_image_profile.png" max-width="40" max-height="60" alt="' + value.user_nickname + '" /></span></label></td>';
+										}
+									
+										var select_user_form = ''+
+															'<tr>'+
+															radio +
+															myimg +
+															'<td><label for="user'+ i +'">' + value.user_nickname + '#' + value.user_hash + '</label></td>'+
+															'</tr>';
+										$("#member_list").append(select_user_form);			
+									})
+									$("#member_list").append(user_selected_flg);
+								}else if(json.member.status == 9){
+									$('#chktkn').val(json.chktkn);
+									$('.form-errors').removeClass("is-hide");
+									$('.form-errors').addClass("is-show");
+									$('#error').addClass("is-error");
+									$('#error').text('通信が正常に行われませんでした。しばらく時間が経ってから再度お試しください。');
+								}
+							}else if(json.status == '401' | json.status == '404'){
+								$('#login_error').addClass("is-error");
+								$('#chktkn').val(json.chktkn);
+							}else{
+								$('#chktkn').val(json.chktkn);
+								$('.form-errors').removeClass("is-hide");
+								$('.form-errors').addClass("is-show");
+								$('#error').addClass("is-error");
+								$('#error').text('ページ遷移が正常に行われませんでした。再読込み後にお試しください。');
+								$('#login_error').removeClass("is-error");
+							}
+						},
+						error: function(XMLHttpRequest, textStatus, errorThrown) {
+							$('#login').prop("disabled", false);
+						},
+						complete: function() {
+
+						}
+					});
+				}
+			});
+			$('#modal-bg').click(function() {
+				$("#member_list").empty();
+			});
+			function form_check(){
+				var input_error = true;
+				if($('#email').val().length < 1){
+					$('.form-errors').removeClass("is-hide");
+					$('.form-errors').addClass("is-show");
+					$('#email_error').removeClass("is-hide");
+					$('#email_error').addClass("is-show");
+					input_error = false;
+				}else{
+					$('#email_error').removeClass("is-show");
+					$('#email_error').addClass("is-hide");
+				} 
+				if($('#password').val().length < 1){
+					$('#password_error').removeClass("is-hide");
+					$('#password_error').addClass("is-show");
+					input_error = false;
+				}else{
+						$('#password_error').removeClass("is-show");
+						$('#password_error').addClass("is-hide");
+				}
+				if(input_error == false)
+				{
+					$('.form-errors').removeClass("is-hide");
+					$('.form-errors').addClass("is-show");
+					$('#error').text("入力内容に誤りがあります。");
+					$('#login_error').removeClass("is-error");
+					
+				}else{
+					$('.form-errors').removeClass("is-show");
+					$('.form-errors').addClass("is-hide");
+				}
+				return input_error
+			}
+	  });
+</script>
+	<div class="col contents-login">
+		<section class="gadget-module">
+			<header class="gadget-head">
+				<h1 class="head-main"><span class="icn-login">ログイン</span></h1>
+			</header>
+			<div class="form-errors is-hide">
+				<dl>
+					<dt id="error"></dt>
+					<dd id="email_error" is-hide="">・ログインIDが入力されていません。</dd>
+					<dd id="password_error" is-hide="">・パスワードが入力されていません。</dd>
+				</dl>
+			</div>
+			
+			<div class="form-lead">
+				<p>会員登録を済ませていない方は、<a href="https://p-gabu.jp/register">登録申し込みページ</a>にてお手続き下さい。</p>
+			</div>
+			<form action="#" class="form-block form-error-check">
+				<input id="chktkn" name="chktkn" value="173fc5163945ad9de1361b96b7f374e7" type="hidden">				<input id="redirect_url" name="redirect_url" value="" type="hidden">				
+				<div id="login_error">
+					<p class="error-message"><span>ログインIDまたはパスワードが違います。</span></p>
+				</div>
+				<div class="basic-tbl type-form">
+					<table cellpadding="0" summary="">
+						<colgroup><col class="per22">
+						<col>
+						</colgroup><tbody>
+							<tr class="must va-t">
+								<th>メールアドレス</th>
+								<td>
+									<p class="ipt-wrap">
+										<input class="ipt-txt" type="email" name="email" id="email" data-must-value="">
+									</p></td>
+							</tr>
+							<tr class="must va-t">
+								<th>パスワード</th>
+								<td>
+									<p class="ipt-wrap">
+										<input class="ipt-txt" type="password" name="password" id="password" autocomplete="off" data-must-value="">
+									</p></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+				<div class="form-auto-login">
+					<div class="auto-login-check">
+						<input type="checkbox" id="auto_login" data-must-checkbox="">
+						<label for="agree">自動ログインを有効にする</label>
+						<p>インターネットカフェや公共機関等の共用PCでは、チェックしないで下さい。</p>
+					</div>
+					<div class="auto-login-link">
+						<p><a href="javascript:void(0);" onclick="modalOpenID('#modal-window.modal-auto-login');" class="external-link">自動ログインについて</a></p>
+					</div>
+				</div>
+				<div class="form-submit">
+					<input type="button" class="btn btn-large btn-submit" id="login" value="ログイン">
+				</div>
+		</form>		
+				<div class="login-help-links">
+					<ul>
+						<form action="https://www.nozon.jp/social/gateway/inquiry" name="nozon-form" method="post" target="_blank" accept-charset="utf-8">						<li><a href="javascript:document.forms['nozon-form'].submit()" class="external-link">ログインできない場合</a></li>
+						<input name="appId" value="0006" type="hidden" id="form_appId">						<input name="rtn_uri" value="https://stg.p-gabu.jp/member" type="hidden" id="form_rtn_uri">						</form>						<li><a href="https://www.nozon.jp/member/reminder?disp_app_id=0006" target="_blank" class="external-link">パスワードを忘れた場合</a></li>
+					</ul>
+				</div>
+			
+		</section>
+	</div>
+	<div id="pagetop">
+		<a href="javascript:void(0);"><img src="https://img.p-gabu.jp/assets/pc/seven/img/btn_pagetop_7go.png" width="60" height="60" alt="ページの先頭に戻る"></a>
+	</div>
+	<div id="modal-bg">&nbsp;</div>
+	<div class="contents-login">
+		<div id="modal-window" class="modal-auto-login">
+			<div class="modal-header">
+				<div class="heading-sub">
+					<a class="btn btn-rect btn-small btn-close" href="javascript:void(0);" onclick="modalCloseID('.modal-auto-login');">閉じる</a>
+				</div>
+			</div>
+			<div class="auto-login-m-body"> <div class="modal-login"> <div class="modal-login-box"><div class="rule-contents">
+				<h1>自動ログインとは</h1>
+				<p>ログイン画面で「自動ログインを有効にする」をチェックしてログインする事で、次回以降はメールアドレスとパスワードを入力しなくてもログイン状態になります。</p>
+				<p>自動ログイン状態では、ログイン操作なしで「設定・お気に入り」などの画面にアクセスすることができます。</p>
+				<section class="section">
+					<header class="section-head">
+						<h2 class="head-main">自動ログインの保持期間</h2>
+					</header>
+					<div class="section-body">
+						<p>自動ログイン状態で最後にブラウザを操作してから、1か月間保持します。</p>
+					</div>
+				</section>
+				<section class="section">
+					<header class="section-head">
+						<h2 class="head-main">自動ログインを解除したいとき</h2>
+					</header>
+					<div class="section-body">
+						<p>画面上部のお客様メニューより、ログアウトしてください。</p>
+					</div>
+				</section>
+				<section class="section">
+					<header class="section-head">
+						<h2 class="head-main">自動ログイン状態で再度パスワード入力が必要な場合</h2>
+					</header>
+					<div class="section-body">
+						<p>メンバー情報の確認・変更など、ご本人確認が必要な場合にパスワードを入力します。<br>
+						ご本人でない場合は、ログアウトしてください。</p>
+						
+					</div>
+				</section>
+				<div class="notice">
+					<h4>ご注意</h4>
+					<p>図書館やインターネットカフェなどの公共のコンピュータや、複数の人と同じコンピュータを共有している場合は、「次回から自動的にログインする」を選択しないでください。</p>
+					<p>自動ログイン状態の場合、パスワードを知らなくても他の人があなたのアカウントにアクセスして情報を閲覧したり操作できてしまいます。ご本人専用のコンピューターでない場合は、ご注意ください。</p>
+				</div>
+				
+			<!-- / .rule-contents --></div><!-- / .modal-login-box --></div><!-- / .modal-login --></div>
+			<div class="modal-footer"> <div class="footer-close"><a class="btn btn-rect btn-small btn-close" href="javascript:void(0);" onclick="modalCloseID('.modal-auto-login');">閉じる</a> <!-- / .footer-close --></div><!-- / .modal-footer --></div>
+		<!-- / .login-m-body --></div>
+	<!-- / #modal-window .modal-auto-login --></div>
+	</div>
+	<div id="modal-window" class="modal-open-id">
+		<div class="modal-header">
+			<div class="heading-sub">
+				<a class="btn btn-rect btn-small btn-close" href="javascript:void(0);" onclick="modalCloseID('.modal-open-id');">閉じる</a>
+			</div>
+		</div>
+		<div class="login-m-body">
+			<div class="modal-login"> <div class="modal-login-box"><div class="rule-contents">
+				<h1>外部サービスアカウントログイン設定とは</h1>
+				<p>お持ちの外部サービスアカウント（Facebookアカウント、Googleアカウント、Yahooアカウント、Twitterアカウント）を利用して、Myページやお気に入り製品登録、クチコミ掲示板・レビュー投稿など、IDを利用したサイト機能がご利用いただけるようになるサービスです。</p>
+				<p>自動ログイン状態では、ログイン操作なしで「設定・お気に入り」などの画面にアクセスすることができます。</p>
+				<ul class="asterisk">
+				<li>パソコン版、スマートフォン版でご利用可能です。</li>
+				<li>『○○』上に、アカウント名など外部サービスアカウントの登録情報が公開されることはありません。</li>
+				</ul>
+				<p>すでに○○IDをお持ちの場合も、My設定画面の外部サービスアカウントでのログインに設定を追加することで、簡単に○○へログインできるようになります。</p>
+			<!-- / .rule-contents --></div><!-- / .modal-login-box --></div><!-- / .modal-login --></div>
+			<div class="modal-footer"> <div class="footer-close"><a class="btn btn-rect btn-small btn-close" href="javascript:void(0);" onclick="modalCloseID('.modal-open-id');">閉じる</a> <!-- / .footer-close --></div><!-- / .modal-footer --></div>
+		<!-- / .login-m-body --></div>
+	<!-- / #modal-window .modal-auto-login --></div>
+<div class="contents-login">		
+<div id="modal-window" class="modal-select-user">
+	<div class="modal-header">
+		<div class="heading-sub">
+			<a class="btn btn-rect btn-small btn-close" href="javascript:void(0);" onclick="modalCloseID('#modal-window.modal-select-user');">閉じる</a>
+		</div>
+	</div>
+	<div class="login-m-body">
+		<div class="modal-login">
+			<form method="post" action="" id="mailaddress-save-form">
+			<div class="modal-login-box">
+				<p>アカウントが複数登録されています。</p>
+				<p>ログインするアカウントを選択してください。</p>
+				<p class="err-txt"></p>
+				<div class="member-box">
+					<table>
+						<tbody id="member_list">
+						</tbody>
+					</table>
+				</div>	
+			</div>
+			</form>
+		<!-- / .modal-setting --></div>
+	</div>	
+	<div class="modal-footer">
+		<div>
+			<p><input type="checkbox" name="user_selected_flg" id="user_selected_flg" value="1">　次回からこのアカウントでログインする</p>
+		</div>
+		<div class="form-submit">
+			<input type="button" class="btn btn-large btn-submit" id="user_select_login" value="ログイン">
+		</div>
+	</div>
+	
+
+	
+<!-- / #modal-window member-select-window --></div>		
+</div>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script> 
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/pc/seven/js/base_7go.js"></script> 
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/pc/seven/js/login_7go.js"></script> 
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/pc/seven/js/slide_7go.js"></script> 
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/pc/seven/js/calendar_7go.js"></script> 
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/pc/seven/js/machine_detail_7go.js"></script>
+<form action="#" method="get" name="hall_search" id="hall_coord_search" accept-charset="utf-8">
+</form><!--右カラムメニュー-->
+<div class="col-adsense">
+	<ul class="adsense-list">
+				<li><a data-ad-id="739" data-page-id="501" data-ad-pos="1" href="http://www.anshingoraku.link/" target="_blank">
+			<img src="https://img.p-gabu.jp/assets/banner/2017/03/banner_3456b2e5439461907ad9ed729867a7424896e8a1.png" width="300px" height="auto" title="">
+		</a></li>
+		
+			<li data-ad-id="2875" data-page-id="501" data-ad-pos="2"><div id="poly-m-4b38d5741c3cd6b11674a5c461df487c" style="margin:0;padding:0;border:none;width:0;height:0;"></div><div id="4b38d5741c3cd6b11674a5c461df487c" class="" style="width: 0; height: 0; margin:0 auto; padding: 0; overflow: hidden;"><img width="1" height="1" src="https://ad.poly.admatrix.jp/api/measure/position?wh=1080&amp;ww=1920&amp;eh=0&amp;ew=0&amp;ot=291&amp;ol=1383&amp;ph=1469&amp;pw=1905&amp;untId=4b38d5741c3cd6b11674a5c461df487c&amp;fm=0&amp;sf=0" style="display: none;"></div><script src="https://ad.poly.admatrix.jp/api/polyAdsLoader.js?adUnitId=4b38d5741c3cd6b11674a5c461df487c&amp;p=%7B%22testMode%22%3Afalse%2C%22safeFrame%22%3Afalse%7D" async="" used="1"></script></li>
+		
+	</ul>
+</div>
+</div>
+
+
+<div id="modal-bg"></div>
+</div>
+
+
+
+
+<footer id="newFooter">
+    <div class="footerInner">
+        <div class="quarter01">
+            <section class="machineInfo">
+                <div class="headline"><span class="footer-heading1">機種情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/machinecontents">パチスロ</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/machinecontents">パチンコ</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/contents/machine?machine_type=2&amp;machine_keyword=&amp;ps_mspec=all_check&amp;sort=Number5">新着機種</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/ranking/machine/slot">機種ランキング</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/search?machine_type=0">機種を探す</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/search?machine_type=0">メーカーから探す</a></span></li>
+                </ul>
+            </section>
+            <section class="analysisInfo">
+                <div class="headline"><span class="footer-heading1">解析情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/contents/contents?machine_type=0&amp;contents_keyword=&amp;s15%5B%5D=p_ps_checked">攻略・解析速報</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/ceilingborder?post_machine_type=2">天井/ボーダー</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter02">
+            <section class="contentsInfo">
+                <div class="headline"><span class="footer-heading1">コンテンツ</span></div>
+                <div class="half01">
+                    <ul>
+                        <li>
+                            <span class="dispFooterTag2"><span>ブログ</span></span>
+                            <ul>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/blogindex">–人気ライターブログ</a></span></li>
+
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/writerindex/1">–全力新台レポート</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/blogerwriter">–ライター&nbsp;一覧</a></span></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="half02">
+                    <ul>
+                        <li>
+                            <span class="dispFooterTag2"><span>動画</span></span>
+                            <ul>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/contents?sort=Number2&amp;machine_type=0&amp;contents_keyword=&amp;s15%5B%5D=10200&amp;owner_id=2">–新着動画</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/featurevideo">–シリーズ動画</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/ranking/video">–動画ランキング</a></span></li>
+								<li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/writerindex/88">–Q&amp;A動画</a></span></li>
+                            </ul>
+                        </li>
+                        <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/comic">コミック</a></span></li>
+                    </ul>
+                </div>
+            </section>
+            <section class="hallInfo">
+                <div class="headline"><span class="footer-heading1">ホール情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/hall/list">ピックアップホール</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter03">
+            <section class="siteTop">
+                <div class="headline"><span class="footer-heading1">サイトTOP</span></div>
+                <ul>
+                                                                                                        <li><span class="dispFooterTag2"><a href="https://p-gabu.jp">777パチガブTOP</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks">ガイドステーションTOP</a></span></li>
+                </ul>
+            </section>
+            <section class="pGabuApp">
+                <div class="headline"><span class="footer-heading1">777パチガブアプリ</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://itunes.apple.com/jp/app/id1002309479">iOS版&nbsp;ダウンロード</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://play.google.com/store/apps/details?id=jp.sammynet.googleplay.gb0001">Android版&nbsp;ダウンロード</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter04">
+            <section class="relatedInfo">
+                <div class="headline"><span class="footer-heading1">関連情報</span></div>
+                <ul>
+					<li><span class="dispFooterTag2"><a href="https://kachinavi.p-gabu.jp/?lnk=gabu_pctop_footer">カチナビ</a></span></li>
+                    <li>
+                        <span class="dispFooterTag2"><span>取材/レポート</span></span>
+                        <ul>
+							<li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/167">–メーカー情報</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/159">–ガブガールズ来店レポート</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/163?lnk=pcsitemenu_top_banr">–女子力宣言</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/170?lnk=pcsitemenu_top_banr">–グランドオープン特集</a></span></li>
+                        </ul>
+                    </li>
+            		<li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/feature/545">その他関連リンク</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <section class="asaideNavi">
+            <aside>
+                <ul>
+                    <li><a href="https://p-gabu.jp/footer/index/user_policy/1"><span>各種規約</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/privacypolicy/personal.html"><span>個人情報保護方針</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/privacypolicy/"><span>個人情報の取り扱いについて</span></a></li>
+                    <li><a href="https://p-gabu.jp/footer/index/privacy_policy/1"><span>プライバシーポリシー</span></a></li>
+                    <li><a href="https://p-gabu.jp/copyright"><span>コピーライト一覧</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/" target="_blank"><span>会社概要</span></a></li>
+                    <li>
+                                                <a href="javascript:document.getElementById('form_footer_contact').submit();"><span>お問い合わせ</span></a>
+
+                        <form id="form_footer_contact" name="form_footer_contact" action="https://www.nozon.jp/social/gateway/inquiry" target="_blank" method="POST">
+
+                            <input type="hidden" name="appId" value="0006">
+                            <input type="hidden" name="rtn_uri" value="https://p-gabu.jp">
+                        </form>
+
+                    </li>
+            </ul></aside>
+            <aside class="pachigabuAside">
+                777パチガブに掲載の記事・情報・写真の無断転載を禁じます。<br>
+                すべての内容は日本の著作権法並びに国際条約により保護されています。<br>
+            </aside>
+        </section>
+    </div>
+    <div id="pagetop" style="display: block;">
+        <a href="javascript:void(0);">TOP</a>
+    </div>
+    
+</footer>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script>
+function switch_img(el) {
+	// #4617対応
+	if (el.src.match(/no_image_square/g)) { return false; }
+	var replace_src = el.src.replace(/small_of_|middle_of_|large_of_|big_of_/g, '');
+
+	var img = new Image();
+	img.src = replace_src;
+	el.src = replace_src;
+	img.onerror = function() {
+		el.src = "https://img.p-gabu.jp/assets/22082501/pc/seven/img/no_image_square.png";
+		$(el).attr('style', 'max-height:90px;max-width:100%;width: auto;margin: 0 auto;');
+		return false;
+	};
+}
+$('img').error(function() {
+	switch_img(this);
+});
+$( document ).ajaxComplete(function() {
+	$('img').error(function(){
+		switch_img(this);
+		return true;
+	});
+});
+//IEのため
+var userAgent = window.navigator.userAgent.toLowerCase();
+if (userAgent.indexOf("msie") > -1 || navigator.userAgent.match(/Trident\/7\./)) {
+	$( window ).load(function() {
+		$('img').each(function(){
+			if(this.complete == false && this.naturalWidth == 0 && this.naturalHeight == 0){
+				switch_img(this);
+			}
+		});
+
+
+	});
+} else {
+	$("img").one("load", function() {
+		var t = this;
+		setTimeout(function(){
+			if(t.naturalWidth === 0 && t.naturalHeight === 0){
+				switch_img(t);
+			}
+		}, 1000);
+	}).each(function() {
+		if(this.complete) $(this).load();
+	});
+
+
+}
+
+
+</script>
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/base_7go.js"></script>
+
+
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/slide_7go.js"></script>
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/calendar_7go.js"></script>
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/machine_detail_7go.js"></script>
+
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/box-slider-all.jquery.min.js"></script>
+
+
+
+<script src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/areapush_controller_7go.js" type="text/javascript"></script>
+<!--<script src="https://img.p-gabu.jp/assets/22082501/pc/seven/js/lightbox.min.js" type="text/javascript"></script>--?
+
+<!--[if lte IE 9]>
+<script type="text/javascript" src="https://img.p-gabu.jp/assets/22082501/pc/common/js/jquery.placeholder.min.js"></script>
+<script>$('input, textarea').placeholder();</script>
+<![endif]-->
+<form action="https://p-gabu.jp/hall/search" method="get" name="hall_search" id="hall_coord_search" accept-charset="utf-8"></form><script type="text/javascript" src="//sammy2-f-s.snva.jp/js/naviplus_suggestitem_view.js" charset="UTF-8"></script>
+<script type="text/javascript" src="//sammy2-f-s.snva.jp/js/naviplus_suggest.js" charset="UTF-8"></script>
+<link href="//sammy2-f-s.snva.jp/css/naviplus_suggest.css" rel="stylesheet" crossorigin="" type="text/css">
+<script>
+function searchNearbyHalls() {
+    navigator.geolocation.getCurrentPosition(searchNearbyHallsOk, searchNearbyHallsError);
+}
+function searchNearbyHallsOk(position) {
+    var latitude = position.coords.latitude;
+    var longitude = position.coords.longitude;
+    $('<input>').attr('type', 'hidden').attr('name', 'coord').attr('value', latitude+','+longitude).appendTo('#hall_coord_search');
+    $('#hall_coord_search').submit();
+}
+function searchNearbyHallsError(error) {
+    if(error['code'] == 2){
+        toastMsg('現在の位置情報判定できませんでした。<br>端末の設定を確認してください。');
+    }
+    else if(error['code'] == 1){
+        toastMsg('位置情報取得の許可が必要です。<br>端末の設定を確認してください。');
+    }
+    else{
+        toastMsg('位置情報取得できませんでした。');
+    }
+}
+
+$(function(){
+       $('input[data-nps]').each(function(){
+           var narrow = '';
+           var inputID = $(this).attr('id');
+           if($(this).attr('data-nps') == 'a') {
+               narrow = 'query';
+           }
+           else if($(this).attr('data-nps') == 'p') {
+               narrow = 'narrow6';
+           }
+           else if($(this).attr('data-nps') == 's') {
+               narrow = 'narrow7';
+           }
+           
+           /** カテゴリIDの取得とバリデート **/
+           var categoryID = $(this).attr('data-category-id');
+           var categoryAreaID = '';
+           switch($("#" + categoryID).val()){
+               case 'key_machine':
+               case 'key_contents':
+               case 'key_hall':
+               case 'key_tag':
+                   categoryAreaID = categoryID;
+                   break;
+           }
+
+           NPSuggest.bind({
+                server: "sammy2-f-s.snva.jp",       // サジェストのホスト(HTML連携の場合は不要)
+                accountID: "snwp",
+                inputAreaID: inputID,                                   // キーワード入力テキストボックス(input type="text")のidを指定
+                categoryAreaID: categoryAreaID,                        // 商品カテゴリ指定用プルダウン(select)のidを指定
+                field: narrow,                                          // サジェストに使用するフィールド
+                suggestAreaClass: "suggest-area",
+                itemListClass: "np-item-suggest",
+                maxSuggest: 7,                                          // サジェストの最大キーワード数
+                sortType: 1,                                            // サジェスト結果の並び順タイプ ※詳細はマニュアルを参照
+                matchMode: "partial",                                   // 前方一致("prefix") / 部分一致("partial")
+                groupByCategory: false,                                 // サジェスト結果をカテゴリごとに分類するかどうか
+                alwaysOnTop: false
+            });
+       });
+});
+
+upload_domain = 'https://upload.p-gabu.jp';
+
+</script>
+
+
+
+<!-- AMoAd Code Start : p-gabu.jp -->
+<script type="text/javascript">
+	var amoad_sponsor_id = "102921";
+</script>
+<script src="//j.amoad.com/js/r.js"></script>
+<!-- AMoAd Code End : p-gabu.jp -->	
+<!-- BLADE Code Start : p-gabu.jp -->
+<script type="text/javascript" class="microad_blade_track">
+<!--
+var microad_blade_jp = microad_blade_jp || { 'params' : new Array(), 'complete_map' : new Object() };
+(function() {
+var param = {'co_account_id' : '1867', 'group_id' : '', 'country_id' : '1', 'ver' : '2.1.0'};
+microad_blade_jp.params.push(param);
+
+var src = (location.protocol == 'https:')
+? 'https://d-track.send.microad.jp/js/blade_track_jp.js' : 'http://d-cache.microad.jp/js/blade_track_jp.js';
+
+var bs = document.createElement('script');
+bs.type = 'text/javascript'; bs.async = true;
+bs.charset = 'utf-8'; bs.src = src;
+
+var s = document.getElementsByTagName('script')[0];
+s.parentNode.insertBefore(bs, s);
+})();
+-->
+</script>
+<!-- BLADE Code End : p-gabu.jp --><!-- sitepush ここから -->
+<script src="https://cdn.webpush.jp/js/webpush.js" charset="utf-8" data-wptoken="62f3a3b81419318c3ae6685bfbe6d684c6ff9d6832ad80b82dbe18a4e2de660a"></script><script src="https://api.webpush.jp/coins_webapi/bootstrap/62f3a3b81419318c3ae6685bfbe6d684c6ff9d6832ad80b82dbe18a4e2de660a"></script>
+<!-- sitepush ここまで -->
+<!-- body下 polymorphicタグ -->
+<script type="text/javascript">
+(function(){var s=document.getElementsByTagName("script")[0],tag=document.createElement("script"),t=new Date().getTime();tag.async=true;tag.src="https://img.polymorphicads.jp/api/polyFootprint.js?rd="+t;tag.onload=function(){if(PolyFootPrint)PolyFootPrint.stamp('8c2fff47691b3f179cc109e1f2964b5f');};s.parentNode.insertBefore(tag,s);})();
+</script>
+<div class="remodal-overlay remodal-is-closed" style="display: none;"></div><div class="remodal-wrapper remodal-is-closed" style="display: none;"><div class="remodal remodal-is-initialized remodal-is-closed" data-remodal-id="modal" role="dialog" aria-labelledby="modal1Title" aria-describedby="modal1Desc" tabindex="-1"><button data-remodal-action="close" class="remodal-close" aria-label="Close"></button><div class="listNavArea">
+        <div class="quarter01">
+            <section class="machineInfo">
+                <div class="headline"><span class="footer-heading1">機種情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/machinecontents">パチスロ</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/machinecontents">パチンコ</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/contents/machine?machine_type=2&amp;machine_keyword=&amp;ps_mspec=all_check&amp;sort=Number5">新着機種</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/ranking/machine/slot">機種ランキング</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/search?machine_type=0">機種を探す</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/search?machine_type=0">メーカーから探す</a></span></li>
+                </ul>
+            </section>
+            <section class="analysisInfo">
+                <div class="headline"><span class="footer-heading1">解析情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/contents/contents?machine_type=0&amp;contents_keyword=&amp;s15%5B%5D=p_ps_checked">攻略・解析速報</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/ceilingborder?post_machine_type=2">天井/ボーダー</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter02">
+            <section class="contentsInfo">
+                <div class="headline"><span class="footer-heading1">コンテンツ</span></div>
+                <div class="half01">
+                    <ul>
+                        <li>
+                            <span class="dispFooterTag2"><span>ブログ</span></span>
+                            <ul>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/blogindex">–人気ライターブログ</a></span></li>
+
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/writerindex/1">–全力新台レポート</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/blogerwriter">–ライター&nbsp;一覧</a></span></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="half02">
+                    <ul>
+                        <li>
+                            <span class="dispFooterTag2"><span>動画</span></span>
+                            <ul>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/contents?sort=Number2&amp;machine_type=0&amp;contents_keyword=&amp;s15%5B%5D=10200&amp;owner_id=2">–新着動画</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/featurevideo">–シリーズ動画</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/ranking/video">–動画ランキング</a></span></li>
+								<li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/writerindex/88">–Q&amp;A動画</a></span></li>
+                            </ul>
+                        </li>
+                        <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/comic">コミック</a></span></li>
+                    </ul>
+                </div>
+            </section>
+            <section class="hallInfo">
+                <div class="headline"><span class="footer-heading1">ホール情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/hall/list">ピックアップホール</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter03">
+            <section class="siteTop">
+                <div class="headline"><span class="footer-heading1">サイトTOP</span></div>
+                <ul>
+                                                                                                        <li><span class="dispFooterTag2"><a href="https://p-gabu.jp">777パチガブTOP</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks">ガイドステーションTOP</a></span></li>
+                </ul>
+            </section>
+            <section class="pGabuApp">
+                <div class="headline"><span class="footer-heading1">777パチガブアプリ</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://itunes.apple.com/jp/app/id1002309479">iOS版&nbsp;ダウンロード</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://play.google.com/store/apps/details?id=jp.sammynet.googleplay.gb0001">Android版&nbsp;ダウンロード</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter04">
+            <section class="relatedInfo">
+                <div class="headline"><span class="footer-heading1">関連情報</span></div>
+                <ul>
+					<li><span class="dispFooterTag2"><a href="https://kachinavi.p-gabu.jp/?lnk=gabu_pctop_footer">カチナビ</a></span></li>
+                    <li>
+                        <span class="dispFooterTag2"><span>取材/レポート</span></span>
+                        <ul>
+							<li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/167">–メーカー情報</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/159">–ガブガールズ来店レポート</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/163?lnk=pcsitemenu_top_banr">–女子力宣言</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/170?lnk=pcsitemenu_top_banr">–グランドオープン特集</a></span></li>
+                        </ul>
+                    </li>
+            		<li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/feature/545">その他関連リンク</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <section class="asaideNavi">
+            <aside>
+                <ul>
+                    <li><a href="https://p-gabu.jp/footer/index/user_policy/1"><span>各種規約</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/privacypolicy/personal.html"><span>個人情報保護方針</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/privacypolicy/"><span>個人情報の取り扱いについて</span></a></li>
+                    <li><a href="https://p-gabu.jp/footer/index/privacy_policy/1"><span>プライバシーポリシー</span></a></li>
+                    <li><a href="https://p-gabu.jp/copyright"><span>コピーライト一覧</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/" target="_blank"><span>会社概要</span></a></li>
+                    <li>
+                                                <a href="javascript:document.getElementById('form_footer_contact').submit();"><span>お問い合わせ</span></a>
+
+                        <form id="form_footer_contact" name="form_footer_contact" action="https://www.nozon.jp/social/gateway/inquiry" target="_blank" method="POST">
+
+                            <input type="hidden" name="appId" value="0006">
+                            <input type="hidden" name="rtn_uri" value="https://p-gabu.jp">
+                        </form>
+
+                    </li>
+            </ul></aside>
+            
+        </section>
+    </div></div></div><div class="remodal-wrapper remodal-is-closed" style="display: none;"><div class="remodal remodal-is-initialized remodal-is-closed" data-remodal-id="modal" role="dialog" aria-labelledby="modal1Title" aria-describedby="modal1Desc" tabindex="-1"><button data-remodal-action="close" class="remodal-close" aria-label="Close"></button><div class="listNavArea">
+        <div class="quarter01">
+            <section class="machineInfo">
+                <div class="headline"><span class="footer-heading1">機種情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/machinecontents">パチスロ</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/machinecontents">パチンコ</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/contents/machine?machine_type=2&amp;machine_keyword=&amp;ps_mspec=all_check&amp;sort=Number5">新着機種</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/ranking/machine/slot">機種ランキング</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/search?machine_type=0">機種を探す</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/search?machine_type=0">メーカーから探す</a></span></li>
+                </ul>
+            </section>
+            <section class="analysisInfo">
+                <div class="headline"><span class="footer-heading1">解析情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/contents/contents?machine_type=0&amp;contents_keyword=&amp;s15%5B%5D=p_ps_checked">攻略・解析速報</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/ceilingborder?post_machine_type=2">天井/ボーダー</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter02">
+            <section class="contentsInfo">
+                <div class="headline"><span class="footer-heading1">コンテンツ</span></div>
+                <div class="half01">
+                    <ul>
+                        <li>
+                            <span class="dispFooterTag2"><span>ブログ</span></span>
+                            <ul>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/blogindex">–人気ライターブログ</a></span></li>
+
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/writerindex/1">–全力新台レポート</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/blogerwriter">–ライター&nbsp;一覧</a></span></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="half02">
+                    <ul>
+                        <li>
+                            <span class="dispFooterTag2"><span>動画</span></span>
+                            <ul>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/contents?sort=Number2&amp;machine_type=0&amp;contents_keyword=&amp;s15%5B%5D=10200&amp;owner_id=2">–新着動画</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/featurevideo">–シリーズ動画</a></span></li>
+                                <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/ranking/video">–動画ランキング</a></span></li>
+								<li><span class="dispFooterTag3"><a href="https://p-gabu.jp/guideworks/writerindex/88">–Q&amp;A動画</a></span></li>
+                            </ul>
+                        </li>
+                        <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/comic">コミック</a></span></li>
+                    </ul>
+                </div>
+            </section>
+            <section class="hallInfo">
+                <div class="headline"><span class="footer-heading1">ホール情報</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/hall/list">ピックアップホール</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter03">
+            <section class="siteTop">
+                <div class="headline"><span class="footer-heading1">サイトTOP</span></div>
+                <ul>
+                                                                                                        <li><span class="dispFooterTag2"><a href="https://p-gabu.jp">777パチガブTOP</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks">ガイドステーションTOP</a></span></li>
+                </ul>
+            </section>
+            <section class="pGabuApp">
+                <div class="headline"><span class="footer-heading1">777パチガブアプリ</span></div>
+                <ul>
+                    <li><span class="dispFooterTag2"><a href="https://itunes.apple.com/jp/app/id1002309479">iOS版&nbsp;ダウンロード</a></span></li>
+                    <li><span class="dispFooterTag2"><a href="https://play.google.com/store/apps/details?id=jp.sammynet.googleplay.gb0001">Android版&nbsp;ダウンロード</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <div class="quarter04">
+            <section class="relatedInfo">
+                <div class="headline"><span class="footer-heading1">関連情報</span></div>
+                <ul>
+					<li><span class="dispFooterTag2"><a href="https://kachinavi.p-gabu.jp/?lnk=gabu_pctop_footer">カチナビ</a></span></li>
+                    <li>
+                        <span class="dispFooterTag2"><span>取材/レポート</span></span>
+                        <ul>
+							<li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/167">–メーカー情報</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/159">–ガブガールズ来店レポート</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/163?lnk=pcsitemenu_top_banr">–女子力宣言</a></span></li>
+                            <li><span class="dispFooterTag3"><a href="https://p-gabu.jp/cprovider/index/170?lnk=pcsitemenu_top_banr">–グランドオープン特集</a></span></li>
+                        </ul>
+                    </li>
+            		<li><span class="dispFooterTag2"><a href="https://p-gabu.jp/guideworks/feature/545">その他関連リンク</a></span></li>
+                </ul>
+            </section>
+        </div>
+        <section class="asaideNavi">
+            <aside>
+                <ul>
+                    <li><a href="https://p-gabu.jp/footer/index/user_policy/1"><span>各種規約</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/privacypolicy/personal.html"><span>個人情報保護方針</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/privacypolicy/"><span>個人情報の取り扱いについて</span></a></li>
+                    <li><a href="https://p-gabu.jp/footer/index/privacy_policy/1"><span>プライバシーポリシー</span></a></li>
+                    <li><a href="https://p-gabu.jp/copyright"><span>コピーライト一覧</span></a></li>
+                    <li><a href="https://www.sammy-net.jp/" target="_blank"><span>会社概要</span></a></li>
+                    <li>
+                                                <a href="javascript:document.getElementById('form_footer_contact').submit();"><span>お問い合わせ</span></a>
+
+                        <form id="form_footer_contact" name="form_footer_contact" action="https://www.nozon.jp/social/gateway/inquiry" target="_blank" method="POST">
+
+                            <input type="hidden" name="appId" value="0006">
+                            <input type="hidden" name="rtn_uri" value="https://p-gabu.jp">
+                        </form>
+
+                    </li>
+            </ul></aside>
+            
+        </section>
+    </div></div></div><script src="https://api.webpush.jp/coins_webapi/js/lib/jcward.com/UUID.js"></script><section id="coins2socket" style="display:none"></section></body></html>

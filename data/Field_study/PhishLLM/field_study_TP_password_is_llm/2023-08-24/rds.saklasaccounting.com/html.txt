@@ -1,0 +1,438 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"><html xmlns:appfeed="http://schemas.microsoft.com/ts/2007/05/tswf" xmlns:str="urn:microsoft.com:rdwastrings"><head id="Head1">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<base href="https://rds.saklasaccounting.com/RDWeb/Pages/en-US/">
+<title id="PAGE_TITLE">RD Web Access</title>
+<meta name="ROBOTS" content="NOINDEX, NOFOLLOW">
+<meta http-equiv="X-UA-Compatible" content="IE=9">
+<link href="tswa.css" rel="stylesheet" type="text/css">
+<script language="javascript" type="text/javascript" src="../renderscripts.js"></script><script language="javascript" type="text/javascript" src="../webscripts-domain.js"></script><script language="javascript" type="text/javascript">
+          var sHelpSource = "http://go.microsoft.com/fwlink/?LinkId=141038";          
+          
+          strBaseUrl = "https://rds.saklasaccounting.com/RDWeb/Pages/en-US/";
+          </script>
+</head>
+<body onload="onLoginPageLoad(event)" onunload="onPageUnload(event)">
+<noscript>
+    &lt;p xmlns:rdwastr="urn:microsoft.com:rdwastrings" id="NoScript1"&gt;RD Web Access requires JScript. This Web browser either does not support JScript, or scripts are being blocked.&lt;/p&gt;
+    &lt;br xmlns:rdwastr="urn:microsoft.com:rdwastrings"&gt;
+    &lt;br xmlns:rdwastr="urn:microsoft.com:rdwastrings"&gt;
+    &lt;p xmlns:rdwastr="urn:microsoft.com:rdwastrings" id="NoScript2"&gt;To find out whether your browser supports JScript, or to allow scripts, see the browser's online Help.&lt;/p&gt;
+  </noscript>
+<!--Page Table--><table border="0" align="center" cellpadding="0" cellspacing="0">
+<!--1st Row (Empty)--><tbody><tr><td height="20"></td></tr>
+<!--2nd Row (Top Border Images)--><tr><td><table width="932" border="0" cellpadding="0" cellspacing="0"><tbody><tr>
+<td width="15" height="15" background="../images/top_left.png"></td>
+<td width="902" height="15" background="../images/top_mid.png"></td>
+<td width="15" height="15" background="../images/top_right.png"></td>
+</tr></tbody></table></td></tr>
+<!--3rd Row (Main)--><tr><td>
+<!--Contents and Controls Table (1 Row, 3 Columns)--><table width="932" border="0" cellpadding="0" cellspacing="0"><tbody><tr>
+<!--Col 1 - Left Border Images--><td width="15" background="../images/left_mid.png">&nbsp;</td>
+<!--Col 2 - Contents and Controls--><td width="902">
+<!--Inner Contents and Controls Table (8 Rows, 1 Column)--><table width="900" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" class="pageBorder">
+<!--1st Row - RD Web Access Logo--><tbody><tr><td height="24" bgcolor="#7EA3BE"><table border="0" align="right" cellpadding="0" cellspacing="0"><tbody><tr>
+<td><img src="../images/logo_01.png" width="16" height="16"></td>
+<td width="5">&nbsp;</td>
+<td class="headingTSWA">RD Web Access</td>
+<td width="9">&nbsp;</td>
+</tr></tbody></table></td></tr>
+<!--Row - Empty--><tr><td height="1"></td></tr>
+<!--3rd Row - Customizable Banner and Text Row--><tr><td height="90" background="../images/banner_01.jpg"><table border="0" cellspacing="0" cellpadding="0"><tbody><tr>
+<td width="30">&nbsp;</td>
+<!--Replaceable Company Logo Image--><td><img src="../images/logo_02.png" width="48" height="48"></td>
+<td width="10">&nbsp;</td>
+<!--Replaceable Company Logo Text and Application Type--><td><table border="0" cellspacing="0" cellpadding="0">
+<tbody><tr><td class="headingCompanyName">Work Resources</td></tr>
+<tr><td class="headingApplicationName">RemoteApp and Desktop Connection</td></tr>
+</tbody></table></td>
+</tr></tbody></table></td></tr>
+<!--4th Row - Navigation Table--><tr><td class="cellSecondaryNavigationBar" height="40">
+<!--Login Page only contains Help link--><table border="0" cellpadding="0" cellspacing="0" class="linkSecondaryNavigiationBar"><tbody><tr>
+<td><a id="PORTAL_HELP" href="javascript:onClickHelp()">Help</a></td>
+<td width="30">&nbsp;</td>
+</tr></tbody></table>
+</td></tr>
+<!--5th Row - Image--><tr><td><img src="../images/bar_03.jpg" width="900" height="10"></td></tr>
+<!--6th Row - Empty--><tr><td height="10"></td></tr>
+<!--7th Row - Visible Controls--><tr><td><form id="FrmLogin" name="FrmLogin" action="login.aspx?ReturnUrl=%2FRDWeb%2FPages%2Fen-US%2FDefault.aspx" method="post" onsubmit="return onLoginFormSubmit()">
+
+        <input type="hidden" name="WorkSpaceID" value="SK-RDSBK01.saklasaccounting.corp">
+        <input type="hidden" name="RDPCertificates" value="822CC1A36C3F38CEC33DE056565A20E509D800BC">
+        <input type="hidden" name="PublicModeTimeout" value="20">
+        <input type="hidden" name="PrivateModeTimeout" value="240">
+        <input type="hidden" name="WorkspaceFriendlyName" value="Work%20Resources">
+        <input type="hidden" name="EventLogUploadAddress" value="">
+        <input type="hidden" name="RedirectorName" value="SK-RDSBK01.saklasaccounting.corp">
+        <input type="hidden" name="ClaimsHint" value="">
+        <input type="hidden" name="ClaimsToken" value="">
+
+        <input name="isUtf8" type="hidden" value="1">
+        <input type="hidden" name="flags" value="4">
+
+
+        <table id="tableLoginDisabled" width="300" border="0" align="center" cellpadding="0" cellspacing="0" style="display:none">
+
+            <tbody><tr id="trWrongAxVersion" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">You don't have the right version of Remote Desktop Connection to use RD Web Access.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+            <tr id="trUnsupportedBrowser" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">Your web browser isn't supported by Microsoft RemoteApp Service. Please use a supported browser.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr> 
+
+            <tr id="trSupportedBrowserAxLoadError" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">Your browser has ActiveX controls turned off. Go to your browser's settings to turn on ActiveX controls.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr> 
+
+            <tr id="trCookiesDisabled" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">Your browser has cookies disabled. Go to your browser's settings to enable cookies.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr> 
+
+            <tr>
+                <td height="50">&nbsp;</td>
+            </tr>
+
+        </tbody></table>
+
+        <table id="tableLoginForm" width="300" border="0" align="center" cellpadding="0" cellspacing="0" style="">
+
+            <tbody><tr>
+            <td height="20">&nbsp;</td>
+            </tr>
+
+            <tr>
+            <td>
+                <table width="300" border="0" cellpadding="0" cellspacing="0">
+                <tbody><tr>
+                    <td id="tdDomainUserNameLabel" width="130" align="right" style="">Domain\user name:</td>
+                    <td id="tdClaimsDomainUserNameLable" width="130" align="right" style="display:none">Username@domain:</td>
+                    <td width="7"></td>
+                    <td align="right">
+                    <label><input name="DomainUserName" type="text" id="DomainUserName" class="textInputField" size="25" autocomplete="on"></label>
+                    </td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+            <tr>
+            <td height="7"></td>
+            </tr>
+
+            <tr>
+            <td>
+                <table width="300" border="0" cellpadding="0" cellspacing="0">
+                <tbody><tr>
+                    <td width="130" align="right">Password:</td>
+                    <td width="7"></td>
+                    <td align="right">
+                    <label><input name="UserPass" type="password" id="UserPass" class="textInputField" size="25" autocomplete="on"></label>
+                    </td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+    
+            <tr id="trPasswordExpiredNoChange" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">Your password is expired. Please contact your administrator for assistance.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+               
+    
+            <tr id="trPasswordExpired" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">Your password is expired. Click <a id="passwordchangelink" href="password.aspx">here</a> to change it.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+    
+            <tr id="trErrorWorkSpaceInUse" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">Another user of your computer is currently using this connection.  This user must disconnect before you can log on.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+    
+            <tr id="trErrorWorkSpaceDisconnected" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">Another user of your computer has disconnected from this connection.  Please type your user name and password again.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+    
+            <tr id="trErrorIncorrectCredentials" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">The user name or password that you entered is not valid. Try typing it again.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+            <tr id="trErrorDomainNameMissing" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">You must enter a valid domain name.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr> 
+
+    
+            <tr id="trErrorUnauthorizedAccess" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">You aren’t authorized to log on to this connection.  Contact your system administrator for authorization.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+    
+            <tr id="trErrorServerConfigChanged" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">Your RD Web Access session expired due to configuration changes on the remote computer.  Please sign in again.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+            <tr id="trErrorGenericClaimsAuthFailure" style="display:none">
+            <td>
+                <table>
+                <tbody><tr>
+                    <td height="20">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td><span class="wrng">We can't sign you in right now. Please try again later.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr> 
+
+            <tr>
+            <td height="20">&nbsp;</td>
+            </tr>
+            <tr>
+            <td height="1" bgcolor="#CCCCCC"></td>
+            </tr>
+            <tr>
+            <td height="20">&nbsp;</td>
+            </tr>
+
+            <tr>
+            <td>
+                <table border="0" cellspacing="0" cellpadding="0">
+                <tbody><tr>
+                    <td>Security&nbsp;<span id="spanToggleSecExplanation" style="display:none">(<a href="javascript:onclickExplanation('lnkShwSec')" id="lnkShwSec">show explanation</a><a href="javascript:onclickExplanation('lnkHdSec')" id="lnkHdSec" style="display:none">hide explanation</a>)</span>
+</td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+            <tr>
+            <td height="5"></td>
+            </tr>
+
+            <tr>
+            <td>
+                <table border="0" cellspacing="0" cellpadding="0" style="display:none" id="tablePublicOption">
+                <tbody><tr>
+                    <td width="30">
+                    <label><input id="rdoPblc" type="radio" name="MachineType" value="public" class="rdo" onclick="onClickSecurity()"></label>
+                    </td>
+                    <td>This is a public or shared computer</td>
+                </tr>
+                <tr id="trPubExp" style="display:none">
+                    <td width="30"></td>
+                    <td><span class="expl">Select this option if you use RD Web Access on a public computer.  Be sure to log off when you have finished using RD Web Access and close all windows to end your session.</span></td>
+                </tr>
+                <tr>
+                    <td height="7"></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+            <tr>
+            <td>
+                <table border="0" cellspacing="0" cellpadding="0" style="display:none" id="tablePrivateOption">
+                <tbody><tr>
+                    <td width="30">
+                    <label><input id="rdoPrvt" type="radio" name="MachineType" value="private" class="rdo" onclick="onClickSecurity()" checked=""></label>
+                    </td>
+                    <td>This is a private computer</td>
+                </tr>
+                <tr id="trPrvtExp" style="display:none">
+                    <td width="30"></td>
+                    <td><span class="expl">Select this option if you are the only person who uses this computer.  Your server will allow a longer period of inactivity before logging you off.</span></td>
+                </tr>
+                <tr>
+                    <td height="7"></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+            <tr>
+            <td>
+                <table border="0" cellspacing="0" cellpadding="0">
+                <tbody><tr id="trPrvtWrn" style="display:none">
+                    <td width="30"></td>
+                    <td><span class="wrng">Warning:  By selecting this option, you confirm that this computer complies with your organization's security policy.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+            <tr>
+            <td>
+                <table border="0" cellspacing="0" cellpadding="0">
+                <tbody><tr id="trPrvtWrnNoAx" style="">
+                    <td><span class="wrng">Warning:  By logging in to this web page, you confirm that this computer complies with your organization's security policy.</span></td>
+                </tr>
+                </tbody></table>
+            </td>
+            </tr>
+
+            <tr>
+            <td height="20">&nbsp;</td>
+            </tr>
+
+            <tr>
+            <td height="20">&nbsp;</td>
+            </tr>
+            <tr>
+            <td align="right">
+<label><input type="submit" class="formButton" id="btnSignIn" value="Sign in"></label>
+            </td>
+            </tr>
+
+            <tr>
+            <td height="20">&nbsp;</td>
+            </tr>
+            <tr>
+            <td height="1" bgcolor="#CCCCCC"></td>
+            </tr>
+
+            <tr>
+            <td height="20">&nbsp;</td>
+            </tr>
+            <tr>
+            <td>To protect against unauthorized access, your RD Web Access session will automatically time out after a period of inactivity.  If your session ends, refresh your browser and sign in again.</td>
+            </tr>
+
+            <tr>
+            <td height="30">&nbsp;</td>
+            </tr>
+
+        </tbody></table>
+
+      </form></td></tr>
+<!--8th Row - Footer--><tr><td height="50" background="../images/banner_02.jpg" bgcolor="#D7E7F7"><table width="100%" border="0" cellpadding="0" cellspacing="0"><tbody><tr>
+<!--Windows Server Logo--><td><table border="0" cellspacing="0" cellpadding="0"><tbody><tr>
+<td width="30">&nbsp;</td>
+<td><img src="../images/WS_h_c.png" width="143" height="20"></td>
+</tr></tbody></table></td>
+<!--Microsoft Logo--><td class="cellMSLogo"><table border="0" cellspacing="0" cellpadding="0"><tbody><tr>
+<td><img src="../images/mslogo_black.png" width="63" height="10"></td>
+<td width="30">&nbsp;</td>
+</tr></tbody></table></td>
+</tr></tbody></table></td></tr>
+</tbody></table>
+</td>
+<!--Col 3 - Right Border Images--><td width="15" background="../images/right_mid.png">&nbsp;</td>
+</tr></tbody></table>
+</td></tr>
+<!--4th Row (Bottom Border Images) --><tr><td><table width="932" border="0" cellpadding="0" cellspacing="0"><tbody><tr>
+<td width="15" height="15" background="../images/bottom_left.png"></td>
+<td width="902" height="15" background="../images/bottom_mid.png"></td>
+<td width="15" height="15" background="../images/bottom_right.png"></td>
+</tr></tbody></table></td></tr>
+<!--5th Row (Empty)--><tr><td height="20"></td></tr>
+</tbody></table>
+<script language="javascript" type="text/javascript"></script>
+
+</body></html>

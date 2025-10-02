@@ -1,0 +1,1898 @@
+<html lang="ko"><head>
+	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 		 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 		
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="msvalidate.01" content="2DEC09A90A0244D6E052F1EEA5DC6448">
+	<meta name="content-language" content="kr">
+	
+	<meta name="viewport" content="width=device-width,initial-scale=0,user-scalable=yes">
+	<meta content="blendTrans(Duration=0.1)" http-equiv="Page-Enter">
+	<meta content="blendTrans(Duration=0.1)" http-equiv="Page-Exit">
+	<title>LOGIN - 국내 최대 전자부품쇼핑몰 아이씨뱅큐</title>
+	<link rel="stylesheet" href="/pc/css/reset.css?ver=20200203">
+	<link rel="stylesheet" href="/pc/css/notosanskr.css?ver=20200203">
+	<link rel="stylesheet" href="/pc/css/slick.css?ver=20200203">
+	<link rel="stylesheet" href="/pc/css/common.css?ver=20200512">
+	<link rel="stylesheet" href="/pc/css/board.css?ver=20200203">
+	<link rel="stylesheet" href="/pc/css/style.css?ver=20220719">
+	<link rel="stylesheet" href="/pc/css/sub.css?ver=20200203">
+	<link rel="stylesheet" href="/pc/css/style2.css?ver=20220719"> <!-- 210823 Lizzy: stylecss 추가 -->
+	<link rel="stylesheet" href="/pc/css/jquery-ui.css?ver=20200203">
+	<link rel="shortcut icon" href="/images/renew_pc/common/favicon.ico" type="image/x-icon">
+	
+	<!--[if lt IE 9]>
+		<script src="/pc/js/html5.js"></script>
+	<![endif]-->
+	
+	<meta name="author" content="아이씨뱅큐"> 
+	<meta name="description" content="국내 최대 전자부품 전문 쇼핑몰 - 아이씨뱅큐">
+	<meta name="keywords" content="국내 최대 전자부품 전문 쇼핑몰 - 아이씨뱅큐">
+	<meta property="og:type" content="website"> 
+	<meta property="og:title" content="LOGIN - 국내 최대 전자부품쇼핑몰 아이씨뱅큐">
+	<meta property="og:description" content="국내 최대 전자부품 전문 쇼핑몰 - 아이씨뱅큐">
+	<meta property="og:image" content="https://www.icbanq.com/images/renew_pc/common/logo_newone2.jpg">
+	<meta property="og:url" content="https://www.icbanq.com/member/login.do">
+	<meta property="og:site_name" content="모든 전자부품 뱅크! 국내 최대 전자부품 전문 쇼핑몰 - 아이씨뱅큐">
+	<meta property="og:locale" content="ko_KR">
+	
+	
+	
+		<link rel="canonical" href="https://www.icbanq.com/member/login.do?">
+	
+	
+	
+	<script src="https://cr.acecounter.com/Web/cookiesync.js?gc=BH5A44092979826&amp;rd=1669968805400"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-R9WSHNSDBW&amp;l=dataLayer&amp;cx=c"></script><script src="https://connect.facebook.net/signals/config/3087524944892622?v=2.9.89&amp;r=stable" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" defer="" src="https://cdn.megadata.co.kr/dist/prod/enp_tracker_self_hosted.min.js"></script><script src="https://cr.acecounter.com/Web/AceCounter_AW.js?gc=BH5A44092979826&amp;py=0&amp;gd=gtp7&amp;gp=8080&amp;up=NaPm_Ncisy&amp;rd=1669968803791"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-MWXQFHS"></script><script type="text/javascript" src="/pc/js/jquery-3.4.1.min.js"></script>
+	<script type="text/javascript" src="/pc/js/slick.min.js"></script>
+	<script type="text/javascript" src="/pc/js/popup.js?ver=20200227"></script>
+	<script type="text/javascript" src="/pc/js/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="/pc/js/validate/jquery.validate.min.js"></script>
+	<script type="text/javascript" src="/pc/js/validate/jquery.validation.alert.js"></script>
+	<script type="text/javascript" src="/pc/js/valids.min.js?ver=20200302"></script>
+	<script type="text/javascript" src="/pc/js/goProdDetail.js?ver=20200309"></script>
+	<script src="//developers.kakao.com/sdk/js/kakao.min.js"></script>
+	
+	<script>
+		$.ajaxSetup({cache:false}); //IE get 호출 시, 캐시 방지
+	</script>
+	
+	<script type="application/ld+json"> { "@context": "http://schema.org", "@type": "WebSite", "name": "아이씨뱅큐", "logo" : "https://www.icbanq.com/images/renew_pc/common/logo_newone2.jpg", "contactPoint" : [ { "@type" : "ContactPoint", "telephone" : "+82-0707-019-3900", "availableLanguage" : "Korean", "areaServed" : "KR", "contactType" : "customer support" } ] , "url": "https://www.icbanq.com", "sameAs": [ "https://www.facebook.com/icbanq", "https://blog.naver.com/icbanq", "https://cafe.naver.com/icbanq", "https://www.youtube.com/icbanq" ,"https://www.instagram.com/icbanq_inc/"] } </script>
+	
+	
+	 <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=UA-2874001-1"></script>
+	 <script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'UA-2874001-1');
+	</script>  -->
+	<script>
+	if (window.location.protocol != "https:" && (window.location.hostname).indexOf('icbanq.com') !== -1 && (window.location.hostname).indexOf('local') == -1){
+		window.location.href = "https:" + window.location.href.substring(window.location.protocol.length);
+	}
+	</script>
+	
+	<!-- ga 로그인정보 -->
+	<script>
+    window.dataLayer = window.dataLayer || [];
+    var isUserLogin = "";
+
+    if(isUserLogin=='0' || isUserLogin==''){
+	    window.dataLayer.push({
+	        'is_login': 'N'
+	    });	 	    	
+    }else{
+    	var  ic_member_type = '';
+    	var ic_shop_class = '';
+    	if(ic_member_type == 0){
+    		ic_member_type = "일반회원"; 		
+    	}else{
+    		ic_member_type = "기업회원";
+    	}
+    	if(ic_shop_class ==0){
+    		ic_shop_class = "일반등급";
+    	}else if(ic_shop_class == 1){
+    		ic_shop_class = "실버등급";
+    	}else if(ic_shop_class == 2){
+    		ic_shop_class = "골드등급";
+    	}else if(ic_shop_class == 3){
+    		ic_shop_class = "플래티넘등급";
+    	}else if(ic_shop_class == 9){
+    		ic_shop_class = "다이아등급";
+    	}
+    	
+		window.dataLayer.push({
+	        'is_login': 'Y',
+	        'user_id': '',
+	        'class':ic_shop_class,
+	        'reg_date':'',
+	        'class_name':'',
+	        'member_type':ic_member_type,
+	        'last_v_date':'',
+	        'user_addr':'',  
+	    }); 
+    }
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MWXQFHS');</script>
+<!-- End Google Tag Manager -->
+<meta name="google-site-verification" content="Yn3Hpbd3urezhU3JXaZdKNzKy_WgXsYWyNeXS1U0bqs">
+<meta http-equiv="origin-trial" content="A751Xsk4ZW3DVQ8WZng2Dk5s3YzAyqncTzgv+VaE6wavgTY0QHkDvUTET1o7HanhuJO8lgv1Vvc88Ij78W1FIAAAAAB7eyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGV0YWdtYW5hZ2VyLmNvbTo0NDMiLCJmZWF0dXJlIjoiUHJpdmFjeVNhbmRib3hBZHNBUElzIiwiZXhwaXJ5IjoxNjgwNjUyNzk5LCJpc1RoaXJkUGFydHkiOnRydWV9"><script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1070696702/?random=1669968803918&amp;cv=11&amp;fst=1669968803918&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=2wgbu0&amp;u_w=1920&amp;u_h=1080&amp;hn=www.googleadservices.com&amp;frm=0&amp;url=https%3A%2F%2Fwww.icbanq.com%2Fmember%2Flogin.do&amp;tiba=LOGIN%20-%20%EA%B5%AD%EB%82%B4%20%EC%B5%9C%EB%8C%80%20%EC%A0%84%EC%9E%90%EB%B6%80%ED%92%88%EC%87%BC%ED%95%91%EB%AA%B0%20%EC%95%84%EC%9D%B4%EC%94%A8%EB%B1%85%ED%81%90&amp;uaw=0&amp;rfmt=3&amp;fmt=4"></script><script src="https://cdn.megadata.co.kr/js/socialLink/social_sns_config_min.js" type="text/javascript" defer="" async=""></script></head>
+<body>
+	<div id="wrap">
+		
+		
+		
+<script src="//developers.kakao.com/sdk/js/kakao.min.js"></script>
+<script type="text/javascript" src="/pc/js/jquery.cookie.js"></script>
+
+
+<script>
+var myKeywords; 
+$(document).ready(function() {
+	headerSearch();
+	setMainKeyword();
+});
+
+function setMainKeyword() {
+	$.ajax({
+        type: 'get',
+        url: '/A02_product/hotKeywordList.do',
+        success: function(data){
+        	if (data.length > 0) {
+        		$('.s_popular').children('ul').empty();
+        		for (var i=0; i<data.length; i++) {
+        			$('.s_popular').children('ul').append('<li><a href="javascript:keywordSearch(\''+data[i].EXPOSE_KEYWORD+'\');"><span class="num">'+data[i].KRANK+'</span>['+ data[i].EXPOSE_KEYWORD +']</a></li>');	
+        		}
+        	}
+        },
+		error : function(jqxHR, textStatus, errorThrown){
+        	console.log('ERR')
+        }
+    });
+	
+	if ($.cookie('MY_KEYWORDS') != undefined) {
+		myKeywords = $.cookie('MY_KEYWORDS').split(',');
+		myKeywords.reverse();
+		
+		for (var i=0; i<myKeywords.length; i++) {
+			if (myKeywords[i] != '') {
+				var keyword = myKeywords[i].split('||')[0];
+				var date = myKeywords[i].split('||')[1];
+				
+				$('.s_recent').children('ul').append("<li><a href='javascript:keywordSearch(\""+keyword+"\");'>"+keyword+"</a><button type='button' onclick='myKeywordDel(\""+keyword+"\", this);'>닫기</button></li>");	
+			}
+		}	
+	}
+}
+
+function myKeywordDel(keyword, tar) {
+	myKeywords = $.grep(myKeywords, function(val) {
+		if (val.split('||')[0] != keyword) {
+			return val;
+		}
+	});
+
+	$.removeCookie("MY_KEYWORDS");
+	$.cookie('MY_KEYWORDS', myKeywords.join(','), {path: "/"});
+	$(tar).closest('li').remove();
+}
+
+function keywordSearch(keyword) {
+	//location.href="/A02_product/totalSearchList.do?hdKeyword=" + keyword
+	var form = document.createElement("form");
+    form.setAttribute("charset", "UTF-8");
+    form.setAttribute("method", "get");  //Post 방식
+    form.setAttribute("action", "/A02_product/totalSearchList.do"); //요청 보낼 주소
+
+    var hiddenField = document.createElement("input");
+    hiddenField.setAttribute("type", "hidden");
+    hiddenField.setAttribute("name", "hdKeyword");
+    hiddenField.setAttribute("value", keyword);
+    form.appendChild(hiddenField);
+
+    document.body.appendChild(form);
+    form.submit();
+}
+
+//푸터에서 검색어 입력시 상단에도 반영할 수 있게 수정한다.
+function copySearchTextHd(sno){
+	if(sno == 1){
+		var hdtext = $('#hdKeyword_foot').val();
+		$('#inp_hd_search').val(hdtext);
+	}
+	else{
+		var hdtext = $('#inp_hd_search').val();
+		$('#hdKeyword_foot').val(hdtext);
+	}
+}
+
+//자동완성을 클릭할 때 완성시켜주기
+function onToTextHd(keyword){
+	$('#inp_hd_search').val(keyword);
+	$('#hdKeyword_foot').val(keyword);
+}
+
+function fnTotalSearch() {
+	if ($('#inp_hd_search').val() == '') {
+		alert('검색어를 입력하세요.');
+		return;
+	}
+
+	var inp_hd_search =  $('#inp_hd_search').val();
+	inp_hd_search =inp_hd_search.replace(/\</g, "&lt;");
+	inp_hd_search = inp_hd_search.replace(/\>/g, "&gt;");  
+	$('#inp_hd_search').val(inp_hd_search);
+	
+	//location.href="/A02_product/totalSearchList.do?hdKeyword=" + $('#inp_hd_search').val();
+	
+	var form = document.createElement("form");
+    form.setAttribute("charset", "UTF-8");
+    form.setAttribute("method", "get");  //Post 방식
+    form.setAttribute("action", "/A02_product/totalSearchList.do"); //요청 보낼 주소
+
+    var hiddenField = document.createElement("input");
+    hiddenField.setAttribute("type", "hidden");
+    hiddenField.setAttribute("name", "hdKeyword");
+    hiddenField.setAttribute("value", $('#inp_hd_search').val());
+    form.appendChild(hiddenField);
+
+    document.body.appendChild(form);
+    form.submit();
+}
+
+var before_keyword = '';
+function headerSearch(){
+	var $mSearch = $('.write_area');
+	var $searchView = $('.search_focus');
+	//var $writeMask = $('.write_mask');
+	var $layerClose = $('.btn_layerClose');
+	
+	$(document).on('keyup click', '#inp_hd_search', function() {
+		var keyword = $mSearch.find('#inp_hd_search').val();
+
+	
+		
+		
+		if ($mSearch.find('#inp_hd_search').val() != "") {
+			
+			$searchView.find('.write_view').addClass('active');
+			$searchView.find('.click_view').removeClass('active');
+			
+			before_keyword = keyword;
+			var byProdCode =  (keyword.toUpperCase().indexOf("P0") == 0);
+			var  searchUrl  =  byProdCode?  '/A02_product/autoProdcodeList.do' :'/A02_product/autoKeywordList.do';
+			
+			$.ajax({
+		        type: 'get', 
+		        url: searchUrl,
+		        data: {'keyword' : keyword},
+		        success: function(data){
+		        	
+		        	if(byProdCode){
+		        		
+		        		$('.w_dep_list').empty();
+		        		
+		        		
+		        		if (data.autoList.length > 0) {
+			        		var html = "";
+			        		for (var i=0; i<data.autoList.length; i++) {
+			        			   
+			        			var re_word = data.autoList[i].PROD_CODE; 
+			        			
+				        		
+				        		var keyword_up = keyword.toUpperCase();
+				        		var keyword_dp = keyword.toLowerCase();
+				        		
+				        		if(re_word.indexOf(keyword_up) != -1){
+				        			re_word = re_word.replace(keyword_up, '<span class="blur_search_mark">'+keyword_up+'</span>');	
+				        		}
+				        		else if(re_word.indexOf(keyword_dp) != -1){
+				        			re_word = re_word.replace(keyword_dp, '<span class="blur_search_mark">'+keyword_dp+'</span>');	
+				        		}
+				        		
+				        
+				        		html += '<li>';
+									html += '<a href="javascript:keywordSearch(\''+data.autoList[i].PROD_CODE+'\');">';
+										html += '<div class="w_txt">';
+											html += '<p>' + re_word;
+											if(data.autoList[i].PROD_NAME != ''){
+												html += '<span class="st_prodnames"> '+data.autoList[i].PROD_NAME+'</span>';
+											}
+											html += '</p>'
+											html += '<span class="w_cost"><strong>' + comma(Math.floor(data.autoList[i].PROD_PRICES)) + '</strong> 원</span>';
+										html += '</div>';
+									html += '</a>';
+								html += '</li>';
+			        		}
+			        		$('.w_dep_list').append(html);
+		        		}
+		        		$('.w_dep1').empty();
+		        		$('.w_dep1').hide();
+		        		$('.w_dep2').empty();
+		        		$('.w_dep2').hide();
+		        		return ;
+		        		
+		        	}else{
+		        		
+		        		$('.w_dep1').show();
+		        		$('.w_dep2').show();
+		        		
+		        	}
+		        	
+		        	$('.w_dep_list').empty();
+		        	//resultList
+		        	
+		        	/*
+		        	if (data.autoList.length > 0) {
+		        		
+		        		$('#w_dep_list').empty();
+		        		var html = "";
+		        		for (var i=0; i<data.autoList.length; i++) {
+		        			
+		        			var re_word = data.autoList[i].PROD_NAME;
+		        			
+		        			var keyword_up = keyword.toUpperCase();
+			        		var keyword_dp = keyword.toLowerCase();
+			        		
+			        		if(re_word.indexOf(keyword_up) != -1){
+			        			re_word = re_word.replace(keyword_up, '<span class="blur_search_mark">'+keyword_up+'</span>');	
+			        		}
+			        		else if(re_word.indexOf(keyword_dp) != -1){
+			        			re_word = re_word.replace(keyword_dp, '<span class="blur_search_mark">'+keyword_dp+'</span>');	
+			        		}
+		        			
+			        		var re_prod_image1 = data.autoList[i].PROD_IMAGE;
+			        		
+		        			if(re_prod_image1.indexOf('http') == -1){
+		        				re_prod_image1= '/icdownload/data/ICBShop/Product/'+re_prod_image1;
+		        			}
+		   
+		        			
+		        			
+		        			html += '<li>';
+								html += '<a href="/A02_product/totalSearchList.do?hdKeyword='+data.autoList[i].PROD_NAME+'" onclick="onToTextHd(\''+data.autoList[i].PROD_NAME+'\')">';
+									html += '<div class="w_thum"><img src="'+re_prod_image1+'" alt="'+data.autoList[i].PROD_NAME+'" onerror="this.src=\'/images/renew_pc/ready_product.gif\'" /></div>';
+									html += '<div class="w_txt">';
+										html += '<p>' + re_word + '</p>';
+										html += '<span class="w_cost"><strong>' + comma(Math.floor(data.autoList[i].PROD_PRICE)) + '</strong> 원</span>';
+									html += '</div>';
+								html += '</a>';
+							html += '</li>';
+		        		}
+		        		$('.w_dep_list').append(html);
+		        	}
+		        	*/
+					if (data.resultList != null && data.resultList.length > 0) {
+		        		
+		        		$('#w_dep_list').empty();
+		        		var html = "";
+		       
+		        		var rsize = data.resultList.length > 3 ? 3 : data.resultList.length;
+		        		
+		        		for (var i=0; i<rsize; i++) {
+		        			
+		        			var re_word = data.resultList[i].prod_name2;
+		        			
+		        			var keyword_up = keyword.toUpperCase();
+			        		var keyword_dp = keyword.toLowerCase();
+			        		
+			        		if(re_word.indexOf(keyword_up) != -1){
+			        			re_word = re_word.replace(keyword_up, '<span class="blur_search_mark">'+keyword_up+'</span>');	
+			        		}
+			        		else if(re_word.indexOf(keyword_dp) != -1){
+			        			re_word = re_word.replace(keyword_dp, '<span class="blur_search_mark">'+keyword_dp+'</span>');	
+			        		}
+		        			
+			        		var re_prod_image1 = data.resultList[i].prod_image1;
+			        		
+			        		console.log(data.resultList[i].prod_code + " and " + re_prod_image1);
+			        		
+		        			if(re_prod_image1.indexOf('http') == -1){
+		        				re_prod_image1= '/icdownload/data/ICBShop/Product/'+re_prod_image1;
+		        			}
+		   
+		        			
+		        			html += '<li>';
+		        			html += '<a href="javascript:keywordSearch(\''+data.resultList[i].prod_name2+'\');">';
+								html += '<a href="javascript:keywordSearch(\''+data.resultList[i].prod_name2+'\');" onclick="onToTextHd(\''+data.resultList[i].prod_name2+'\')">';
+									html += '<div class="w_thum"><img src="'+re_prod_image1+'" alt="'+data.resultList[i].prod_name2+'" onerror="this.src=\'/images/renew_pc/ready_product.gif\'" /></div>';
+									html += '<div class="w_txt">';
+										html += '<p>' + re_word + '</p>';
+										html += '<span class="w_cost"><strong>' + comma(Math.floor(data.resultList[i].prod_priceS)) + '</strong> 원</span>';
+									html += '</div>';
+								html += '</a>';
+							html += '</li>';
+		        		}
+		        		
+		        		$('.w_dep_list').append(html);
+		        	}
+		        	
+		        	
+		        	
+					
+		        	$('.w_dep1').empty();
+		        	
+		        	/*
+		        	if (data.keywordList.length > 0 ) {
+		        		var html = "";
+		        		
+		        		
+		        		for (var i=0; i<data.keywordList.length; i++) {
+		        			
+
+			        		var re_word = data.keywordList[i].PROD_NAME;
+		        			
+			        		var keyword_up = keyword.toUpperCase();
+			        		var keyword_dp = keyword.toLowerCase();
+			        		
+			        		if(re_word.indexOf(keyword_up) != -1){
+			        			re_word = re_word.replace(keyword_up, '<span class="blur_search_mark">'+keyword_up+'</span>');	
+			        		}
+			        		else if(re_word.indexOf(keyword_dp) != -1){
+			        			re_word = re_word.replace(keyword_dp, '<span class="blur_search_mark">'+keyword_dp+'</span>');	
+			        		}
+			        		
+		        			html += '<li><a href="/A02_product/totalSearchList.do?hdKeyword='+data.keywordList[i].PROD_NAME+'" onclick="onToTextHd(\''+data.autoList[i].PROD_NAME+'\')">'+re_word+'</a></li>'
+		        			
+		        		}
+		        		$('.w_dep1').append(html);
+		        	}
+		        	*/
+		        	
+		        	if (data.resultList != null && data.resultList.length > 0 ) {
+		        		var html = "";
+		        		
+		        		
+		        		for (var i=0; i<data.resultList.length; i++) {
+		        			
+
+			        		var re_word = data.resultList[i].prod_name2;
+		        			
+			        		var keyword_up = keyword.toUpperCase();
+			        		var keyword_dp = keyword.toLowerCase();
+			        		
+			        		if(re_word.indexOf(keyword_up) != -1){
+			        			re_word = re_word.replace(keyword_up, '<span class="blur_search_mark">'+keyword_up+'</span>');	
+			        		}
+			        		else if(re_word.indexOf(keyword_dp) != -1){
+			        			re_word = re_word.replace(keyword_dp, '<span class="blur_search_mark">'+keyword_dp+'</span>');	
+			        		}
+			        		
+		        			html += '<li><a href="javascript:keywordSearch(\''+data.resultList[i].prod_name2+'\');" onclick="onToTextHd(\''+data.resultList[i].prod_name2+'\')">'+re_word+'</a></li>'
+		        			
+		        		}
+		        		$('.w_dep1').append(html);
+		        	}
+		   
+		        	//카테고리
+		        	$('.w_dep2').empty();
+		        	
+		        	if (data.catgStep1List != undefined && data.catgList != undefined
+		        		&& data.catgStep1List.length > 0 && data.catgList.length > 0) {
+		        		
+		        		var obj = new Array();
+		        		for (var i=0 ; i<data.catgList.length; i++) {
+		        			obj.push(data.catgList[i].step1);
+		        		}
+		        		obj = obj.reduce(function(a,b){if(a.indexOf(b)<0)a.push(b);return a;},[]);
+		        		
+		        		var html = "";
+		        		for (var i=0; i<data.catgStep1List.length; i++) {
+		        			if ($.inArray(data.catgStep1List[i].split('@@')[0], obj) != -1) {
+								html +=	'<li>';
+								html +=	'<p>'+data.catgStep1List[i].split('@@')[1]+'</p>';
+								html +=	'<div class="dep2_con">';
+								
+								for (var j=0; j<data.catgList.length; j++) {
+									if (data.catgStep1List[i].split('@@')[0] == data.catgList[j].step1) {
+										
+										var re_word = data.catgList[j].catg_name;
+					        			
+						        		var keyword_up = keyword.toUpperCase();
+						        		var keyword_dp = keyword.toLowerCase();
+						        		
+						        		if(re_word.indexOf(keyword_up) != -1){
+						        			re_word = re_word.replace(keyword_up, '<span class="blur_search_mark">'+keyword_up+'</span>');	
+						        		}
+						        		else if(re_word.indexOf(keyword_dp) != -1){
+						        			re_word = re_word.replace(keyword_dp, '<span class="blur_search_mark">'+keyword_dp+'</span>');	
+						        		}
+						        		
+										html += '<a href="/A02_product/productList.do?cateCode='+data.catgList[j].catg_code+'">'+ re_word +'</a>';
+									}
+			        			}	
+								
+								html += '</div>';
+								html +=	'</li>';;
+							}
+		        		
+			        	}
+		        		$('.w_dep2').append(html);
+		        	}
+		        },
+				error : function(jqxHR, textStatus, errorThrown){
+		        	console.log('ERR')
+		        }
+		    });	
+		}
+		else{
+			$searchView.find('.click_view').addClass('active');
+			$searchView.find('.write_view').removeClass('active');
+		}
+		
+		
+	});
+
+
+	$mSearch.find('#inp_hd_search').on('click',function(){
+		if($(this).val() == ""){
+			$searchView.find('.click_view').addClass('active');
+			$searchView.find('.write_view').removeClass('active');
+			//$writeMask.addClass('active');
+		}
+		else{
+			$searchView.find('.write_view').addClass('active');
+			$searchView.find('.click_view').removeClass('active');
+		}
+	});
+
+	$mSearch.on('mouseleave',function(){
+		//$writeMask.removeClass('active');
+		$searchView.find('.click_view').removeClass('active');
+		$searchView.find('.write_view').removeClass('active');
+	});
+
+	$layerClose.on('click',function(){
+		$(this).closest('.click_view').removeClass('active');
+		$(this).closest('.write_view').removeClass('active');
+		//$writeMask.removeClass('active');
+	});
+	
+	//$writeMask.on('click',function(){
+		//$layerClose.click();
+	//})
+}
+
+function comma(str) {
+    str = String(str);
+    return str.replace(/(\d)(?=(?:\d{3})+(?!\d))/g, '$1,');
+}
+
+
+
+</script>
+
+<header id="header">
+	<div class="head">
+		<div>
+			<h1><a href="/" data-ga-event="click_ci"><img src="/images/renew_pc/common/logo_newone2.jpg" alt="전자부품쇼핑몰 아이씨뱅큐"></a></h1>
+			<div class="search_wrap">
+				<div class="write_mask"></div>
+				<div class="write_area">
+					<fieldset>
+						<legend>검색</legend>
+						<input type="text" id="inp_hd_search" onblur="copySearchTextHd(2);" value="" name="hdKeyword" placeholder="국내최대 1,000만개 상품 보유 , 5만원 이상 무료배송!" onkeypress="if(event.keyCode == 13) {fnTotalSearch(); return false;}" maxlength="100">
+						<a href="javascript:void(0);" class="btn_search" onclick="fnTotalSearch()">검색</a>
+						<div class="search_focus">
+							<div class="click_view">
+								<div class="s_popular">
+									<h3>인기검색어</h3>
+									<ul><li><a href="javascript:keywordSearch('라즈베리파이');"><span class="num">1</span>[라즈베리파이]</a></li><li><a href="javascript:keywordSearch('마이크로비트');"><span class="num">2</span>[마이크로비트]</a></li><li><a href="javascript:keywordSearch('라떼판다');"><span class="num">3</span>[라떼판다]</a></li><li><a href="javascript:keywordSearch('LED');"><span class="num">4</span>[LED]</a></li><li><a href="javascript:keywordSearch('아두이노');"><span class="num">5</span>[아두이노]</a></li><li><a href="javascript:keywordSearch('스위치');"><span class="num">6</span>[스위치]</a></li><li><a href="javascript:keywordSearch('방열판');"><span class="num">7</span>[방열판]</a></li><li><a href="javascript:keywordSearch('릴레이');"><span class="num">8</span>[릴레이]</a></li><li><a href="javascript:keywordSearch('스피커');"><span class="num">9</span>[스피커]</a></li><li><a href="javascript:keywordSearch('저항');"><span class="num">10</span>[저항]</a></li></ul>
+								</div>
+								<div class="s_recent">
+									<h3>최근검색어</h3>
+									<ul class="has_data">
+									</ul>
+									<!-- STR 검색어가 없을때 -->
+									<!-- <div class="none_data">최근검색어가 없습니다.</div> -->
+									<!-- END 검색어가 없을때 -->
+								</div>
+								<div class="s_close">
+									<button type="button" class="btn_layerClose">닫기</button>
+								</div>
+							</div>
+
+							<div class="write_view">
+								<div class="w_dep_wrap">
+									<ul class="w_dep1">
+									</ul>
+									<ul class="w_dep2">
+									</ul>
+								</div>
+								<ul class="w_dep_list">
+								</ul>
+								<div class="s_close">
+									<button type="button" class="btn_layerClose">닫기</button>
+								</div>
+							</div>
+
+						</div>
+					</fieldset>
+				</div>
+			</div>
+			<div class="head_banner">
+				<button type="button" class="btn_prev slick-arrow" style="">뒤로가기</button>
+				<div class="single-item-header slide slick-initialized slick-slider"><div class="slick-list"><div class="slick-track" style="opacity: 1; width: 2295px; transform: translate3d(-765px, 0px, 0px);"><div class="slick-slide slick-cloned" data-slick-index="-1" aria-hidden="true" tabindex="-1" style="width: 255px;"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/A07_event/eventPlanView.do?no=55&amp;curPage=1&amp;pageScale=6" data-ga-event="click_top_sub_banner" data-banner-name="학교연구소" onclick="addBannersClick(1,560);" tabindex="-1"><img src="/icdownload/A01/B06/202009/18503e265d0b4fce82529ad8e16ce2ac.jpg" alt=""></a></div></div></div><div class="slick-slide" data-slick-index="0" aria-hidden="true" style="width: 255px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/P012541698?&amp;extcode=M671&amp;ocucode=M671" data-ga-event="click_top_sub_banner" data-banner-name="라즈베리파이 피코" onclick="addBannersClick(1,671);" tabindex="-1"><img src="/icdownload/A01/B06/202107/bc5fd0cb2e654123866451d0d446ffac.png" alt=""></a></div></div></div><div class="slick-slide" data-slick-index="1" aria-hidden="true" style="width: 255px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/A02_product/productList.do?cateCode=102&amp;catgStep=1" data-ga-event="click_top_sub_banner" data-banner-name="반도체" onclick="addBannersClick(1,279);" tabindex="-1"><img src="/icdownload/A01/B06/202110/ab2b0aa4260f41a5bec28822b5c16ed6.png" alt=""></a></div></div></div><div class="slick-slide slick-current slick-active" data-slick-index="2" aria-hidden="false" style="width: 255px;"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/A05_templete/templeteList.do?t_idx=204&amp;catg_code=101144133&amp;ocucode=M572" data-ga-event="click_top_sub_banner" data-banner-name="허스키렌즈" onclick="addBannersClick(1,672);" tabindex="0"><img src="/icdownload/A01/B06/202110/4cecd3a9637648c88bc89362ff786c3e.png" alt=""></a></div></div></div><div class="slick-slide" data-slick-index="3" aria-hidden="true" tabindex="-1" style="width: 255px;"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/A07_event/eventPlanView.do?no=55&amp;curPage=1&amp;pageScale=6" data-ga-event="click_top_sub_banner" data-banner-name="학교연구소" onclick="addBannersClick(1,560);" tabindex="-1"><img src="/icdownload/A01/B06/202009/18503e265d0b4fce82529ad8e16ce2ac.jpg" alt=""></a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="4" aria-hidden="true" tabindex="-1" style="width: 255px;"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/P012541698?&amp;extcode=M671&amp;ocucode=M671" data-ga-event="click_top_sub_banner" data-banner-name="라즈베리파이 피코" onclick="addBannersClick(1,671);" tabindex="-1"><img src="/icdownload/A01/B06/202107/bc5fd0cb2e654123866451d0d446ffac.png" alt=""></a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="5" aria-hidden="true" tabindex="-1" style="width: 255px;"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/A02_product/productList.do?cateCode=102&amp;catgStep=1" data-ga-event="click_top_sub_banner" data-banner-name="반도체" onclick="addBannersClick(1,279);" tabindex="-1"><img src="/icdownload/A01/B06/202110/ab2b0aa4260f41a5bec28822b5c16ed6.png" alt=""></a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="6" aria-hidden="true" tabindex="-1" style="width: 255px;"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/A05_templete/templeteList.do?t_idx=204&amp;catg_code=101144133&amp;ocucode=M572" data-ga-event="click_top_sub_banner" data-banner-name="허스키렌즈" onclick="addBannersClick(1,672);" tabindex="-1"><img src="/icdownload/A01/B06/202110/4cecd3a9637648c88bc89362ff786c3e.png" alt=""></a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="7" aria-hidden="true" tabindex="-1" style="width: 255px;"><div><div style="width: 100%; display: inline-block;"><a href="https://www.icbanq.com/A07_event/eventPlanView.do?no=55&amp;curPage=1&amp;pageScale=6" data-ga-event="click_top_sub_banner" data-banner-name="학교연구소" onclick="addBannersClick(1,560);" tabindex="-1"><img src="/icdownload/A01/B06/202009/18503e265d0b4fce82529ad8e16ce2ac.jpg" alt=""></a></div></div></div></div></div></div>
+				<button type="button" class="btn_next slick-arrow" style="">앞으로가기</button>
+			</div>
+		</div>
+	</div>
+	<div class="utill_wrap">
+		<div>
+			<div class="head_notice slick-initialized slick-slider slick-vertical" style=""><div class="slick-list" style="height: 43.7969px;"><div class="slick-track" style="opacity: 1; height: 482px; transform: translate3d(0px, -218px, 0px);"><div class="slick-slide slick-cloned" data-slick-index="-1" aria-hidden="true" tabindex="-1" style="width: 520px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=543" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="제27기 정기주주총회 소집통지서" tabindex="-1">제27기 정기주주총회 소집통지서</a></div></div></div><div class="slick-slide" data-slick-index="0" aria-hidden="true" style="width: 520px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=548" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="[11월 신용카드 무이자 행사 안내]" tabindex="-1">[11월 신용카드 무이자 행사 안내]</a></div></div></div><div class="slick-slide" data-slick-index="1" aria-hidden="true" style="width: 520px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=544" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="★제 3회 코딩코치워크샵 선정자 발표★" tabindex="-1">★제 3회 코딩코치워크샵 선정자 발표★</a></div></div></div><div class="slick-slide" data-slick-index="2" aria-hidden="true" style="width: 520px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=542" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="아이씨뱅큐 앱 런칭 기념! 앱 로그인하면 쿠폰 쏜다!?" tabindex="-1">아이씨뱅큐 앱 런칭 기념! 앱 로그인하면 쿠폰 쏜다!?</a></div></div></div><div class="slick-slide" data-slick-index="3" aria-hidden="true" style="width: 520px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=541" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="물류 센터 이전으로 인한 방문수령 장소 변경 안내" tabindex="-1">물류 센터 이전으로 인한 방문수령 장소 변경 안내</a></div></div></div><div class="slick-slide slick-current slick-active" data-slick-index="4" aria-hidden="false" style="width: 520px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=543" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="제27기 정기주주총회 소집통지서" tabindex="0">제27기 정기주주총회 소집통지서</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="5" aria-hidden="true" tabindex="-1" style="width: 520px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=548" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="[11월 신용카드 무이자 행사 안내]" tabindex="-1">[11월 신용카드 무이자 행사 안내]</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="6" aria-hidden="true" tabindex="-1" style="width: 520px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=544" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="★제 3회 코딩코치워크샵 선정자 발표★" tabindex="-1">★제 3회 코딩코치워크샵 선정자 발표★</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="7" aria-hidden="true" tabindex="-1" style="width: 520px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=542" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="아이씨뱅큐 앱 런칭 기념! 앱 로그인하면 쿠폰 쏜다!?" tabindex="-1">아이씨뱅큐 앱 런칭 기념! 앱 로그인하면 쿠폰 쏜다!?</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="8" aria-hidden="true" tabindex="-1" style="width: 520px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=541" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="물류 센터 이전으로 인한 방문수령 장소 변경 안내" tabindex="-1">물류 센터 이전으로 인한 방문수령 장소 변경 안내</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="9" aria-hidden="true" tabindex="-1" style="width: 520px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=543" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="제27기 정기주주총회 소집통지서" tabindex="-1">제27기 정기주주총회 소집통지서</a></div></div></div></div></div></div>
+			<div class="utill">
+				
+				
+					
+					<input type="hidden" id="isUserLoginEx" value="0">
+					
+					<a href="/member/login.do" data-ga-event="click_top_menu" data-menu-name="로그인">로그인</a>
+					<a href="/A11_customer/index.do" data-ga-event="click_top_menu" data-menu-name="고객센터">고객센터</a>
+					<a href="/A10_mypage/index.do" data-ga-event="click_top_menu" data-menu-name="마이페이지">마이페이지</a>
+					<a href="/member/login_memship_intro.do" data-ga-event="click_top_menu" data-menu-name="회원가입">회원가입</a>
+					
+				
+				
+				<a href="/A10_mypage/shoppingmall.do" data-ga-event="click_top_menu" data-menu-name="주문조회">주문조회</a>
+				<a href="/paymentorder/basket.do" class="s_basket" data-ga-event="click_top_menu" data-menu-name="장바구니">장바구니 <span class="num">0</span></a>
+			</div>
+		</div>
+	</div>
+	<div id="gnb">
+		<div>
+			<div class="catagory_mask"></div>
+			<div class="catagory_wrap">
+				
+				<input type="hidden" id="dpid_use_" value="">
+				<button type="button" class="catagory_btn" onmouseover="getNextCatgNodes('');">전체 카테고리</button>
+				<ul class="catagory_list">
+					
+					
+				</ul>
+			</div>
+			<nav class="gnb_menu">
+				
+				<ul><li><a href="/A02_request/index.do" onclick="addBannersClick(11, 'BYNXJNB')" data-ga-event="click_gnb" data-link-text="B2B 견적서비스"><p style="color:#FF1738;">B2B 견적서비스</p></a></li><li><a href="/A04_artwork/pcb.do?myorder=3&amp;section=1" onclick="addBannersClick(11, 'XUPYUIX')" data-ga-event="click_gnb" data-link-text="아트웍/PCB/SMT"><p style="color:#000000;background-image:url('/images/renew_pc/artwork_mark.png');background-repeat:no-repeat;background-position:26px 0px">아트웍/PCB/SMT</p></a></li><li><a href="/A05_templete/templeteList.do?t_idx=11&amp;order=1&amp;ocucode=M43" onclick="addBannersClick(11, 'WJWLXPE')" data-ga-event="click_gnb" data-link-text="오픈 H/W몰"><p style="color:#000000;">오픈 H/W몰</p></a></li><li><a href="/A05_templete/templeteList.do?t_idx=179" onclick="addBannersClick(11, 'BQIYUVN')" data-ga-event="click_gnb" data-link-text="코딩교육몰"><p style="color:#000000;">코딩교육몰</p></a></li><li><a href="/A07_event/eventPlanList.do" onclick="addBannersClick(11, 'YTXPNBH')" data-ga-event="click_gnb" data-link-text="이벤트/기획전"><p style="color:#000000;">이벤트/기획전</p></a></li><li><a href="/A03_webinar/B04_webiYoutube/youtube_list.do?act=6" onclick="addBannersClick(11, 'OGDJEVI')" data-ga-event="click_gnb" data-link-text="유튜브 DIY컨텐츠"><p style="color:#000000;">유튜브 DIY컨텐츠</p></a></li><li><a href="/A03_webinar/index.do" onclick="addBannersClick(11, 'QXZLPAE')" data-ga-event="click_gnb" data-link-text="웨비나/체험단"><p style="color:#000000;">웨비나/체험단</p></a></li><li><a href="https://cafe.naver.com/icbanq?iframe_url=/ArticleList.nhn%3Fsearch.clubid=24792658%26search.menuid=16%26search.boardtype=Q" target="_blank" onclick="addBannersClick(11, 'YKLULIU')" data-ga-event="click_gnb" data-link-text="기술문의"><p style="color:#000000;">기술문의</p></a></li></ul>
+			</nav>
+		</div>
+	</div>
+</header>
+
+		
+		
+		
+		
+		<div id="container">
+		
+		
+
+<div id="quick">
+	<ul class="logos"><li><a href="https://www.icbanq.com/A05_templete/templeteList.do?t_idx=133&amp;catg_code=101135133&amp;key_idx=&amp;order=&amp;orderby=&amp;search_price_min=&amp;search_price_max=&amp;searchtext=&amp;sprod_con1=&amp;sprod_con2=&amp;sprod_con3=&amp;sprod_con&amp;extcode=M716&amp;ocucode=M716" onclick="addBannersClick(1,716);" data-ga-event="click_left_quick_banner" data-banner-name="나두이노_좌측상단"><img src="/icdownload/A01/B06/202202/dde2063f0d584e97a9451492832778be.png" alt=""></a></li><li><a href="https://www.icbanq.com/A05_templete/templeteList.do?t_idx=163&amp;catg_code=101144117&amp;order=4&amp;key_idx=4068&amp;ocucode=M257" onclick="addBannersClick(1,257);" data-ga-event="click_left_quick_banner" data-banner-name="마퀸 좌측상단"><img src="/icdownload/A01/B06/202110/88c000b2044e4302813341f7975e2d21.jpg" alt="마퀸 좌측상단"></a></li><li><a href="https://www.icbanq.com/A05_templete/templeteList.do?t_idx=170&amp;ocucode=M527" onclick="addBannersClick(1,527);" data-ga-event="click_left_quick_banner" data-banner-name="HMI LCD"><img src="/icdownload/A01/B06/202110/8f0a805343f14384885d420b979a0e95.jpg" alt=""></a></li><li><a href="https://www.icbanq.com/A05_templete/templeteList.do?t_idx=187&amp;ocucode=M540" onclick="addBannersClick(1,540);" data-ga-event="click_left_quick_banner" data-banner-name="리튬폴리머_메인_03"><img src="/icdownload/A01/B06/202004/586381f844db473d8a34a48a9c1de74b.jpg" alt=""></a></li><li><a href="https://www.icbanq.com/A05_templete/templeteList.do?t_idx=173&amp;ocucode=M541" onclick="addBannersClick(1,541);" data-ga-event="click_left_quick_banner" data-banner-name="LCD_MAIN_07"><img src="/icdownload/A01/B06/202004/74dd5744421344119770025933685d81.jpg" alt=""></a></li></ul>
+	
+	<div class="qs">
+		<h3>Quick</h3>
+		<ul>
+			<li>
+				<a href="/A10_mypage/B05_myService/card.do" data-ga-event="click_left_quick_menu" data-menu-name="맞춤결제">
+					<img src="/images/renew_pc/common/icon/ico_quick_btm1.png" alt="맞춤결제">
+				</a>
+			</li>
+			<li>
+				<a href="/footer_menu/tax.do" data-ga-event="click_left_quick_menu" data-menu-name="세금계산서">
+					<img src="/images/renew_pc/common/icon/ico_quick_btm2.png" alt="세금계산서">
+				</a>
+			</li>
+			<li>
+				<a href="/A07_event/eventPlanView.do?no=57&amp;curPage=1&amp;pageScale=6" data-ga-event="click_left_quick_menu" data-menu-name="후불구매">
+					<img src="/images/renew_pc/common/icon/ico_quick_btm3.png" alt="후불구매">
+				</a>
+			</li>
+			<li>
+				<a href="/footer_menu/inquiry.do" data-ga-event="click_left_quick_menu" data-menu-name="입점문의">
+					<img src="/images/renew_pc/common/icon/ico_quick_btm4.png" alt="입점문의">
+				</a>
+			</li>
+		</ul>
+	</div>
+</div>
+<script type="text/javascript">
+cateQuickUrl();
+function cateQuickUrl(){
+	var spiIdx = document.location.href;
+	var $quick = $('#quick');
+	var cateUrl = '/A01_category/';
+	var seminarUrl = '/A03_webinar/';
+	var requestUrl = '/A02_request/';
+	var artworkUrl = '/A04_artwork/';
+	var isProdView = spiIdx.split('/');
+	var lastUrl = isProdView[isProdView.length-1];
+	if(lastUrl.substring(0,1) == 'P' && !isNaN(parseInt(lastUrl.substring(1))) == true){
+		$quick.addClass('category');
+	}else if(spiIdx.indexOf(seminarUrl) != -1 || spiIdx.indexOf(requestUrl) != -1 ||  spiIdx.indexOf(artworkUrl) != -1 ){
+		$quick.addClass('seminar');
+	}
+}
+//]]>
+</script>
+		
+		
+		
+<div id="quickBanner">
+	<ul><li class=""><a href="https://www.icbanq.com/A04_artwork/pcb.do?myorder=3&amp;section=3" onclick="addBannersClick(1,682);" target="_blank" data-ga-event="click_right_quick_banner" data-banner-name="PCB 메인서브_2"><img src="/icdownload/A01/B06/202205/09f225ef87ee45ff86d57b099a1f2515.jpg" alt=""></a></li><li class=""><a href="https://www.icbanq.com/introduce/B03_introducerecruit/recruit.do?&amp;extcode=M729" onclick="addBannersClick(1,729);" target="_blank" data-ga-event="click_right_quick_banner" data-banner-name="인재채용"><img src="/icdownload/A01/B06/202208/827ad5ae7e42493098ae7146be54c0ee.jpg" alt="인재채용"></a></li><li class=""><a href="https://www.icbanq.com/footer_menu/remote_service_info.do" onclick="addBannersClick(1,612);" target="_blank" data-ga-event="click_right_quick_banner" data-banner-name="원격지원솔루션"><img src="/icdownload/A01/B06/202101/71dd2f29e6d74e27aefe28efcd12bedc.jpg" alt=""></a></li><li class=""><a href="https://www.icbanq.com/A07_event/eventPlanView.do?no=57&amp;curPage=1&amp;pageScale=6&amp;extcode=M364&amp;ocucode=M364" onclick="addBannersClick(1,364);" target="_blank" data-ga-event="click_right_quick_banner" data-banner-name="국공립기관"><img src="/icdownload/A01/B06/202201/02f6d4f9dbd646f282185f2ced9af445.png" alt=""></a></li></ul>
+</div>
+<script type="text/javascript">
+cateFQuickBannerUrl();
+function cateFQuickBannerUrl(){
+	var spiIdx = document.location.href;
+	var cateUrl = '/A01_category/';
+	var $quickBanner = $('#quickBanner');
+	var seminarUrl = '/A03_webinar/';
+	var requestUrl = '/A02_request/';
+	var artworkUrl = '/A04_artwork/';
+	var isProdView = spiIdx.split('/');
+	var lastUrl = isProdView[isProdView.length-1];
+	if(lastUrl.substring(0,1) == 'P' && !isNaN(parseInt(lastUrl.substring(1))) == true){
+		$quickBanner.addClass('category');
+	}else if(spiIdx.indexOf(seminarUrl) != -1 || spiIdx.indexOf(requestUrl) != -1 ||   spiIdx.indexOf(artworkUrl) != -1 ){
+		$quickBanner.addClass('seminar');
+	}
+}
+</script>
+		
+			
+
+<!-- <script type="text/javascript">
+ <![CDATA[ 
+var google_conversion_id = 1070696702;
+var google_custom_params = window.google_tag_params;
+var google_remarketing_only = true;
+ ]]> 
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+<div style="display:inline;">
+<img height="1" width="1" style="border-style:none;" alt="" src="//googleads.g.doubleclick.net/pagead/viewthroughconversion/1070696702/?value=0&amp;guid=ON&amp;script=0"/>
+</div>
+</noscript> -->
+			
+<!-- <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-2874001-1', 'auto');
+  ga('send', 'pageview');
+</script> -->
+ 
+
+
+
+
+
+
+
+<!-- <script type="text/javascript" charset="UTF-8" src="//t1.daumcdn.net/adfit/static/kp.js"></script>
+<script type="text/javascript">
+      kakaoPixel('5820782602309226217').pageView();
+      //console.log("uri1:" + "/member/login.do");
+      
+      
+      
+      
+      
+      
+      
+</script>
+ -->
+	
+
+
+
+
+
+
+
+
+
+	
+<script type="text/javascript" src="/pc/js/validate/jquery.validate.min.js"></script>
+<script type="text/javascript" src="/pc/js/validate/jquery.validation.alert.js"></script>
+
+
+
+<script>
+var isUserLoginEx = document.getElementById('isUserLoginEx').value;
+var prepage = '';
+if(isUserLoginEx == '1' || isUserLoginEx == 1){
+	//already login
+	if(prepage != null && prepage != ''){
+		location.href = prepage;
+	}
+	else{
+		location.href='/';
+	}
+}
+
+
+
+/*
+if(window.location.hostname  == "www.icbanq.com" && 
+		window.location.protocol == "http:" ){
+	window.location.href =  window.location.href.replace(/^http:\/\//i, "https://");
+}
+*/
+
+$(window).on("load",function(){
+	
+ 	$("#generalLoginForm").validate({
+ 		
+ 		rules :{
+			id : "required",
+			password : "required"
+		}, messages : {
+			id : "아이디를 입력해주세요",
+			password : "비밀번호를 입력해주세요"
+		},submitHandler: function(form){ 
+			$.post({
+				url : form.action,
+				data : $(form).serialize(),
+				dataType : "json"
+			}).done(function(data){
+				
+				var written_id = $('#lg_g1').val(); 
+				if($('input:checkbox[name="save_id1"]').is(":checked") == true){
+					if($.cookie("lgSave1") != null){
+						$.removeCookie('lgSave1', { path: '/' });
+					}
+					$.cookie("lgSave1",written_id ,{path: "/",expires : 7});
+				}
+				else{
+					if($.cookie("lgSave1") != null){
+						$.removeCookie('lgSave1', { path: '/' });
+					}
+				}
+				
+				//장바구니 정보 데이터를 회원 데이터로 연동
+				var ss_conn_time = $('#ss_conn_time').val();
+				if(ss_conn_time != null && ss_conn_time != ''){
+					getSessionToMemberSessCart(ss_conn_time);
+				}
+				
+				window.location.replace(data.redirect);	
+			}).fail(function(jqXHR, textStatus, errorThrown ){
+				if(jqXHR.status  === 401){
+					
+			
+					var obj = JSON.parse(jqXHR.responseText);
+					alert(obj.message );
+					
+					if(obj.state == 2 || obj.message.indexOf('휴면계정') != -1) {
+						var  gtdFrom = $("#goToDormancyForm");
+							//설정 오류로 사용 불가능
+							//gtdFrom.find("[name=cust_id]").val(obj.cust_id);
+							gtdFrom.find("[name=email]").val($('#lg_g1').val());
+							gtdFrom.submit();
+					}
+					
+				}else{
+					alert("내부 서버에 오류가 발생하였습니다.");
+				}
+			});
+ 	    }
+	});
+ 	
+ 	$("#businessLoginForm").validate({
+ 		rules :{
+			id : "required",
+			password : "required"
+		}, messages : {
+			id : "아이디를 입력해주세요",
+			password : "비밀번호를 입력해주세요"
+		},submitHandler: function(form){ 
+			$.post({
+				url : form.action,
+				data : $(form).serialize()
+			}).done(function(data){
+				var written_id = $('#lg_g2').val(); 
+				if($('input:checkbox[name="save_id2"]').is(":checked") == true){
+					if($.cookie("lgSave2") != null){
+						$.removeCookie('lgSave2', { path: '/' });
+					}
+					else{
+						if($.cookie("lgSave2") != null){
+							$.removeCookie('lgSave2', { path: '/' });
+						}
+					}
+					$.cookie("lgSave2",written_id ,{path: "/",expires : 7});
+				}
+				
+				//장바구니 정보 데이터를 회원 데이터로 연동
+				var ss_conn_time = $('#ss_conn_time').val();
+				if(ss_conn_time != null && ss_conn_time != ''){
+					getSessionToMemberSessCart(ss_conn_time);
+				}
+				
+				window.location.replace(data.redirect);	
+			}).fail(function(jqXHR, textStatus, errorThrown ){
+				if(jqXHR.status  === 401){
+					var obj = JSON.parse(jqXHR.responseText);
+					alert(obj.message );
+					
+					if(obj.state == 2 || obj.message.indexOf('휴면계정') != -1) {
+						var  gtdFrom = $("#goToDormancyForm");
+							//설정 오류로 사용 불가능
+							//gtdFrom.find("[name=cust_id]").val(obj.cust_id);
+							gtdFrom.find("[name=email]").val($('#lg_g2').val());
+							gtdFrom.submit();
+					}
+					
+				}else{
+					alert("내부 서버에 오류가 발생하였습니다.");
+				}
+			});
+ 	    }
+	});
+ 	
+ 	
+ 	$("#noMemberWithOrderLoginForm").validate({
+ 		rules :{
+ 			order_cust_name : "required",
+ 			order_no : "required"
+		}, messages : {
+			order_cust_name : "주문자명을 입력해주세요",
+			order_no : "주문번호를 입력해주세요"
+		},submitHandler: function(form){ 
+			$.post({
+				url : form.action,
+				dataType: 'json', 
+				data : {
+					order_cust_name : order_cust_name,
+					order_no : order_no
+				}
+			}).done(function(data){
+				console.log(data);
+				//window.location.replace(data);	
+			});
+ 	    }
+	});
+ 	
+ 	$("#noMemberWithReqLoginForm").validate({
+ 		rules :{
+ 			user_name : "required",
+			request_no : "required"
+		}, messages : {
+			user_name : "요청자명을 입력해주세요",
+			request_no : "견적번호를 입력해주세요"
+		},submitHandler: function(form){ 
+			$.post({
+				url : form.action,
+				data : $(form).serialize()
+			}).done(function(data){
+				if (data.confirmYn == "Y") {
+					window.location.replace(data.returnVal);
+				} else {
+					alert(data.returnVal)
+				}
+			});
+ 	    }
+	});
+ 	
+ 	//쿠키 검사
+ 	var remebered_id ='';
+ 	if($.cookie("lgSave1") != null){
+ 		remebered_id = $.cookie("lgSave1"); 
+ 		$('#lg_g1').val(remebered_id);
+ 		$('input[name=save_id1]').prop("checked",true);
+ 	}
+ 	if($.cookie("lgSave2") != null){
+ 		remebered_id = $.cookie("lgSave2"); 
+ 		$('#lg_g2').val(remebered_id);
+ 		$('input[name=save_id2]').prop("checked",true);
+ 	}
+});
+
+</script>
+
+<div id="inConts">
+	<div class="img_tit">
+	
+		
+		
+		<img src="/icdownload/A01/B05/201912/ecfd10e960c74ed3be5c0e80535fe2e2.jpg" alt="아이씨뱅큐 로그인">
+		
+	
+	</div>
+
+	<div class="tab_st s1 btns">
+	
+		<ul class="lists tp2">
+			<li class="active"><button type="button" class="">일반회원</button></li>
+			<li><button type="button" class="">유통기업회원</button></li>
+			<li><button type="button" class="">비회원 주문/견적 조회</button></li>
+		</ul>
+		<form id="goToDormancyForm" action="/member/dormancy_account.do" method="post">
+				<input type="hidden" name="cust_id">
+				<input type="hidden" name="email">
+		</form>
+		<ul class="conts">
+			<li class="active">
+				<form id="generalLoginForm" action="/member/login-process.do" method="post" novalidate="novalidate">
+				<div class="wrap_login_form">
+					<fieldset class="login">
+						<legend>로그인</legend>
+						<div class="area_inp">
+							<ul>
+								<li>
+									<input type="hidden" class="" value="1" name="login_type">
+									<input type="text" class="" value="" name="id" id="lg_g1" placeholder="ID를 입력하세요">
+								</li>
+								<li>
+									<input type="password" class="" value="" name="password" placeholder="P/W를 입력하세요">
+								</li>
+							</ul>
+							<button type="submit" class="">로그인</button>
+						</div>
+
+						<ul class="area_chk">
+							<li>
+								<ul class="tbl_chk">
+									<li>
+										<input type="checkbox" id="chk_50" name="save_id1" value="1">
+										<label for="chk_50">아이디 저장</label>
+									</li>
+								</ul>
+							</li>
+							<li>
+								<a href="login_idpwfind.do" class="btn_find_idpw">아이디/비밀번호 찾기</a>
+							</li>
+						</ul>
+						<div class="area_sns">
+							<em>sns 간편 로그인</em>
+							<div>
+								<a href="javascript:void(0);" class="sns_list1" id="naver_id_login"><a href="https://nid.naver.com/oauth2.0/authorize?response_type=token&amp;client_id=gWc5MpiUYlZeahzVmm01&amp;redirect_uri=https%3A%2F%2Fwww.icbanq.com%2Fmember%2Fapi_link_naver.do&amp;state=abcdefghijkmnopqrst" onclick="window.open(this.href, 'naverloginpop', 'titlebar=1, resizable=1, scrollbars=yes, width=600, height=550'); return false" id="naver_id_login_anchor"><img src="http://static.nid.naver.com/oauth/button_g.PNG" border="0" title="네이버 아이디로 로그인" width="35" height="35"></a> </a>
+								<!-- XXX : 페이스북은 실질 도메인의 경우,  https를 요구 테스트 시  localhost로  해서 로컬에서만 테스트 가능-->
+								<a href="javascript:void(0);" class="sns_list2" onclick="window.open('https://www.facebook.com/dialog/oauth?client_id=181926758604022&amp;redirect_uri=https://www.icbanq.com/member/api_link_facebook.do&amp;scope=email,public_profile&amp;response_type=token','dd','width=1000,height=500,scrollbars=yes')"><i>페이스북</i></a>
+								<a href="javascript:void(0);" class="sns_list3" onclick="window.open('/member/api_link_kakao_new.do','dd','width=10,height=10,scrollbars=yes')"><i>카카오톡</i></a>
+								<a href="javascript:void(0);" class="sns_list4" onclick="javascript:loginWithApple();"><i>애플</i></a>										
+							</div>
+							<script type="text/javascript" src="/pc/js/naverLogin/naverLogin_implicit-1.0.2-min.js"></script>
+							<script type="text/javascript">
+								    var naver_id_login = new naver_id_login("gWc5MpiUYlZeahzVmm01", "https://www.icbanq.com/member/api_link_naver.do");
+								
+								    naver_id_login.setButton("green", 1,35);
+								  	naver_id_login.setDomain(".icbanq.com");
+								  	//naver_id_login.setDomain("localhost");
+								    naver_id_login.setState("abcdefghijkmnopqrst");
+								    naver_id_login.setPopup();
+								    naver_id_login.init_naver_id_login();
+								
+							</script> 
+						</div>
+						<div class="area_btn">
+							<!--  <li>
+								
+								
+								
+								
+								
+								
+									<a href="javascript:orderNotMembers();" class="btn_s2 default">비회원 주문</a>
+								
+								 
+								
+							</li>-->
+							<div><center><a href="login_memship_intro.do" class="btn_s2 default">회원가입</a></center></div>
+						</div>
+					</fieldset>
+				</div>
+				
+					<div class="icbanq_banner s1"><a href="/A05_templete/templeteList.do?t_idx=170&amp;ocucode=B120" onclick="addBannersClick(2,120);"><img src="/icdownload/A01/B05/201910/809bc2af8aad476fb108ba582e59934e.jpg" alt=""></a></div>
+				
+			</form>
+			</li>
+			<li>
+				<form id="businessLoginForm" action="/member/login-process.do" method="post" novalidate="novalidate">
+				<div class="wrap_login_form">
+					<fieldset class="login">
+						<legend>로그인</legend>
+						<div class="area_inp">
+							<ul>
+								<li>
+									<input type="hidden" class="" value="2" name="login_type">
+									<input type="text" class="" value="" name="id" id="lg_g2" placeholder="ID를 입력하세요">
+								</li>
+								<li>
+									<input type="password" class="" value="" name="password" placeholder="P/W를 입력하세요">
+								</li>
+							</ul>
+							<button type="submit" class="">로그인</button>
+						</div>
+
+						<ul class="area_chk">
+							<li>
+								<ul class="tbl_chk">
+									<li>
+										<input type="checkbox" id="chk_51" name="save_id2" value="1">
+										<label for="chk_51">아이디 저장</label>
+									</li>
+								</ul>
+							</li>
+							<li>
+								<a href="login_idpwfind.do" class="btn_find_idpw">아이디/비밀번호 찾기</a>
+							</li>
+						</ul>
+					</fieldset>
+				</div>
+				
+					<div class="icbanq_banner s1"><a href="/A05_templete/templeteList.do?t_idx=170&amp;ocucode=B120"><img src="/icdownload/A01/B05/201910/809bc2af8aad476fb108ba582e59934e.jpg" alt=""></a></div>
+				
+				</form>
+			</li>
+			<li>
+				
+				<div class="wrap_login_form">
+					<fieldset class="login">
+						<legend>주문조회</legend>
+						<div class="tit_dp4">
+							<h4 class="arrs">주문 조회</h4>
+						</div>
+						<div class="area_inp">
+							<form id="noMemberWithOrderLoginForm" action="/A10_mypage_nomem/shoppingmall_detail.do" method="post" novalidate="novalidate">
+							<ul>
+								<li>
+									<input type="text" class="" value="" name="order_cust_name" placeholder="이름">
+								</li>
+								<li>
+									<input type="text" class="" value="" name="order_no" placeholder="주문번호">
+								</li>
+							</ul>
+							<button type="submit" class="">확인</button>
+							</form>
+						</div>
+					</fieldset>
+					<fieldset class="login">
+						<legend>견적 조회</legend>
+						<div class="tit_dp4">
+							<h4 class="arrs">견적 조회</h4>
+						</div>
+						<div class="area_inp">
+							<form id="noMemberWithReqLoginForm" action="/A10_mypage_nomem/request_confirm.do" method="post" novalidate="novalidate">
+							<ul>
+								<li>
+									<input type="text" class="" value="" name="user_name" placeholder="이름">
+								</li>
+								<li>
+									<input type="text" class="" value="" name="request_no" placeholder="견적번호">
+								</li>
+							</ul>
+							<button type="submit" class="">확인</button>
+							</form>
+						</div>
+					</fieldset>
+				</div>
+				
+					<div class="icbanq_banner s1"><a href="/A05_templete/templeteList.do?t_idx=170&amp;ocucode=B120"><img src="/icdownload/A01/B05/201910/809bc2af8aad476fb108ba582e59934e.jpg" alt=""></a></div>
+				
+			</li>
+		</ul>
+	</div>
+
+</div>
+<script>
+//애플 로그인 버튼 클릭
+function loginWithApple() {
+    $.ajax({
+        url: '/login/getAppleAuthUrl',
+        type: 'get',
+    }).done(function (res) {
+        location.href = res;
+    });
+}
+
+  $(document).ready(function() {
+      var appleInfo = '';
+	  if(appleInfo != ""){
+		var data = JSON.parse(appleInfo);
+		if(data['sub'] != null) {
+			alert("애플로그인 성공 \n accessToken : " + data['sub']);
+			alert(
+			"email : "
+			+ data['email']);
+		}
+	  }	
+  });  
+</script>
+
+<input type="hidden" id="ss_conn_time" value="">
+
+
+		</div>
+		
+
+
+		<div id="footQuick">
+			<ul id="inquery" style="visibility:hidden;">
+				<li class="qr_qck1"><a href="https://blog.naver.com/icbanq" target="_blank" data-ga-event="click_social_channel" data-link-category="우측퀵배너" data-link-text="아이씨뱅큐 블로그"> <img src="/images/renew_pc/common/txt/qright_blog.png" alt="아이씨뱅큐 블로그"></a></li>
+				<li class="qr_qck2"><a href="https://cafe.naver.com/icbanq" target="_blank" data-ga-event="click_social_channel" data-link-category="우측퀵배너" data-link-text="나도메이커 네이버카페"><img src="/images/renew_pc/common/txt/qright_cafe1.png" alt="나도메이커 네이버 카페"></a></li>
+				<li class="qr_qck3"><a href="https://cafe.naver.com/bbcmicro" target="_blank" data-ga-event="click_social_channel" data-link-category="우측퀵배너" data-link-text="마이크로비트 네이버카페"><img src="/images/renew_pc/common/txt/qright_cafe2.png" alt="마이크로비트 네이버 카페"></a></li>
+				<li class="qr_qck4"><a href="https://www.facebook.com/icbanq" target="_blank" data-ga-event="click_social_channel" data-link-category="우측퀵배너" data-link-text="아이씨뱅큐 페이스북"><img src="/images/renew_pc/common/txt/qright_fb.png" alt="아이씨뱅큐 페이스북"></a></li>
+				<li class="qr_qck5"><a href="https://www.youtube.com/icbanq" target="_blank" data-ga-event="click_social_channel" data-link-category="우측퀵배너" data-link-text="아이씨뱅큐 유튜브"><img src="/images/renew_pc/common/txt/qright_yt.png" alt="아이씨뱅큐 유튜브"></a></li> 	
+				<li class="kakao">
+					<!-- 기업회원 판별하여 카톡링크 추가 - added By Aniss 2020.04.05 -->
+					
+					
+					<a href="https://pf.kakao.com/_evxced" target="_blank" data-ga-event="click_cs_menu" data-link-category="우측퀵배너" data-link-text="카카오톡"><img src="/images/renew_pc/common/icon/ico_sns_kakao.png" alt="카카오톡"></a>
+				</li>
+				<li class="naver_talk"><a href="https://talk.naver.com/ct/wcbtiu" target="_blank" data-ga-event="click_cs_menu" data-link-category="우측퀵배너" data-link-text="네이버톡톡"><img src="/images/renew_pc/common/icon/ico_sns_naver_talk.png" alt="네이버톡톡"></a></li>
+				<li class="one_one"><a href="/A10_mypage/B04_myActivity/consulting_list.do" target="_blank" data-ga-event="click_cs_menu" data-link-category="우측퀵배너" data-link-text="1:1문의"><img src="/images/renew_pc/common/icon/ico_onenone.png" alt="1:1문의"></a></li>
+			</ul>
+			<div id="myInfo">
+				<section>
+					<a href="/" class="my_home" data-ga-event="click_bottom_bar" data-link-text="홈">홈</a>
+					<div class="my_search">
+						<fieldset>
+							<legend>검색</legend>
+							<input type="text" class="" value="" onblur="copySearchTextHd(1);" onkeydown="copySearchTextHd(1);" id="hdKeyword_foot" name="hdKeyword_foot" placeholder="" onkeypress="if(event.keyCode == 13) {fnTotalSearch(); return false;}">
+							<a href="javascript:void(0);" class="btn_search" onclick="fnTotalSearch();">검색</a>
+						</fieldset>
+					</div>
+					<div class="my_recent">
+						<h3><img src="/images/renew_pc/common/icon/ico_my_recentview.png" alt="최근 본 상품"></h3>
+						<div class="cont_re">
+							<button type="button" class="btn_prev slick-arrow slick-hidden" aria-disabled="true" tabindex="-1">이전으로</button>
+							<div class="slider_myrecent slick-initialized slick-slider"><div class="slick-list"><div class="slick-track" style="opacity: 1; width: 0px; transform: translate3d(0px, 0px, 0px);"></div></div></div>
+							<button type="button" class="btn_next slick-arrow slick-hidden" aria-disabled="true" tabindex="-1">다음으로</button>
+						</div>
+					</div>
+					<a href="/A11_customer/index.do" class="my_customer" data-ga-event="click_bottom_bar" data-link-text="고객센터"><span>고객센터</span></a>
+					<a href="/A10_mypage/index.do" class="my_page" data-ga-event="click_bottom_bar" data-link-text="마이페이지"><span>마이페이지</span></a>
+					<a href="/A10_mypage/shoppingmall.do" class="my_order" data-ga-event="click_bottom_bar" data-link-text="주문조회"><span>주문조회</span></a>
+					<a href="/paymentorder/basket.do" class="my_basket" data-ga-event="click_bottom_bar" data-link-text="장바구니"><em class="m_num">0</em><span>장바구니</span></a>
+					<a href="#header" class="my_top" data-ga-event="click_bottom_bar" data-link-text="위로가기">위로가기</a>
+				</section>
+			</div>
+		</div>
+<script>
+//$.removeCookie("view_prod_code");$.removeCookie("view_prod_image");$.removeCookie("prod_cnt");
+//쿠키 설정 슬라이더
+if($.cookie("view_prod_code") != null){
+	var rehtml = '';
+	var view_prod_code_arr = $.cookie("view_prod_code").split(',');
+	var view_prod_image_arr = $.cookie("view_prod_image").split(',');
+	var prod_cnt = parseInt($.cookie("prod_cnt"));
+	//쿠키값에 따른 상품 목록 보기
+	var vlength = view_prod_code_arr.length - 1;
+	//최대개수는 30개로 한정
+	var j = 0;
+	for(var i = vlength; i >= 0; i--){
+		if(j > 30){
+			break;
+		}
+		else{
+			if(view_prod_code_arr[i] != ''){
+				rehtml += '<div>';
+				rehtml += '<a href="/'+view_prod_code_arr[i]+'" data-ga-event="click_bottom_bar" data-link-text="'+view_prod_code_arr[i]+'">';
+				rehtml += '<img src="'+view_prod_image_arr[i]+'" alt="" onerror="this.src=\'/images/renew_pc/ready_product.gif\'" />';
+				rehtml += '</a>';
+				rehtml += '<button type="button" class="bt_close" onclick="delProdCookie('+i+')">닫기</button>';
+				rehtml += '</div>';	
+				j++;
+			}
+		}
+	}
+	//console.log(rehtml);
+	$('.slider_myrecent').html(rehtml);
+}
+//상품 쿠키 삭제
+function delProdCookie(no){
+	var rehtml = '';
+	var view_prod_code_arr = $.cookie("view_prod_code").split(',');
+	var view_prod_image_arr = $.cookie("view_prod_image").split(',');
+	var prod_cnt = parseInt($.cookie("prod_cnt"));
+	var view_prod_code = $.cookie("view_prod_code");
+	var view_prod_image = $.cookie("view_prod_image");
+	//쿠키 설정 삭제
+	view_prod_code = view_prod_code.replace(view_prod_code_arr[no],'');
+	view_prod_image = view_prod_image.replace(view_prod_image_arr[no],'');
+	//중간값 제거시 콤마 오류 제거
+	view_prod_code = view_prod_code.replace(',,',',');
+	view_prod_image = view_prod_image.replace(',,','');
+	//첫번째 값 콤마 오류시 제거
+	if(view_prod_code.substring(0,1) == ','){
+		view_prod_code = view_prod_code.substring(1);
+	}
+	if(view_prod_image.substring(0,1) == ','){
+		view_prod_image = view_prod_image.substring(1);
+	}
+	//마지막값 콤마 오류시 제거
+	if(view_prod_code.substring(view_prod_code.length-1) == ','){
+		view_prod_code = view_prod_code.substring(0,view_prod_code.length-1);
+	}
+	if(view_prod_image.substring(view_prod_image.length-1) == ','){
+		view_prod_image = view_prod_image.substring(0,view_prod_image.length-1);
+	}
+	prod_cnt = prod_cnt--;
+	//쿠키 재설정하기
+	if(view_prod_code != ''){
+		$.cookie("view_prod_code", view_prod_code, {path: "/",expires : 1});
+		$.cookie("view_prod_image",view_prod_image, {path: "/",expires : 1});
+		$.cookie("prod_cnt",prod_cnt ,{path: "/",expires : 1});
+	}
+	else{
+		$.removeCookie("view_prod_code");
+		$.removeCookie("view_prod_image");
+		$.removeCookie("prod_cnt");
+	}
+}
+</script>
+			
+
+	
+		<!-- STR sec_deposit -->
+		<div class="sec_deposit">
+			<section>
+				<h2 class="access">결제 및 주문</h2>
+				<article class="depo_guide">
+					<a href="https://pf.kakao.com/_evxced" target="_blank" data-ga-event="click_cs_menu" data-link-category="하단배너" data-link-text="카카오톡상담"><img src="/images/banner/footer_banner.png" alt=""></a>
+					<ul>
+						<li><a href="https://www.ftc.go.kr/" target="_blank" rel="nofollow"><img src="/images/renew_pc/main/logo_deposit_site1.gif" alt="공정거래위원회"></a></li>
+						<li><a href="https://www.hometax.go.kr/" target="_blank" rel="nofollow"><img src="/images/renew_pc/main/logo_deposit_site2.gif" alt="홈택스"></a></li>
+						<li><a href="https://www.psys.co.kr/" target="_blank" rel="nofollow"><img src="/images/renew_pc/main/logo_deposit_site3.gif" alt="연구비결제"></a></li>
+						<li><a href="https://www.innobiz.net/" target="_blank" rel="nofollow"><img src="/images/renew_pc/main/logo_deposit_site4.gif" alt="이노비즈"></a></li>
+						<li><a href="https://kr.mouser.com" target="_blank" rel="nofollow"><img src="/images/renew_pc/main/logo_deposit_site5.gif" alt="마우저"></a></li>
+						<li><a href="https://www.nicepay.co.kr/home/main.do" target="_blank" rel="nofollow"><img src="/images/renew_pc/main/logo_deposit_site6.gif" alt="에스크로"></a></li>
+						<li><a href="http://www.financecenter.or.kr/" target="_blank" rel="nofollow"><img src="/images/renew_pc/main/logo_deposit_site7.gif" alt="기업금융"></a></li>
+					</ul>
+				</article>
+				<article class="depo_menu">
+					<h3>빠른 메뉴</h3>
+					<ul>
+						<li>
+							<a href="/A10_mypage/shoppingmall.do" data-ga-event="click_bottom_quick_menu" data-link-text="주문확인">
+								<figure>
+									<img src="/images/renew_pc/main/icon/ico_speendmenu1.png" alt="주문확인">
+									<figcaption>주문확인</figcaption>
+								</figure>
+							</a>
+						</li>
+						<li>
+							<a href="/A10_mypage/B05_myService/card.do" data-ga-event="click_bottom_quick_menu" data-link-text="맞춤결제">
+								<figure>
+									<img src="/images/renew_pc/main/icon/ico_speendmenu2.png" alt="맞춤결제">
+									<figcaption>맞춤결제</figcaption>
+								</figure>
+							</a>
+						</li>
+						<li>
+							<a href="/footer_menu/tax.do" data-ga-event="click_bottom_quick_menu" data-link-text="세금계산서">
+								<figure>
+									<img src="/images/renew_pc/main/icon/ico_speendmenu3.png" alt="세금계산서">
+									<figcaption>세금계산서</figcaption>
+								</figure>
+							</a>
+						</li>
+						<li>
+							<a href="/footer_menu/postauth.do" data-ga-event="click_bottom_quick_menu" data-link-text="후불구매">
+								<figure>
+									<img src="/images/renew_pc/main/icon/ico_speendmenu4.png" alt="후불구매">
+									<figcaption>후불구매</figcaption>
+								</figure>
+							</a>
+						</li>
+						<li>
+							<a href="/A11_customer/deposit.do" data-ga-event="click_bottom_quick_menu" data-link-text="입금확인">
+								<figure>
+									<img src="/images/renew_pc/main/icon/ico_speendmenu5.png" alt="입금확인">
+									<figcaption>입금확인</figcaption>
+								</figure>
+							</a>
+						</li>
+						<li>
+							<a href="/A10_mypage/B02_myEstimate/inquiryList.do" data-ga-event="click_bottom_quick_menu" data-link-text="견적확인">
+								<figure>
+									<img src="/images/renew_pc/main/icon/ico_speendmenu6.png" alt="견적확인">
+									<figcaption>견적확인</figcaption>
+								</figure>
+							</a>
+						</li>
+						<li>
+							<a href="/footer_menu/inquiry.do" data-ga-event="click_bottom_quick_menu" data-link-text="입점문의">
+								<figure>
+									<img src="/images/renew_pc/main/icon/ico_speendmenu7.png" alt="입점문의">
+									<figcaption>입점문의</figcaption>
+								</figure>
+							</a>
+						</li>
+						<li>
+							<a href="/footer_menu/visit.do" data-ga-event="click_bottom_quick_menu" data-link-text="방문수령">
+								<figure>
+									<img src="/images/renew_pc/main/icon/ico_speendmenu8.png" alt="방문수령">
+									<figcaption>방문수령</figcaption>
+								</figure>
+							</a>
+						</li>
+					</ul>
+				</article>
+			</section>
+		</div>
+		<!-- END sec_deposit -->
+		<!-- STR sec_notice -->
+		<div class="sec_notice">
+			<section>
+				<a href="/A11_customer/notev.do" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="공지사항목록">
+				<h2>
+					<img src="/images/renew_pc/main/txt/txt_notice.png" alt="공지사항 목록">
+				</h2>
+				</a>
+				<button type="button" class="btn_up slick-arrow" style="">이전 버튼</button>
+				<div id="foot_notice_wrap"><div class="foot_notice2 slick-initialized slick-slider slick-vertical" id="foot_notice_h"><div class="slick-list" style="height: 25.7969px;"><div class="slick-track" style="opacity: 1; height: 284px; transform: translate3d(0px, -128px, 0px);"><div class="slick-slide slick-cloned" data-slick-index="-1" aria-hidden="true" tabindex="-1" style="width: 970px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=543" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="제27기 정기주주총회 소집통지서" tabindex="-1">제27기 정기주주총회 소집통지서</a></div></div></div><div class="slick-slide" data-slick-index="0" aria-hidden="true" style="width: 970px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=548" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="[11월 신용카드 무이자 행사 안내]" tabindex="-1">[11월 신용카드 무이자 행사 안내]</a></div></div></div><div class="slick-slide" data-slick-index="1" aria-hidden="true" style="width: 970px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=544" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="★제 3회 코딩코치워크샵 선정자 발표★" tabindex="-1">★제 3회 코딩코치워크샵 선정자 발표★</a></div></div></div><div class="slick-slide" data-slick-index="2" aria-hidden="true" style="width: 970px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=542" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="아이씨뱅큐 앱 런칭 기념! 앱 로그인하면 쿠폰 쏜다!?" tabindex="-1">아이씨뱅큐 앱 런칭 기념! 앱 로그인하면 쿠폰 쏜다!?</a></div></div></div><div class="slick-slide" data-slick-index="3" aria-hidden="true" style="width: 970px;" tabindex="-1"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=541" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="물류 센터 이전으로 인한 방문수령 장소 변경 안내" tabindex="-1">물류 센터 이전으로 인한 방문수령 장소 변경 안내</a></div></div></div><div class="slick-slide slick-current slick-active" data-slick-index="4" aria-hidden="false" style="width: 970px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=543" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="제27기 정기주주총회 소집통지서" tabindex="0">제27기 정기주주총회 소집통지서</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="5" aria-hidden="true" tabindex="-1" style="width: 970px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=548" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="[11월 신용카드 무이자 행사 안내]" tabindex="-1">[11월 신용카드 무이자 행사 안내]</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="6" aria-hidden="true" tabindex="-1" style="width: 970px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=544" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="★제 3회 코딩코치워크샵 선정자 발표★" tabindex="-1">★제 3회 코딩코치워크샵 선정자 발표★</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="7" aria-hidden="true" tabindex="-1" style="width: 970px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=542" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="아이씨뱅큐 앱 런칭 기념! 앱 로그인하면 쿠폰 쏜다!?" tabindex="-1">아이씨뱅큐 앱 런칭 기념! 앱 로그인하면 쿠폰 쏜다!?</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="8" aria-hidden="true" tabindex="-1" style="width: 970px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=541" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="물류 센터 이전으로 인한 방문수령 장소 변경 안내" tabindex="-1">물류 센터 이전으로 인한 방문수령 장소 변경 안내</a></div></div></div><div class="slick-slide slick-cloned" data-slick-index="9" aria-hidden="true" tabindex="-1" style="width: 970px;"><div><div style="width: 100%; display: inline-block;"><a href="/A11_customer/notev.do?idx=543" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="제27기 정기주주총회 소집통지서" tabindex="-1">제27기 정기주주총회 소집통지서</a></div></div></div></div></div></div></div>
+				<button type="button" class="btn_down slick-arrow" style="">다음 버튼</button>
+			</section>
+		</div>
+		<!-- END sec_notice -->
+		<!-- STR footer -->
+		<footer id="footer">
+			<div>
+				<div class="foot_info">
+					<a href="http://brand.icbanq.com/" data-ga-event="click_footer_menu" data-link-text="회사소개">회사소개</a>
+					<a href="http://brand.icbanq.com/board/bbs/board.php?bo_table=icbanqcareer" data-ga-event="click_footer_menu" data-link-text="인재채용" target="_blank">인재채용</a>
+					<a href="/footer_menu/service.do" data-ga-event="click_footer_menu" data-link-text="서비스이용약관">서비스이용약관</a>
+					<a href="/footer_menu/privacy.do" data-ga-event="click_footer_menu" data-link-text="개인정보처리방침">개인정보처리방침</a>
+					<a href="/footer_menu/legal.do" data-ga-event="click_footer_menu" data-link-text="법적고지">법적고지</a>
+					<a href="/footer_menu/adinquiry.do" data-ga-event="click_footer_menu" data-link-text="입점/제휴문의">입점/제휴문의</a>
+					<a href="/footer_menu/adad.do" data-ga-event="click_footer_menu" data-link-text="광고문의">광고문의</a>
+					
+					
+					
+					
+					<a href="https://m.icbanq.com?site_preference=mobile">모바일 버전으로 보기</a>
+				
+				</div>
+				
+				
+			
+			<div class="address">
+				<span><em class="comdata_comname">아이씨뱅큐</em></span>
+				<span>대표이사 : <em class="comdata_ceo">이성민</em></span>
+				<span>사업자 등록번호 : <em class="comdata_bnumber">114-81-69078</em>  <a href="http://www.ftc.go.kr/www/bizCommList.do?key=232" rel="nofollow" target="_blank">[사업자정보확인]</a></span>
+				<span>통신판매업 신고 <em class="comdata_saleno">2015-서울금천-1009호</em></span><br>
+				<span>본사 : <em class="comdata_addr1">서울시 금천구 두산로 70 현대지식센터 A2301 (08584)</em></span><br>
+				<span>서비스혁신센터 : <em class="comdata_addr2">서울시 구로구 경인로 53길 32 미래에코지식산업센터 313호 (08215)</em></span><br>
+				<span>대구지사 : <em class="comdata_addr3">대구 서구 와룡료 307, 디센터 1976 지식산업센터 812호</em></span><br>
+				<span>대전지사 : <em class="comdata_addr4">대전 유성구 테크노 9로 35, 대전테크노파크 고주파부품산업지원센터 205호</em></span><br>
+				<span><img src="/images/renew_pc/copy_china.jpg" alt="중국지사"> 중국지사(심천)  | <img src="/images/renew_pc/copy_hongkong.jpg" alt="홍콩지사"> 홍콩지사   |  <img src="/images/renew_pc/copy_usa.jpg" alt="미국지사"> 미국지사(L.A)</span><br>
+				<span>개인정보관리책임자 : <em class="comdata_resname">이희성</em></span> <span>E-mail : <em class="comdata_email">webmaster@icbanq.com</em></span> </div>
+				<span>고객상담 : <em class="comdata_callno">1877-6877</em> (a.m 09:00 - p.m 06:00)  </span>
+				<p class="copy_write">Copyright © 2022 ICBANQ. All rights reserved.</p>
+				<ul class="social_sns">
+					<li class="n_blog"><a href="https://blog.naver.com/icbanq" title="네이버 블로그" target="_blank" data-ga-event="click_social_channel" data-link-category="하단" data-link-text="네이버블로그"><img src="/images/renew_pc/common/icon/ico_sns_blog.png" alt="블로그"></a></li>
+					<li class="n_cafe"><a href="https://cafe.naver.com/icbanq" title="네이버 카페" target="_blank" data-ga-event="click_social_channel" data-link-category="하단" data-link-text="네이버카페"><img src="/images/renew_pc/common/icon/ico_sns_cafe.png" alt="카페"></a></li>
+					<li class="facebook"><a href="https://www.facebook.com/icbanq" title="페이스북" target="_blank" data-ga-event="click_social_channel" data-link-category="하단" data-link-text="페이스북"><img src="/images/renew_pc/common/icon/ico_sns_facebook.png" alt="페이스북"></a></li>
+					<li class="youtube"><a href="https://www.youtube.com/icbanq" title="유튜브" target="_blank" data-ga-event="click_social_channel" data-link-category="하단" data-link-text="유튜브"><img src="/images/renew_pc/common/icon/ico_sns_youtube.png" alt="유튜브"></a></li>
+				</ul>
+			</div>
+		</footer>
+<script>
+//하단 공지사항 호출
+notice();
+//퀵배너 호출하기+gnb리스트+사용자 푸터 정보 호출
+getFixedQuickBanners();
+//퀵 배너 가져오기(좌측 / 상단 카드영역 / 마이페이지 영역)
+function getFixedQuickBanners(){
+	var pathurl = document.location.pathname;
+	var tmp_cno = 11; //배너 클릭 로그용 번호
+    
+  
+	$.ajax({
+      type: 'POST',
+      
+      url: '/autoQuickGnbs.do',
+      
+    	
+	  
+	  
+      dataType: 'json',               
+      success: function(data){
+  		var rehtml_gnb = '';
+  		var rehtml_notice = '';
+  		//gnb란
+  		if(data.gnb_list != null){
+  			//pc는 최대 8개까지만
+  			//
+  			var gnblength = data.gnb_list.length;
+  			if(gnblength > 9){
+  				gnblength = 9;
+  			}
+  			
+  	   		for(var k = 0; k < gnblength; k++){
+  	   			
+  	   		
+  	   			var target_to_html =  data.gnb_list[k].TARGET_TO == 2 ?' target="_blank"':'';
+  	   			var t_color = '#';
+  	   			
+      			rehtml_gnb += '<li><a href="'+data.gnb_list[k].AUTH_LINK+'" '+target_to_html+' onclick="addBannersClick('+tmp_cno+', \''+data.gnb_list[k].AUTH_CODE+'\')" data-ga-event="click_gnb" data-link-text="'+data.gnb_list[k].AUTH_NAME+'">';
+      			
+      			if(data.gnb_list[k].AUTH_NAME_COLOR != null && data.gnb_list[k].AUTH_NAME_COLOR != ''){
+      				
+      				t_color = '#'+data.gnb_list[k].AUTH_NAME_COLOR;
+      				//아트웍 /PCB /SMT 아이콘 예외처리
+          			if(data.gnb_list[k].AUTH_NAME == '아트웍/PCB/SMT'){
+          				//rehtml_gnb += '<img src="" alt="아트웍,PCB,SMT로 이동하기" class="menu_gnb_imgmark1">';	
+          				rehtml_gnb += '<p style="color:'+t_color+';background-image:url(\'/images/renew_pc/artwork_mark.png\');background-repeat:no-repeat;background-position:26px 0px">';
+          				
+          			}
+          			else{
+          				rehtml_gnb += '<p style="color:'+t_color+';">';
+          			}
+      			
+      			}
+      			
+      			
+      			rehtml_gnb += data.gnb_list[k].AUTH_NAME;
+      			if(data.gnb_list[k].AUTH_NAME_COLOR != null && data.gnb_list[k].AUTH_NAME_COLOR != ''){
+      				rehtml_gnb += '</p>';
+      			}
+      			rehtml_gnb += '</a></li>';
+      		}
+      		$('.gnb_menu>ul').html(rehtml_gnb);
+  		}
+
+  		 
+  		var target_to = '';
+      	var rehtml_116 = '';
+  		var rehtml_117 = '';
+  		var rehtml_117List = []; //added by Aniss. 2020.04.18
+  		var rehtml_119 = '';
+  		
+  		//퀵 배너란
+      	if(data.qb_list != null){
+      		for(var i = 0; i < data.qb_list.length; i++){
+      			var qb = data.qb_list[i];
+      			//링크 타겟 범위
+      			if(qb.target_to == '2'){
+      				target_to = ' target="_blank" ';
+      			}
+      			else{
+      				target_to = '';
+      			}
+      			//좌측 섹션
+      			if(qb.bcode == '116'){
+      				 rehtml_116 +='<li><a href="'+qb.target_link+'"   onclick="addBannersClick(1,'+qb.no+');"  '+target_to+' data-ga-event="click_left_quick_banner" data-banner-name="'+qb.title+'">';
+      				 rehtml_116 +='<img src="/icdownload/A01/B06/'+qb.uploadfile1_stored+'" alt="'+qb.altval1+'" /></a></li>';
+      			 
+      			}
+      			//우상단 카드 섹션
+      			else if(qb.bcode == '117'){
+      				//added by - Aniss 2020.04.18 랜덤으로 배너를 구성
+      				var str117 = '<div><a href="'+qb.target_link+'" data-ga-event="click_top_sub_banner" data-banner-name="'+qb.title+'" onclick="addBannersClick(1,'+qb.no+');"  '+target_to+'>';
+      				    str117 += '<img src="/icdownload/A01/B06/'+qb.uploadfile1_stored+'" alt="'+qb.altval1+'" /></a></div>';
+      				rehtml_117List.push(str117);
+      				//기존 소스도 일단 살려놓음
+      				rehtml_117 += str117;
+      			}
+      			//전체 메뉴에 사용하는 우측 카드 섹션(메인 페이지 제외)
+      			// &&  document.location.pathname != '/index.do'
+      			else if(qb.bcode == '119'){
+      				
+//       				if(qb.target_link == null || qb.target_link == ""){
+//           				rehtml_119 += '<li class="" style="border: 1px solid #e1e1e1;"><img src="/icdownload/A01/B06/'+qb.uploadfile1_stored+'" alt="'+qb.altval1+'" /></li>';
+//       				}else{
+//           				rehtml_119 += '<li class=""><a href="'+qb.target_link+'" onclick="addBannersClick(1,'+qb.no+');" '+target_to+'><img src="/icdownload/A01/B06/'+qb.uploadfile1_stored+'" alt="'+qb.altval1+'" /></a></li>';
+//       				}
+      				
+      			}
+      		}	
+      		$('#quick .logos').html(rehtml_116);
+      		//우상단 카드섹션 램덤으로 표시되게끔 수정함. - Aniss 2020.04.18
+      		shuffleArr(rehtml_117List);
+      		//$('.head_banner .single-item-header').html(rehtml_117);
+      		$('.head_banner .single-item-header').html(rehtml_117List.toString());
+      		slideSlicksHorizontal('.single-item-header',true,1,6000,'.head_banner .btn_next','.head_banner .btn_prev');//search bar 옆 배너
+      		
+      		for(var i = 0; i < data.listRightQuick.length; i++){
+      			var qb = data.listRightQuick[i];
+      			if(qb.target_link == null || qb.target_link == ""){
+      				rehtml_119 += '<li class="" style="border: 1px solid #e1e1e1;"><img src="/icdownload/A01/B06/'+qb.uploadfile1_stored+'" alt="'+qb.altval1+'" /></li>';
+  				}else{
+      				rehtml_119 += '<li class=""><a href="'+qb.target_link+'" onclick="addBannersClick(1,'+qb.no+');" '+target_to+' data-ga-event="click_right_quick_banner" data-banner-name="'+qb.title+'"><img src="/icdownload/A01/B06/'+qb.uploadfile1_stored+'" alt="'+qb.altval1+'" /></a></li>';
+  				}
+      		}
+      		$('#quickBanner ul').html(rehtml_119);
+      		
+      	}
+       	
+  			
+      	//공지사항
+      	if(data.notice_list != null){	
+      		for(var i = 0; i < data.notice_list.length; i++){
+      			var tmp = data.notice_list[i];
+      			rehtml_notice += '<div>';
+      			rehtml_notice += '<a href="/A11_customer/notev.do?idx='+tmp.number+'" data-ga-event="click_notice" data-link-category="하단공지사항" data-link-text="'+tmp.title+'">'+tmp.title+'</a>';
+      			rehtml_notice += '</div>';
+      		}
+      		$('div.head_notice').css('display','');
+      		$('div.head_notice').html(rehtml_notice);
+      		slideSlicksVertical('.head_notice',3000,null,null);//header 공지사항
+      	}
+      	
+      	//placeholder
+      	 if(data.placedata != null){
+      		var placestr = '';
+      		 
+      			placestr = data.placedata.mtext_ph_case1 != null ? data.placedata.mtext_ph_case1 : '';
+      		
+      		
+         	document.getElementById('inp_hd_search').placeholder = placestr;
+         }
+      	 
+      	//회사 소개
+      	if(data.companyFoot != null){
+  			var comFoot = data.companyFoot[0];
+  			//console.log(comFoot);
+  			$('.address .comdata_comname').text(comFoot.COMPANY_NAME);
+  			$('.address .comdata_ceo').text(comFoot.CHIEF_NAME);
+  			$('.address .comdata_bnumber').text(comFoot.BUSINESS_NO);
+  			$('.address .comdata_saleno').text(comFoot.SALE_NO);
+  			$('.address .comdata_addr1').text(comFoot.COMPANY_ADDRESS);
+  			$('.address .comdata_addr2').text(comFoot.COMPANY_ADDRESS2);
+  			$('.address .comdata_addr3').text(comFoot.COMPANY_ADDRESS3);
+  			$('.address .comdata_resname').text(comFoot.RES_NAME);
+  			$('.address .comdata_email').text(comFoot.EMAIL);
+  			$('.comdata_callno').text(comFoot.CALL_NO);
+  			//comFoot.CALL_NO
+  		}
+        //주문조회
+        if(data.order_info != null){
+        	var order_info = data.order_info[0];
+        	$('.orderlist .num span').text(order_info[""]);
+        }
+      	//마일리지
+		if(data.mileage != null){
+			var mileage = data.mileage[0];
+			$('.mileage .num span').text(mileage["remain_mileage"]);
+		}
+        //복권
+      	if(data.lottery_info != null ){
+      		var lottery_info = data.lottery_info[0];
+			if(data.lottery_info.length > 0){
+				$("#chartLeft").data("percent",lottery_info.ev_amount_ratio);
+	      		$("#chartRight").data("percent",lottery_info.ev_amount_ratio);
+	      		
+	      		console.log();
+			}else{
+	     		$("#chartLeft").data("percent",0);
+	      		$("#chartRight").data("percent",0);
+			}
+			console.log("companyHeaderLotteryGraph();");
+      		companyHeaderLotteryGraph();
+     	}
+        
+       
+
+      },
+		error : function(jqxHR, textStatus, errorThrown){
+      	console.log('INDEX Err');
+      }
+  });	
+  //마이페이지 정보 또는 상품 주문 페이지
+  if(pathurl.indexOf('A10_mypage') != -1 || pathurl.indexOf('paymentorder/order') != -1 || pathurl.indexOf('payMyFitResult.do') != -1 ){ 
+	$.ajax({
+	      type: 'POST',
+	      url: '/autoMyData.do',
+	      dataType: 'json',
+	      success: function(data){	
+	      	if(data.mypdata != null){
+	      		if(pathurl.indexOf('A10_mypage') != -1 || pathurl.indexOf('payMyFitResult.do') != -1 ){
+	      			$('.my_info > .mileage  p').text(numberWithCommas(data.mypdata.b_mileage) + ' IC');	
+		      		$('.my_info > .coupon p').text(numberWithCommas(data.mypdata.b_coupon) + '장');	
+		      		$('.my_info > .product  p').text(numberWithCommas(data.mypdata.b_wish) + '건');	
+		      		$('.my_info > .order  p').text(numberWithCommas(data.mypdata.b_order) + '건');	
+		      		$('.my_info > .counsel  p').text(numberWithCommas(data.mypdata.b_premium) + '건');
+		      		//유저 등급
+		      		var rhtml = '';
+		      		var rhtml2 = '';
+		      		switch(data.mypdata.b_shop_level){
+			      		case '일반':
+			      			rhtml = '<span class="level default">일반</span>';
+			      			break;
+			      		case '실버':
+				      		rhtml = '<span class="level silver">실버</span>';
+				      		break;
+			      		case '골드':
+				      		rhtml = '<span class="level gold">골드</span>';
+				      		break;
+			      		case '플래티넘':
+				      		rhtml = '<span class="level platinum">플래티넘</span>';
+				      		break;
+			      		case '다이아몬드':
+				      		rhtml = '<span class="level diamond">다이아몬드</span>';
+				      		break;
+		      		}	      	
+		      		$('li.r_uclass').html(rhtml);	
+		      		///등급별 혜택 페이지에 접근한경우
+		      		if(pathurl.indexOf('rating_benefit.do') != -1){
+		      			$('em.benefit_rank').text(data.mypdata.b_shop_level);
+		      			$('.benefit_ico').html(rhtml);
+		      		}
+		      		//상품 주문 페이지에 접근한 경우
+		      	}
+	      		else if(pathurl.indexOf('paymentorder/order.do') != -1){
+	      			//console.log(data);
+	      			var b_coupon = parseInt(data.mypdata.b_coupon);
+	      		
+	    			if(isNaN(b_coupon)==true){
+	    				b_coupon = 0;
+	    			}  			
+	      			$('.order_my_mileageuse').text(numberWithCommas(data.mypdata.b_mileage));
+	      			$('#my_mileageuse_id').val(data.mypdata.b_mileage);
+	      			//$('.order_my_coupon').text('('+numberWithCommas(data.mypdata.b_coupon)+')');
+	      			$('button.coupon_avail_dynamic').removeAttr('onclick');
+	      			$('button.coupon_avail_dynamic').attr("onclick","getCoupones("+b_coupon+")");
+	      		}
+		      		
+	      	}
+	      },
+			error : function(jqxHR, textStatus, errorThrown){
+	      	console.log('INDEX Err');
+	      }
+	  });
+  }
+}
+//최상단 공지사항 영역
+function notice(){
+	$.ajax({
+        type: 'POST',
+        url: '/A11_customer/notev_json.do',
+        dataType: 'json',            
+        success:function(data){
+        	var notice_html = "";
+        	//console.log(data);
+        	notice_html += '<div class="foot_notice2" id="foot_notice_h">'
+        	$.each(data.data_list, function(index, item){
+        	
+       			notice_html += 	'<div><a href="/A11_customer/notev.do?idx='+ item.number +'" data-ga-event="click_notice" data-link-category="상단공지사항" data-link-text="'+item.title+'">'+item.title+'</a></div>'
+        	})
+        	notice_html += '</div>'
+       		$("body #foot_notice_wrap").html(notice_html)
+       		slideSlicksVertical2('.foot_notice2',3000,'.sec_notice .btn_down','.sec_notice .btn_up');//하단 공지사항
+        },
+		error : function(jqxHR, textStatus, errorThrown){
+        	//alert('Error');
+        }
+	})	
+	
+}
+function slideSlicksVertical2(target,speed,btDown,btUp){
+	var slickSlide = $(target);
+	slickSlide.slick({
+		vertical: true,
+		autoplay:true,
+		slidesToShow: 1,
+		slidesToScroll: 1,
+		autoplaySpeed: speed,
+		infinite: true, //loop기능
+		nextArrow: btDown,
+		prevArrow: btUp,
+		dots: false,
+		pauseOnHover: true,//hover했을때 멈추는 기능 해제
+		draggable: false, //스와이프기능 해제
+	});
+}
+</script>
+
+
+	</div>
+	<script type="text/javascript" src="/pc/js/common.js"></script>
+	<script type="text/javascript" src="/pc/js/sub.js"></script>
+	<!-- <script type="text/javascript" src="https://wcs.naver.net/wcslog.js"> </script>
+	<script type="text/javascript"> 
+		if (!wcs_add) var wcs_add={};
+		wcs_add["wa"] = "s_330e4ce51916";
+		if (!_nasa) var _nasa={};
+		wcs.inflow("icbanq.com");
+		wcs_do();
+		
+		//hot 키워드 검색후 해당 anchor 로 이동하도록 기능추가 - added by Aniss 20209.04.28
+		$(function() {
+			//hot 키워드를 눌렀을때만 key_idx 값을 보고 작동하게끔 한다.
+			var t_idx = ''; //핫키워드 & 카테고리 검색어 클릭시 값이 있음
+			var key_idx = ''; //카테고리 검색어 클릭시 값이 있음
+			var queryString = ''; //카테고리 검색어 클릭시 값이 있음
+			//카테고리 검색어 클릭시에만 작동하도록 설정
+			if(t_idx != '' && queryString.indexOf('&orderby') >= 0) {
+				var aTag = $("#id_category_keyword");
+				if(aTag.offset() != undefined) {
+					$('html,body').animate({scrollTop: aTag.offset().top}, 'slow');	
+				}
+			}
+			//핫키워드  눌렀을때만 작동하게끔 설정
+			else if(key_idx != '') {
+				var aTag = $("#id_wrap_hot_keyword");
+				if(aTag.offset() != undefined) {
+			    	$('html,body').animate({scrollTop: aTag.offset().top}, 'slow');
+				}
+			}
+		});
+	</script> -->
+	
+
+<!-- AceCounter Log Gathering Script V.8.0.2019080601 -->
+<script language="javascript">
+	var _AceGID=(function(){var Inf=['gtp7.acecounter.com','8080','BH5A44092979826','AW','0','NaPm,Ncisy','ALL','0']; var _CI=(!_AceGID)?[]:_AceGID.val;var _N=0;var _T=new Image(0,0);if(_CI.join('.').indexOf(Inf[3])<0){ _T.src =( location.protocol=="https:"?"https://"+Inf[0]:"http://"+Inf[0]+":"+Inf[1]) +'/?cookie'; _CI.push(Inf);  _N=_CI.length; } return {o: _N,val:_CI}; })();
+	var _AceCounter=(function(){var G=_AceGID;var _sc=document.createElement('script');var _sm=document.getElementsByTagName('script')[0];if(G.o!=0){var _A=G.val[G.o-1];var _G=(_A[0]).substr(0,_A[0].indexOf('.'));var _C=(_A[7]!='0')?(_A[2]):_A[3];var _U=(_A[5]).replace(/\,/g,'_');_sc.src=(location.protocol.indexOf('http')==0?location.protocol:'http:')+'//cr.acecounter.com/Web/AceCounter_'+_C+'.js?gc='+_A[2]+'&py='+_A[4]+'&gd='+_G+'&gp='+_A[1]+'&up='+_U+'&rd='+(new Date().getTime());_sm.parentNode.insertBefore(_sc,_sm);return _sc.src;}})();
+</script>
+<noscript><img src='http://gtp7.acecounter.com:8080/?uid=BH5A44092979826&je=n&' border='0' width='0' height='0' alt=''></noscript>
+<!-- AceCounter Log Gathering Script End -->
+
+<script>
+var nd = new Date();
+var nowDate = nd.getFullYear()+""+nd.getMonth()+""+nd.getDate();
+   var cookieId  = 'popUp_pcb';
+   var cookieVal = $.cookie(cookieId);
+   //alert(cookieVal);
+if(parseInt(nowDate) < 2020705 && cookieVal != "pcb") {
+	var pathname = window.location.pathname;
+	if(pathname=="/A04_artwork/quicks.do" || pathname=="/A04_artwork/artwork.do" || pathname=="/A04_artwork/pcb.do"
+		|| pathname=="/A04_artwork/pcb.do" || pathname=="/A04_artwork/metalmask.do" || pathname=="/A04_artwork/smt.do"
+		|| pathname=="/A04_artwork/hand.do" || pathname=="/A04_artwork/harness.do" || pathname=="/A04_artwork/Prototyping.do"
+		|| pathname=="/A04_artwork/maker.do"
+		) {
+		var summerpcb = "/A04_artwork/popup.do";
+		//window.open(summerpcb,'pcbpopup','top=400, left=350, width=350,height=430, location=0, resizable=0, scrollbars=0, status=0');
+	}
+}
+</script>
+
+<!-- Enliple Tracker Start -->
+
+<script type="text/javascript">
+
+(function(a,g,e,n,t){a.enp=a.enp||function(){(a.enp.q=a.enp.q||[]).push(arguments)};n=g.createElement(e);n.async=!0;n.defer=!0;n.src="https://cdn.megadata.co.kr/dist/prod/enp_tracker_self_hosted.min.js";t=g.getElementsByTagName(e)[0];t.parentNode.insertBefore(n,t)})(window,document,"script");
+
+enp('create', 'common', 'icbanq', { device: 'W' }); // W:웹, M: 모바일, B: 반응형
+
+enp('send', 'common', 'icbanq');
+
+</script>
+
+<!-- Enliple Tracker End -->	
+
+<!-- WIDERPLANET  SCRIPT START 2021.11.4 -->
+<div id="wp_tg_cts" style="display:none;"><script id="wp_tag_script_1669968803799" charset="UTF-8" src="https://astg.widerplanet.com/delivery/wpc.php?v=1&amp;ver=4.0&amp;r=1&amp;md=bs&amp;ty=Home&amp;ti=53017&amp;device=web&amp;charset=UTF-8&amp;tc=1669968803799&amp;loc=https%3A%2F%2Fwww.icbanq.com%2Fmember%2Flogin.do"></script><script id="wp_onsite_script" charset="UTF-8" src="https://cdn-aitg.widerplanet.com/onsite/onsite.js"></script><script id="wp_log_script_1669968805442" src="https://pixel.mathtag.com/sync/js?exsync=https%3A%2F%2Fastg.widerplanet.com%2Fdelivery%2Fwpp.php%3Fmmuuid%3D%5BMM_UUID%5D"></script></div>
+<script type="text/javascript">
+var wptg_tagscript_vars = wptg_tagscript_vars || [];
+wptg_tagscript_vars.push(
+(function() {
+	return {
+		wp_hcuid:"",   /*고객넘버 등 Unique ID (ex. 로그인  ID, 고객넘버 등 )를 암호화하여 대입.
+				*주의 : 로그인 하지 않은 사용자는 어떠한 값도 대입하지 않습니다.*/
+		ti:"53017",	/*광고주 코드 */
+		ty:"Home",	/*트래킹태그 타입 */
+		device:"web"	/*디바이스 종류  (web 또는  mobile)*/
+		
+	};
+}));
+</script>
+<script type="text/javascript" async="" src="//cdn-aitg.widerplanet.com/js/wp_astg_4.0.js"></script>
+<!-- // WIDERPLANET  SCRIPT END 2021.11.4 -->
+<!-- KAKAO PIXEL -->
+<!-- <script type="text/javascript" charset="UTF-8" src="//t1.daumcdn.net/adfit/static/kp.js"></script>
+<script type="text/javascript">
+      kakaoPixel('7972286698059678568').pageView();
+</script> -->
+		
+
+
+ 
+<script type="text/javascript" id="" src="//wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript" id="">!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b._fbq||(b._fbq=a),a.push=a,a.loaded=!0,a.version="2.0",a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","3087524944892622");fbq("track","PageView");</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3087524944892622&amp;ev=PageView&amp;noscript=1"></noscript>
+ 
+<script type="text/javascript" id="">if(!wcs_add)var wcs_add={};wcs_add.wa="s_330e4ce51916";if(!_nasa)var _nasa={};window.wcs&&(wcs.inflow(),wcs_do(_nasa));</script>
+<iframe src="https://pixel.mathtag.com/sync/iframe?mt_uuid=d37d6389-aff2-4600-8899-a322c237a971&amp;no_iframe=1&amp;exsync=https%3A%2F%2Fastg.widerplanet.com%2Fdelivery%2Fwpp.php%3Fmmuuid%3D%5BMM_UUID%5D&amp;source=mathtag" id="mm_sync_back_ground" title="MediaMath Advertising" style="visibility: hidden; display: none;"></iframe></body></html>

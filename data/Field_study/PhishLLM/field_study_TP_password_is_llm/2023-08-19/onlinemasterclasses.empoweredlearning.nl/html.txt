@@ -1,0 +1,751 @@
+<html lang="nl"><head profile="http://gmpg.org/xfn/11">
+
+    <title>Mijn account - Academie voor toezichthouders en commissarissen</title>
+
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+    <meta charset="utf-8">
+
+    <link rel="stylesheet" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/style.css">
+
+    
+    <!--[if IE]>
+    <script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <!--[if (gt IE 8) | (IEMobile)]><!-->
+    <link rel="stylesheet" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/assets/css/unsemantic/unsemantic-grid-responsive-tablet.css">
+    <!--<![endif]-->
+    <!--[if (lt IE 9) & (!IEMobile)]>
+    <link rel="stylesheet" href="Academie voor toezichthouders en commissarissen/assets/css/unsemantic/ie.css" />
+    <![endif]-->
+
+    <link rel="stylesheet" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/assets/css/animate.css">
+    <link rel="stylesheet" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/assets/css/hover-min.css">
+    <link rel="stylesheet" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/assets/css/font-awesome.min.css">
+
+
+    
+    
+<!-- This site is optimized with the Yoast SEO plugin v11.2.1 - https://yoast.com/wordpress/plugins/seo/ -->
+<link rel="canonical" href="https://onlinemasterclasses.empoweredlearning.nl/mijn-account/">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mijn account - Academie voor toezichthouders en commissarissen">
+<meta property="og:url" content="https://onlinemasterclasses.empoweredlearning.nl/mijn-account/">
+<meta property="og:site_name" content="Academie voor toezichthouders en commissarissen">
+<script src="https://onlinemasterclasses.empoweredlearning.nl/wp-includes/js/zxcvbn.min.js" type="text/javascript" async=""></script><script type="application/ld+json" class="yoast-schema-graph yoast-schema-graph--main">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://onlinemasterclasses.empoweredlearning.nl/#organization","name":"","url":"https://onlinemasterclasses.empoweredlearning.nl/","sameAs":[]},{"@type":"WebSite","@id":"https://onlinemasterclasses.empoweredlearning.nl/#website","url":"https://onlinemasterclasses.empoweredlearning.nl/","name":"Academie voor toezichthouders en commissarissen","publisher":{"@id":"https://onlinemasterclasses.empoweredlearning.nl/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://onlinemasterclasses.empoweredlearning.nl/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://onlinemasterclasses.empoweredlearning.nl/mijn-account/#webpage","url":"https://onlinemasterclasses.empoweredlearning.nl/mijn-account/","inLanguage":"nl","name":"Mijn account - Academie voor toezichthouders en commissarissen","isPartOf":{"@id":"https://onlinemasterclasses.empoweredlearning.nl/#website"},"datePublished":"2018-12-12T14:09:46+00:00","dateModified":"2019-02-11T09:18:50+00:00"}]}</script>
+<!-- / Yoast SEO plugin. -->
+
+<link rel="dns-prefetch" href="//ajax.googleapis.com">
+<link rel="dns-prefetch" href="//s.w.org">
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/onlinemasterclasses.empoweredlearning.nl\/wp-includes\/js\/wp-emoji-release.min.js?ver=5.0.19"}};
+			!function(e,a,t){var n,r,o,i=a.createElement("canvas"),p=i.getContext&&i.getContext("2d");function s(e,t){var a=String.fromCharCode;p.clearRect(0,0,i.width,i.height),p.fillText(a.apply(this,e),0,0);e=i.toDataURL();return p.clearRect(0,0,i.width,i.height),p.fillText(a.apply(this,t),0,0),e===i.toDataURL()}function c(e){var t=a.createElement("script");t.src=e,t.defer=t.type="text/javascript",a.getElementsByTagName("head")[0].appendChild(t)}for(o=Array("flag","emoji"),t.supports={everything:!0,everythingExceptFlag:!0},r=0;r<o.length;r++)t.supports[o[r]]=function(e){if(!p||!p.fillText)return!1;switch(p.textBaseline="top",p.font="600 32px Arial",e){case"flag":return s([55356,56826,55356,56819],[55356,56826,8203,55356,56819])?!1:!s([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]);case"emoji":return!s([55358,56760,9792,65039],[55358,56760,8203,9792,65039])}return!1}(o[r]),t.supports.everything=t.supports.everything&&t.supports[o[r]],"flag"!==o[r]&&(t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&t.supports[o[r]]);t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&!t.supports.flag,t.DOMReady=!1,t.readyCallback=function(){t.DOMReady=!0},t.supports.everything||(n=function(){t.readyCallback()},a.addEventListener?(a.addEventListener("DOMContentLoaded",n,!1),e.addEventListener("load",n,!1)):(e.attachEvent("onload",n),a.attachEvent("onreadystatechange",function(){"complete"===a.readyState&&t.readyCallback()})),(n=t.source||{}).concatemoji?c(n.concatemoji):n.wpemoji&&n.twemoji&&(c(n.twemoji),c(n.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script><script src="https://onlinemasterclasses.empoweredlearning.nl/wp-includes/js/wp-emoji-release.min.js?ver=5.0.19" type="text/javascript" defer=""></script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-includes/css/dist/block-library/style.min.css?ver=5.0.19" type="text/css" media="all">
+<link rel="stylesheet" id="learndash-blocks-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/sfwd-lms/includes/gutenberg/lib/../assets/css/blocks.style.css?ver=1542728276" type="text/css" media="all">
+<link rel="stylesheet" id="wppb_stylesheet-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/profile-builder-pro/assets/css/style-front-end.css?ver=2.8.6" type="text/css" media="all">
+<link rel="stylesheet" id="wppb_woo_stylesheet-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/pb-add-on-woocommerce/assets/css/style-fields.css?ver=5.0.19" type="text/css" media="all">
+<link rel="stylesheet" id="learndash_quiz_front_css-css" href="//onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/sfwd-lms/templates/learndash_quiz_front.css?ver=2.6.3" type="text/css" media="all">
+<link rel="stylesheet" id="learndash_style-css" href="//onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/sfwd-lms/assets/css/style.min.css?ver=2.6.3" type="text/css" media="all">
+<link rel="stylesheet" id="sfwd_front_css-css" href="//onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/sfwd-lms/assets/css/front.min.css?ver=2.6.3" type="text/css" media="all">
+<link rel="stylesheet" id="jquery-dropdown-css-css" href="//onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/sfwd-lms/assets/css/jquery.dropdown.min.css?ver=2.6.3" type="text/css" media="all">
+<link rel="stylesheet" id="learndash_pager_css-css" href="//onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/sfwd-lms/templates/learndash_pager.css?ver=2.6.3" type="text/css" media="all">
+<link rel="stylesheet" id="learndash_template_style_css-css" href="//onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/sfwd-lms/templates/learndash_template_style.css?ver=2.6.3" type="text/css" media="all">
+<link rel="stylesheet" id="select2-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/css/select2.css?ver=3.5.10" type="text/css" media="all">
+<link rel="stylesheet" id="woocommerce-layout-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=3.5.10" type="text/css" media="all">
+<link rel="stylesheet" id="woocommerce-smallscreen-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=3.5.10" type="text/css" media="only screen and (max-width: 768px)">
+<link rel="stylesheet" id="woocommerce-general-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=3.5.10" type="text/css" media="all">
+<style id="woocommerce-inline-inline-css" type="text/css">
+.woocommerce form .form-row .required { visibility: visible; }
+</style>
+<link rel="stylesheet" id="ld-content-cloner-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/ld-content-cloner/public/css/ld-content-cloner-public.css?ver=1.0.0" type="text/css" media="all">
+<link rel="stylesheet" id="theme-master-css" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/uploads/wp-less/empoweredlearning/customer/customer2019-970a667939.css" type="text/css" media="all">
+<script>if (document.location.protocol != "https:") {document.location = document.URL.replace(/^http:/i, "https:");}</script><script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/sfwd-lms/includes/gutenberg/lib/../assets/js/frontend.blocks.js?ver=1542728278"></script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var wc_country_select_params = {"countries":"{\"AF\":[],\"AT\":[],\"AX\":[],\"BE\":[],\"BH\":[],\"BI\":[],\"CZ\":[],\"DE\":[],\"DK\":[],\"EE\":[],\"FI\":[],\"FR\":[],\"GP\":[],\"GF\":[],\"IS\":[],\"IL\":[],\"IM\":[],\"KR\":[],\"KW\":[],\"LB\":[],\"LU\":[],\"MQ\":[],\"MT\":[],\"NL\":[],\"NO\":[],\"PL\":[],\"PT\":[],\"RE\":[],\"SG\":[],\"SK\":[],\"SI\":[],\"LK\":[],\"SE\":[],\"VN\":[],\"YT\":[],\"AO\":{\"BGO\":\"Bengo\",\"BLU\":\"Benguela\",\"BIE\":\"Bi\\u00e9\",\"CAB\":\"Cabinda\",\"CNN\":\"Cunene\",\"HUA\":\"Huambo\",\"HUI\":\"Hu\\u00edla\",\"CCU\":\"Kuando Kubango\",\"CNO\":\"Kwanza-Norte\",\"CUS\":\"Kwanza-Sul\",\"LUA\":\"Luanda\",\"LNO\":\"Lunda-Norte\",\"LSU\":\"Lunda-Sul\",\"MAL\":\"Malanje\",\"MOX\":\"Mexico\",\"NAM\":\"Namibi\\u00eb\",\"UIG\":\"U\\u00edge\",\"ZAI\":\"Za\\u00efre\"},\"AR\":{\"C\":\"Ciudad Aut\u00f3noma de Buenos Aires\",\"B\":\"Buenos Aires\",\"K\":\"Catamarca\",\"H\":\"Chaco\",\"U\":\"Chubut\",\"X\":\"C\u00f3rdoba\",\"W\":\"Corrientes\",\"E\":\"Entre R\u00edos\",\"P\":\"Formosa\",\"Y\":\"Jujuy\",\"L\":\"La Pampa\",\"F\":\"La Rioja\",\"M\":\"Mendoza\",\"N\":\"Misiones\",\"Q\":\"Neuqu\u00e9n\",\"R\":\"R\u00edo Negro\",\"A\":\"Salta\",\"J\":\"San Juan\",\"D\":\"San Luis\",\"Z\":\"Santa Cruz\",\"S\":\"Santa Fe\",\"G\":\"Santiago del Estero\",\"V\":\"Vuurland\",\"T\":\"Tucum\u00e1n\"},\"AU\":{\"ACT\":\"Australian Capital Territory\",\"NSW\":\"Nieuw-Zuid-Wales\",\"NT\":\"Noordelijk Territorium\",\"QLD\":\"Queensland\",\"SA\":\"Zuid-Australi\\u00eb\",\"TAS\":\"Tasmani\\u00eb\",\"VIC\":\"Victoria\",\"WA\":\"West-Australi\\u00eb\"},\"BD\":{\"BD-05\":\"Bagerhat\",\"BD-01\":\"Bandarban\",\"BD-02\":\"Barguna\",\"BD-06\":\"Barisal\",\"BD-07\":\"Bhola\",\"BD-03\":\"Bogra\",\"BD-04\":\"Brahmanbaria\",\"BD-09\":\"Chandpur\",\"BD-10\":\"Chattogram\",\"BD-12\":\"Chuadanga\",\"BD-11\":\"Cox's Bazar\",\"BD-08\":\"Comilla\",\"BD-13\":\"Dhaka\",\"BD-14\":\"Dinajpur\",\"BD-15\":\"Faridpur \",\"BD-16\":\"Feni\",\"BD-19\":\"Gaibandha\",\"BD-18\":\"Gazipur\",\"BD-17\":\"Gopalganj\",\"BD-20\":\"Habiganj\",\"BD-21\":\"Jamalpur\",\"BD-22\":\"Jashore\",\"BD-25\":\"Jhalokati\",\"BD-23\":\"Jhenaidah\",\"BD-24\":\"Joypurhat\",\"BD-29\":\"Khagrachhari\",\"BD-27\":\"Khulna\",\"BD-26\":\"Kishoreganj\",\"BD-28\":\"Kurigram\",\"BD-30\":\"Kushtia\",\"BD-31\":\"Lakshmipur\",\"BD-32\":\"Lalmonirhat\",\"BD-36\":\"Madaripur\",\"BD-37\":\"Magura\",\"BD-33\":\"Manikganj \",\"BD-39\":\"Meherpur\",\"BD-38\":\"Moulvibazar\",\"BD-35\":\"Munshiganj\",\"BD-34\":\"Mymensingh\",\"BD-48\":\"Naogaon\",\"BD-43\":\"Narail\",\"BD-40\":\"Narayanganj\",\"BD-42\":\"Narsingdi\",\"BD-44\":\"Natore\",\"BD-45\":\"Nawabganj\",\"BD-41\":\"Netrakona\",\"BD-46\":\"Nilphamari\",\"BD-47\":\"Noakhali\",\"BD-49\":\"Pabna\",\"BD-52\":\"Panchagarh\",\"BD-51\":\"Patuakhali\",\"BD-50\":\"Pirojpur\",\"BD-53\":\"Rajbari\",\"BD-54\":\"Rajshahi\",\"BD-56\":\"Rangamati\",\"BD-55\":\"Rangpur\",\"BD-58\":\"Satkhira\",\"BD-62\":\"Shariatpur\",\"BD-57\":\"Sherpur\",\"BD-59\":\"Sirajganj\",\"BD-61\":\"Sunamganj\",\"BD-60\":\"Sylhet\",\"BD-63\":\"Tangail\",\"BD-64\":\"Thakurgaon\"},\"BO\":{\"B\":\"Chuquisaca\",\"H\":\"Beni\",\"C\":\"Cochabamba\",\"L\":\"La Paz\",\"O\":\"Oruro\",\"N\":\"Pando\",\"P\":\"Potos\\u00ed\",\"S\":\"Santa Cruz\",\"T\":\"Tarija\"},\"BR\":{\"AC\":\"Acre\",\"AL\":\"Alagoas\",\"AP\":\"Amap\u00e1\",\"AM\":\"Amazonas\",\"BA\":\"Bahia\",\"CE\":\"Cear\u00e1\",\"DF\":\"Distrito Federal\",\"ES\":\"Esp\u00edrito Santo\",\"GO\":\"Goi\u00e1s\",\"MA\":\"Maranh\u00e3o\",\"MT\":\"Mato Grosso\",\"MS\":\"Mato Grosso do Sul\",\"MG\":\"Minas Gerais\",\"PA\":\"Par\u00e1\",\"PB\":\"Para\u00edba\",\"PR\":\"Paran\u00e1\",\"PE\":\"Pernambuco\",\"PI\":\"Piau\u00ed\",\"RJ\":\"Rio de Janeiro\",\"RN\":\"Rio Grande do Norte\",\"RS\":\"Rio Grande do Sul\",\"RO\":\"Rond\u00f4nia\",\"RR\":\"Roraima\",\"SC\":\"Santa Catarina\",\"SP\":\"S\u00e3o Paulo\",\"SE\":\"Sergipe\",\"TO\":\"Tocantins\"},\"BG\":{\"BG-01\":\"Blagoevgrad\",\"BG-02\":\"Burgas\",\"BG-08\":\"Dobrich\",\"BG-07\":\"Gabrovo\",\"BG-26\":\"Haskovo\",\"BG-09\":\"Kardzhali\",\"BG-10\":\"Kyustendil\",\"BG-11\":\"Lovech\",\"BG-12\":\"Montana\",\"BG-13\":\"Pazardzhik\",\"BG-14\":\"Pernik\",\"BG-15\":\"Pleven\",\"BG-16\":\"Plovdiv\",\"BG-17\":\"Razgrad\",\"BG-18\":\"Ruse\",\"BG-27\":\"Shumen\",\"BG-19\":\"Silistra\",\"BG-20\":\"Sliven\",\"BG-21\":\"Smolyan\",\"BG-23\":\"Sofia\",\"BG-22\":\"Sofia-Grad\",\"BG-24\":\"Stara Zagora\",\"BG-25\":\"Targovishte\",\"BG-03\":\"Varna\",\"BG-04\":\"Veliko Tarnovo\",\"BG-05\":\"Vidin\",\"BG-06\":\"Vratsa\",\"BG-28\":\"Yambol\"},\"CA\":{\"AB\":\"Alberta\",\"BC\":\"Brits-Columbia\",\"MB\":\"Manitoba\",\"NB\":\"New Brunswick\",\"NL\":\"Newfoundland en Labrador\",\"NT\":\"Northwest Territories\",\"NS\":\"Nova Scotia\",\"NU\":\"Nunavut\",\"ON\":\"Ontario\",\"PE\":\"Prins Edwardeiland\",\"QC\":\"Quebec\",\"SK\":\"Saskatchewan\",\"YT\":\"Yukon\"},\"CN\":{\"CN1\":\"Yunnan \\\/ \u4e91\u5357\",\"CN2\":\"Beijing \\\/ \u5317\u4eac\",\"CN3\":\"Tianjin \\\/ \u5929\u6d25\",\"CN4\":\"Hebei \\\/ \u6cb3\u5317\",\"CN5\":\"Shanxi \\\/ \u5c71\u897f\",\"CN6\":\"Inner Mongolia \\\/ \u5167\u8499\u53e4\",\"CN7\":\"Liaoning \\\/ \u8fbd\u5b81\",\"CN8\":\"Jilin \\\/ \u5409\u6797\",\"CN9\":\"Heilongjiang \\\/ \u9ed1\u9f99\u6c5f\",\"CN10\":\"Shanghai \\\/ \u4e0a\u6d77\",\"CN11\":\"Jiangsu \\\/ \u6c5f\u82cf\",\"CN12\":\"Zhejiang \\\/ \u6d59\u6c5f\",\"CN13\":\"Anhui \\\/ \u5b89\u5fbd\",\"CN14\":\"Fujian \\\/ \u798f\u5efa\",\"CN15\":\"Jiangxi \\\/ \u6c5f\u897f\",\"CN16\":\"Shandong \\\/ \u5c71\u4e1c\",\"CN17\":\"Henan \\\/ \u6cb3\u5357\",\"CN18\":\"Hubei \\\/ \u6e56\u5317\",\"CN19\":\"Hunan \\\/ \u6e56\u5357\",\"CN20\":\"Guangdong \\\/ \u5e7f\u4e1c\",\"CN21\":\"Guangxi Zhuang \\\/ \u5e7f\u897f\u58ee\u65cf\",\"CN22\":\"Hainan \\\/ \u6d77\u5357\",\"CN23\":\"Chongqing \\\/ \u91cd\u5e86\",\"CN24\":\"Sichuan \\\/ \u56db\u5ddd\",\"CN25\":\"Guizhou \\\/ \u8d35\u5dde\",\"CN26\":\"Shaanxi \\\/ \u9655\u897f\",\"CN27\":\"Gansu \\\/ \u7518\u8083\",\"CN28\":\"Qinghai \\\/ \u9752\u6d77\",\"CN29\":\"Ningxia Hui \\\/ \u5b81\u590f\",\"CN30\":\"Macau \\\/ \u6fb3\u95e8\",\"CN31\":\"Tibet \\\/ \u897f\u85cf\",\"CN32\":\"Xinjiang \\\/ \u65b0\u7586\"},\"PH\":{\"ABR\":\"Abra\",\"AGN\":\"Agusan del Norte\",\"AGS\":\"Agusan del Sur\",\"AKL\":\"Aklan\",\"ALB\":\"Albay\",\"ANT\":\"Antique\",\"APA\":\"Apayao\",\"AUR\":\"Aurora\",\"BAS\":\"Basilan\",\"BAN\":\"Bataan\",\"BTN\":\"Batanes\",\"BTG\":\"Batangas\",\"BEN\":\"Benguet\",\"BIL\":\"Biliran\",\"BOH\":\"Bohol\",\"BUK\":\"Bukidnon\",\"BUL\":\"Bulacan\",\"CAG\":\"Cagayan\",\"CAN\":\"Camarines Norte\",\"CAS\":\"Camarines Sur\",\"CAM\":\"Camiguin\",\"CAP\":\"Capiz\",\"CAT\":\"Catanduanes\",\"CAV\":\"Cavite\",\"CEB\":\"Cebu\",\"COM\":\"Compostela Valley\",\"NCO\":\"Cotabato\",\"DAV\":\"Davao del Norte\",\"DAS\":\"Davao del Sur\",\"DAC\":\"Davao Occidental\",\"DAO\":\"Davao Oriental\",\"DIN\":\"Dinagat Islands\",\"EAS\":\"Eastern Samar\",\"GUI\":\"Guimaras\",\"IFU\":\"Ifugao\",\"ILN\":\"Ilocos Norte\",\"ILS\":\"Ilocos Sur\",\"ILI\":\"Iloilo\",\"ISA\":\"Isabela\",\"KAL\":\"Kalinga\",\"LUN\":\"La Union\",\"LAG\":\"Laguna\",\"LAN\":\"Lanao del Norte\",\"LAS\":\"Lanao del Sur\",\"LEY\":\"Leyte\",\"MAG\":\"Maguindanao\",\"MAD\":\"Marinduque\",\"MAS\":\"Masbate\",\"MSC\":\"Misamis Occidental\",\"MSR\":\"Misamis Oriental\",\"MOU\":\"Mountain Province\",\"NEC\":\"Negros Occidental\",\"NER\":\"Negros Oriental\",\"NSA\":\"Northern Samar\",\"NUE\":\"Nueva Ecija\",\"NUV\":\"Nueva Vizcaya\",\"MDC\":\"Occidental Mindoro\",\"MDR\":\"Oriental Mindoro\",\"PLW\":\"Palawan\",\"PAM\":\"Pampanga\",\"PAN\":\"Pangasinan\",\"QUE\":\"Quezon\",\"QUI\":\"Quirino\",\"RIZ\":\"Rizal\",\"ROM\":\"Romblon\",\"WSA\":\"Samar\",\"SAR\":\"Sarangani\",\"SIQ\":\"Siquijor\",\"SOR\":\"Sorsogon\",\"SCO\":\"South Cotabato\",\"SLE\":\"Southern Leyte\",\"SUK\":\"Sultan Kudarat\",\"SLU\":\"Sulu\",\"SUN\":\"Surigao del Norte\",\"SUR\":\"Surigao del Sur\",\"TAR\":\"Tarlac\",\"TAW\":\"Tawi-Tawi\",\"ZMB\":\"Zambales\",\"ZAN\":\"Zamboanga del Norte\",\"ZAS\":\"Zamboanga del Sur\",\"ZSI\":\"Zamboanga Sibugay\",\"00\":\"Metro Manila\"},\"GR\":{\"I\":\"Attica\",\"A\":\"Oost-Macedoni\\u00eb en Thraci\\u00eb\",\"B\":\"Centraal-Macedoni\\u00eb\",\"C\":\"West-Macedoni\\u00eb\",\"D\":\"Epirus\",\"E\":\"Thessali\\u00eb\",\"F\":\"Ionische Eilanden\",\"G\":\"West-Griekenland\",\"H\":\"Centraal-Griekenland\",\"J\":\"Peloponnesos\",\"K\":\"Noord-Ege\\u00efsche Eilanden\",\"L\":\"Zuid-Ege\\u00efsche Eilanden\",\"M\":\"Kreta\"},\"HU\":{\"BK\":\"B\\u00e1cs-Kiskun\",\"BE\":\"B\\u00e9k\\u00e9s\",\"BA\":\"Baranya\",\"BZ\":\"Borsod-Aba\\u00faj-Zempl\\u00e9n\",\"BU\":\"Budapest\",\"CS\":\"Csongr\\u00e1d\",\"FE\":\"Fej\\u00e9r\",\"GS\":\"Gy\\u0151r-Moson-Sopron\",\"HB\":\"Hajd\\u00fa-Bihar\",\"HE\":\"Heves\",\"JN\":\"J\\u00e1sz-Nagykun-Szolnok\",\"KE\":\"Kom\\u00e1rom-Esztergom\",\"NO\":\"N\\u00f3gr\\u00e1d\",\"PE\":\"Pest\",\"SO\":\"Somogy\",\"SZ\":\"Szabolcs-Szatm\\u00e1r-Bereg\",\"TO\":\"Tolna\",\"VA\":\"Vas\",\"VE\":\"Veszpr\\u00e9m\",\"ZA\":\"Zala\"},\"HK\":{\"HONG KONG\":\"Hongkong (eiland)\",\"KOWLOON\":\"Kowloon\",\"NEW TERRITORIES\":\"New Territories\"},\"IE\":{\"CW\":\"Carlow\",\"CN\":\"Cavan\",\"CE\":\"Clare\",\"CO\":\"Cork\",\"DL\":\"Donegal\",\"D\":\"Dublin\",\"G\":\"Galway\",\"KY\":\"Kerry\",\"KE\":\"Kildare\",\"KK\":\"Kilkenny\",\"LS\":\"Laois\",\"LM\":\"Leitrim\",\"LK\":\"Limerick\",\"LD\":\"Longford\",\"LH\":\"Louth\",\"MO\":\"Mayo\",\"MH\":\"Meath\",\"MN\":\"Monaghan\",\"OY\":\"Offaly\",\"RN\":\"Roscommon\",\"SO\":\"Sligo\",\"TA\":\"Tipperary\",\"WD\":\"Waterford\",\"WH\":\"Westmeath\",\"WX\":\"Wexford\",\"WW\":\"Wicklow\"},\"IN\":{\"AP\":\"Andhra Pradesh\",\"AR\":\"Arunachal Pradesh\",\"AS\":\"Assam\",\"BR\":\"Bihar\",\"CT\":\"Chhattisgarh\",\"GA\":\"Goa\",\"GJ\":\"Gujarat\",\"HR\":\"Haryana\",\"HP\":\"Himachal Pradesh\",\"JK\":\"Jammu en Kasjmir\",\"JH\":\"Jharkhand\",\"KA\":\"Karnataka\",\"KL\":\"Kerala\",\"MP\":\"Madhya Pradesh\",\"MH\":\"Maharashtra\",\"MN\":\"Manipur\",\"ML\":\"Meghalaya\",\"MZ\":\"Mizoram\",\"NL\":\"Nagaland\",\"OR\":\"Orissa\",\"PB\":\"Punjab\",\"RJ\":\"Rajasthan\",\"SK\":\"Sikkim\",\"TN\":\"Tamil Nadu\",\"TS\":\"Telangana\",\"TR\":\"Tripura\",\"UK\":\"Uttarakhand\",\"UP\":\"Uttar Pradesh\",\"WB\":\"West-Bengalen\",\"AN\":\"Andamanen en Nicobaren\",\"CH\":\"Chandigarh\",\"DN\":\"Dadra en Nagar Haveli\",\"DD\":\"Daman en Diu\",\"DL\":\"Delhi\",\"LD\":\"Laccadiven\",\"PY\":\"Pondicherry (Puducherry)\"},\"ID\":{\"AC\":\"Aceh\",\"SU\":\"Noord-Sumatra\",\"SB\":\"West-Sumatra \",\"RI\":\"Riau\",\"KR\":\"Riau-archipel\",\"JA\":\"Jambi\",\"SS\":\"Zuid-Sumatra\",\"BB\":\"Bangka Belitung\",\"BE\":\"Bengkulu\",\"LA\":\"Lampung\",\"JK\":\"Jakarta\",\"JB\":\"West-Java\",\"BT\":\"Bantam\",\"JT\":\"Midden-Java\",\"JI\":\"Oost-Java\",\"YO\":\"Jogjakarta\",\"BA\":\"Bali\",\"NB\":\"West-Nusa Tenggara\",\"NT\":\"Oost-Nusa Tenggara\",\"KB\":\"West-Kalimantan\",\"KT\":\"Midden-Kalimantan\",\"KI\":\"Oost-Kalimantan\",\"KS\":\"Zuid-Kalimantan\",\"KU\":\"Noord-Kalimantan\",\"SA\":\"Noord-Celebes\",\"ST\":\"Midden-Celebes\",\"SG\":\"Zuidoost-Celebes\",\"SR\":\"West-Celebes\",\"SN\":\"Zuid-Celebes\",\"GO\":\"Gorontalo\",\"MA\":\"Molukken\",\"MU\":\"Noord-Molukken\",\"PA\":\"Papoea\",\"PB\":\"West-Papoea\"},\"IR\":{\"KHZ\":\"Khoezistan  (\\u062e\\u0648\\u0632\\u0633\\u062a\\u0627\\u0646)\",\"THR\":\"Teheran  (\\u062a\\u0647\\u0631\\u0627\\u0646)\",\"ILM\":\"Ilam (\\u0627\\u06cc\\u0644\\u0627\\u0645)\",\"BHR\":\"Bushehr (\\u0628\\u0648\\u0634\\u0647\\u0631)\",\"ADL\":\"Ardebil (\\u0627\\u0631\\u062f\\u0628\\u06cc\\u0644)\",\"ESF\":\"Isfahan (\\u0627\\u0635\\u0641\\u0647\\u0627\\u0646)\",\"YZD\":\"Yazd (\\u06cc\\u0632\\u062f)\",\"KRH\":\"Kermanshah (\\u06a9\\u0631\\u0645\\u0627\\u0646\\u0634\\u0627\\u0647)\",\"KRN\":\"Kerman (\\u06a9\\u0631\\u0645\\u0627\\u0646)\",\"HDN\":\"Hamadan (\\u0647\\u0645\\u062f\\u0627\\u0646)\",\"GZN\":\"Qazvin (\\u0642\\u0632\\u0648\\u06cc\\u0646)\",\"ZJN\":\"Zanjan (\\u0632\\u0646\\u062c\\u0627\\u0646)\",\"LRS\":\"Loeristan (\\u0644\\u0631\\u0633\\u062a\\u0627\\u0646)\",\"ABZ\":\"Alborz (\\u0627\\u0644\\u0628\\u0631\\u0632)\",\"EAZ\":\"Oost-Azerbeidzjan (\\u0622\\u0630\\u0631\\u0628\\u0627\\u06cc\\u062c\\u0627\\u0646 \\u0634\\u0631\\u0642\\u06cc)\",\"WAZ\":\"West-Azerbeidzjan (\\u0622\\u0630\\u0631\\u0628\\u0627\\u06cc\\u062c\\u0627\\u0646 \\u063a\\u0631\\u0628\\u06cc)\",\"CHB\":\"Chahar Mahaal en Bakhtiari (\\u0686\\u0647\\u0627\\u0631\\u0645\\u062d\\u0627\\u0644 \\u0648 \\u0628\\u062e\\u062a\\u06cc\\u0627\\u0631\\u06cc)\",\"SKH\":\"Zuid-Khorasan (\\u062e\\u0631\\u0627\\u0633\\u0627\\u0646 \\u062c\\u0646\\u0648\\u0628\\u06cc)\",\"RKH\":\"Razavi-Khorasan (\\u062e\\u0631\\u0627\\u0633\\u0627\\u0646 \\u0631\\u0636\\u0648\\u06cc)\",\"NKH\":\"Noord-Khorasan (\\u062e\\u0631\\u0627\\u0633\\u0627\\u0646 \\u062c\\u0646\\u0648\\u0628\\u06cc)\",\"SMN\":\"Semnan (\\u0633\\u0645\\u0646\\u0627\\u0646)\",\"FRS\":\"Fars (\\u0641\\u0627\\u0631\\u0633)\",\"QHM\":\"Qom (\\u0642\\u0645)\",\"KRD\":\"Koerdistan (\\u06a9\\u0631\\u062f\\u0633\\u062a\\u0627\\u0646)\",\"KBD\":\"Kohgiluyeh en Boyer Ahmad (\\u06a9\\u0647\\u06af\\u06cc\\u0644\\u0648\\u06cc\\u06cc\\u0647 \\u0648 \\u0628\\u0648\\u06cc\\u0631\\u0627\\u062d\\u0645\\u062f)\",\"GLS\":\"Golestan (\\u06af\\u0644\\u0633\\u062a\\u0627\\u0646)\",\"GIL\":\"Gilan (\\u06af\\u06cc\\u0644\\u0627\\u0646)\",\"MZN\":\"Mazandaran (\\u0645\\u0627\\u0632\\u0646\\u062f\\u0631\\u0627\\u0646)\",\"MKZ\":\"Markazi (\\u0645\\u0631\\u06a9\\u0632\\u06cc)\",\"HRZ\":\"Hormozgan (\\u0647\\u0631\\u0645\\u0632\\u06af\\u0627\\u0646)\",\"SBN\":\"Sistan en Beloetsjistan (\\u0633\\u06cc\\u0633\\u062a\\u0627\\u0646 \\u0648 \\u0628\\u0644\\u0648\\u0686\\u0633\\u062a\\u0627\\u0646)\"},\"IT\":{\"AG\":\"Agrigento\",\"AL\":\"Alessandria\",\"AN\":\"Ancona\",\"AO\":\"Aosta\",\"AR\":\"Arezzo\",\"AP\":\"Ascoli Piceno\",\"AT\":\"Asti\",\"AV\":\"Avellino\",\"BA\":\"Bari\",\"BT\":\"Barletta-Andria-Trani\",\"BL\":\"Belluno\",\"BN\":\"Benevento\",\"BG\":\"Bergamo\",\"BI\":\"Biella\",\"BO\":\"Bologna\",\"BZ\":\"Bolzano\",\"BS\":\"Brescia\",\"BR\":\"Brindisi\",\"CA\":\"Cagliari\",\"CL\":\"Caltanissetta\",\"CB\":\"Campobasso\",\"CE\":\"Caserta\",\"CT\":\"Catania\",\"CZ\":\"Catanzaro\",\"CH\":\"Chieti\",\"CO\":\"Como\",\"CS\":\"Cosenza\",\"CR\":\"Cremona\",\"KR\":\"Crotone\",\"CN\":\"Cuneo\",\"EN\":\"Enna\",\"FM\":\"Fermo\",\"FE\":\"Ferrara\",\"FI\":\"Florence\",\"FG\":\"Foggia\",\"FC\":\"Forl\\u00ec-Cesena\",\"FR\":\"Frosinone\",\"GE\":\"Genua\",\"GO\":\"Gorizia\",\"GR\":\"Grosseto\",\"IM\":\"Imperia\",\"IS\":\"Isernia\",\"SP\":\"La Spezia\",\"AQ\":\"L'Aquila\",\"LT\":\"Latina\",\"LE\":\"Lecce\",\"LC\":\"Lecco\",\"LI\":\"Livorno\",\"LO\":\"Lodi\",\"LU\":\"Lucca\",\"MC\":\"Macerata\",\"MN\":\"Mantova\",\"MS\":\"Massa-Carrara\",\"MT\":\"Matera\",\"ME\":\"Messina\",\"MI\":\"Milaan\",\"MO\":\"Modena\",\"MB\":\"Monza e Brianza\",\"NA\":\"Napels\",\"NO\":\"Novara\",\"NU\":\"Nuoro\",\"OR\":\"Oristano\",\"PD\":\"Padova\",\"PA\":\"Palermo\",\"PR\":\"Parma\",\"PV\":\"Pavia\",\"PG\":\"Perugia\",\"PU\":\"Pesaro e Urbino\",\"PE\":\"Pescara\",\"PC\":\"Piacenza\",\"PI\":\"Pisa\",\"PT\":\"Pistoia\",\"PN\":\"Pordenone\",\"PZ\":\"Potenza\",\"PO\":\"Prato\",\"RG\":\"Ragusa\",\"RA\":\"Ravenna\",\"RC\":\"Reggio Calabria\",\"RE\":\"Reggio Emilia\",\"RI\":\"Rieti\",\"RN\":\"Rimini\",\"RM\":\"Rome\",\"RO\":\"Rovigo\",\"SA\":\"Salerno\",\"SS\":\"Sassari\",\"SV\":\"Savona\",\"SI\":\"Siena\",\"SR\":\"Siracusa\",\"SO\":\"Sondrio\",\"SU\":\"Sud Sardegna\",\"TA\":\"Taranto\",\"TE\":\"Teramo\",\"TR\":\"Terni\",\"TO\":\"Turijn\",\"TP\":\"Trapani\",\"TN\":\"Trento\",\"TV\":\"Treviso\",\"TS\":\"Tri\\u00ebst\",\"UD\":\"Udine\",\"VA\":\"Varese\",\"VE\":\"Veneti\\u00eb\",\"VB\":\"Verbano-Cusio-Ossola\",\"VC\":\"Vercelli\",\"VR\":\"Verona\",\"VV\":\"Vibo Valentia\",\"VI\":\"Vicenza\",\"VT\":\"Viterbo\"},\"JP\":{\"JP01\":\"Hokkaido\",\"JP02\":\"Aomori\",\"JP03\":\"Iwate\",\"JP04\":\"Miyagi\",\"JP05\":\"Akita\",\"JP06\":\"Yamagata\",\"JP07\":\"Fukushima\",\"JP08\":\"Ibaraki\",\"JP09\":\"Tochigi\",\"JP10\":\"Gunma\",\"JP11\":\"Saitama\",\"JP12\":\"Chiba\",\"JP13\":\"Tokio\",\"JP14\":\"Kanagawa\",\"JP15\":\"Niigata\",\"JP16\":\"Toyama\",\"JP17\":\"Ishikawa\",\"JP18\":\"Fukui\",\"JP19\":\"Yamanashi\",\"JP20\":\"Nagano\",\"JP21\":\"Gifu\",\"JP22\":\"Shizuoka\",\"JP23\":\"Aichi\",\"JP24\":\"Mie\",\"JP25\":\"Shiga\",\"JP26\":\"Kyoto\",\"JP27\":\"Osaka\",\"JP28\":\"Hyogo\",\"JP29\":\"Nara\",\"JP30\":\"Wakayama\",\"JP31\":\"Tottori\",\"JP32\":\"Shimane\",\"JP33\":\"Okayama\",\"JP34\":\"Hiroshima\",\"JP35\":\"Yamaguchi\",\"JP36\":\"Tokushima\",\"JP37\":\"Kagawa\",\"JP38\":\"Ehime\",\"JP39\":\"Kochi\",\"JP40\":\"Fukuoka\",\"JP41\":\"Saga\",\"JP42\":\"Nagasaki\",\"JP43\":\"Kumamoto\",\"JP44\":\"Oita\",\"JP45\":\"Miyazaki\",\"JP46\":\"Kagoshima\",\"JP47\":\"Okinawa\"},\"LR\":{\"BM\":\"Bomi\",\"BN\":\"Bong\",\"GA\":\"Gbarpolu\",\"GB\":\"Grand Bassa\",\"GC\":\"Grand Cape Mount\",\"GG\":\"Grand Gedeh\",\"GK\":\"Grand Kru\",\"LO\":\"Lofa\",\"MA\":\"Margibi\",\"MY\":\"Maryland\",\"MO\":\"Montserrado\",\"NM\":\"Nimba\",\"RV\":\"Rivercess\",\"RG\":\"River Gee\",\"SN\":\"Sinoe\"},\"MY\":{\"JHR\":\"Johor\",\"KDH\":\"Kedah\",\"KTN\":\"Kelantan\",\"LBN\":\"Labuan\",\"MLK\":\"Malakka (Melaka)\",\"NSN\":\"Negeri Sembilan\",\"PHG\":\"Pahang\",\"PNG\":\"Penang (Pulau Pinang)\",\"PRK\":\"Perak\",\"PLS\":\"Perlis\",\"SBH\":\"Sabah\",\"SWK\":\"Sarawak\",\"SGR\":\"Selangor\",\"TRG\":\"Terengganu\",\"PJY\":\"Putrajaya\",\"KUL\":\"Kuala Lumpur\"},\"MX\":{\"DF\":\"Ciudad de M\u00e9xico\",\"JA\":\"Jalisco\",\"NL\":\"Nuevo Le\u00f3n\",\"AG\":\"Aguascalientes\",\"BC\":\"Baja California\",\"BS\":\"Baja California Sur\",\"CM\":\"Campeche\",\"CS\":\"Chiapas\",\"CH\":\"Chihuahua\",\"CO\":\"Coahuila \",\"CL\":\"Colima\",\"DG\":\"Durango\",\"GT\":\"Guanajuato\",\"GR\":\"Guerrero\",\"HG\":\"Hidalgo\",\"MX\":\"Estado de M\u00e9xico\",\"MI\":\"Michoac\u00e1n\",\"MO\":\"Morelos\",\"NA\":\"Nayarit\",\"OA\":\"Oaxaca\",\"PU\":\"Puebla\",\"QT\":\"Quer\u00e9taro\",\"QR\":\"Quintana Roo\",\"SL\":\"San Luis Potos\u00ed\",\"SI\":\"Sinaloa\",\"SO\":\"Sonora\",\"TB\":\"Tabasco\",\"TM\":\"Tamaulipas\",\"TL\":\"Tlaxcala\",\"VE\":\"Veracruz\",\"YU\":\"Yucat\u00e1n\",\"ZA\":\"Zacatecas\"},\"MD\":{\"C\":\"Chi\\u0219in\\u0103u\",\"BL\":\"B\\u0103l\\u021bi\",\"AN\":\"Anenii Noi\",\"BS\":\"Basarabeasca\",\"BR\":\"Briceni\",\"CH\":\"Cahul\",\"CT\":\"Cantemir\",\"CL\":\"C\\u0103l\\u0103ra\\u0219i\",\"CS\":\"C\\u0103u\\u0219eni\",\"CM\":\"Cimi\\u0219lia\",\"CR\":\"Criuleni\",\"DN\":\"Dondu\\u0219eni\",\"DR\":\"Drochia\",\"DB\":\"Dub\\u0103sari\",\"ED\":\"Edine\\u021b\",\"FL\":\"F\\u0103le\\u0219ti\",\"FR\":\"Flore\\u0219ti\",\"GE\":\"UTA G\\u0103g\\u0103uzia\",\"GL\":\"Glodeni\",\"HN\":\"H\\u00eence\\u0219ti\",\"IL\":\"Ialoveni\",\"LV\":\"Leova\",\"NS\":\"Nisporeni\",\"OC\":\"Ocni\\u021ba\",\"OR\":\"Orhei\",\"RZ\":\"Rezina\",\"RS\":\"R\\u00ee\\u0219cani\",\"SG\":\"S\\u00eengerei\",\"SR\":\"Soroca\",\"ST\":\"Str\\u0103\\u0219eni\",\"SD\":\"\\u0218old\\u0103ne\\u0219ti\",\"SV\":\"\\u0218tefan Vod\\u0103\",\"TR\":\"Taraclia\",\"TL\":\"Telene\\u0219ti\",\"UN\":\"Ungheni\"},\"NP\":{\"BAG\":\"Bagmati\",\"BHE\":\"Bheri\",\"DHA\":\"Dhaulagiri\",\"GAN\":\"Gandaki\",\"JAN\":\"Janakpur\",\"KAR\":\"Karnali\",\"KOS\":\"Koshi\",\"LUM\":\"Lumbini\",\"MAH\":\"Mahakali\",\"MEC\":\"Mechi\",\"NAR\":\"Narayani\",\"RAP\":\"Rapti\",\"SAG\":\"Sagarmatha\",\"SET\":\"Seti\"},\"NZ\":{\"NL\":\"Northland\",\"AK\":\"Auckland\",\"WA\":\"Waikato\",\"BP\":\"Bay of Plenty\",\"TK\":\"Taranaki\",\"GI\":\"Gisborne\",\"HB\":\"Hawke\u2019s Bay\",\"MW\":\"Manawatu-Wanganui\",\"WE\":\"Wellington\",\"NS\":\"Nelson\",\"MB\":\"Marlborough\",\"TM\":\"Tasman\",\"WC\":\"West Coast\",\"CT\":\"Canterbury\",\"OT\":\"Otago\",\"SL\":\"Southland\"},\"NG\":{\"AB\":\"Abia\",\"FC\":\"Abuja\",\"AD\":\"Adamawa\",\"AK\":\"Akwa Ibom\",\"AN\":\"Anambra\",\"BA\":\"Bauchi\",\"BY\":\"Bayelsa\",\"BE\":\"Benue\",\"BO\":\"Borno\",\"CR\":\"Cross River\",\"DE\":\"Delta\",\"EB\":\"Ebonyi\",\"ED\":\"Edo\",\"EK\":\"Ekiti\",\"EN\":\"Enugu\",\"GO\":\"Gombe\",\"IM\":\"Imo\",\"JI\":\"Jigawa\",\"KD\":\"Kaduna\",\"KN\":\"Kano\",\"KT\":\"Katsina\",\"KE\":\"Kebbi\",\"KO\":\"Kogi\",\"KW\":\"Kwara\",\"LA\":\"Lagos\",\"NA\":\"Nassarawa\",\"NI\":\"Niger\",\"OG\":\"Ogun\",\"ON\":\"Ondo\",\"OS\":\"Osun\",\"OY\":\"Oyo\",\"PL\":\"Plateau\",\"RI\":\"Rivers\",\"SO\":\"Sokoto\",\"TA\":\"Taraba\",\"YO\":\"Yobe\",\"ZA\":\"Zamfara\"},\"PK\":{\"JK\":\"Azad Kasjmir\",\"BA\":\"Beloetsjistan\",\"TA\":\"FBS\",\"GB\":\"Gilgit-Baltistan\",\"IS\":\"Hoofdstedelijk Territorium Islamabad\",\"KP\":\"Khyber-Pakhtunkhwa\",\"PB\":\"Punjab\",\"SD\":\"Sindh\"},\"PYG\":{\"PY-ASU\":\"Asunci\\u00f3n\",\"PY-1\":\"Concepci\\u00f3n\",\"PY-2\":\"San Pedro\",\"PY-3\":\"Cordillera\",\"PY-4\":\"Guair\\u00e1\",\"PY-5\":\"Caaguaz\\u00fa\",\"PY-6\":\"Caazap\\u00e1\",\"PY-7\":\"Itap\\u00faa\",\"PY-8\":\"Misiones\",\"PY-9\":\"Paraguar\\u00ed\",\"PY-10\":\"Alto Paran\\u00e1\",\"PY-11\":\"Central\",\"PY-12\":\"\\u00d1eembuc\\u00fa\",\"PY-13\":\"Amambay\",\"PY-14\":\"Canindey\\u00fa\",\"PY-15\":\"Presidente Hayes\",\"PY-16\":\"Alto Paraguay\",\"PY-17\":\"Boquer\\u00f3n\"},\"PE\":{\"CAL\":\"El Callao\",\"LMA\":\"Municipalidad Metropolitana de Lima\",\"AMA\":\"Amazonas\",\"ANC\":\"Ancash\",\"APU\":\"Apur\u00edmac\",\"ARE\":\"Arequipa\",\"AYA\":\"Ayacucho\",\"CAJ\":\"Cajamarca\",\"CUS\":\"Cusco\",\"HUV\":\"Huancavelica\",\"HUC\":\"Hu\u00e1nuco\",\"ICA\":\"Ica\",\"JUN\":\"Jun\u00edn\",\"LAL\":\"La Libertad\",\"LAM\":\"Lambayeque\",\"LIM\":\"Lima\",\"LOR\":\"Loreto\",\"MDD\":\"Madre de Dios\",\"MOQ\":\"Moquegua\",\"PAS\":\"Pasco\",\"PIU\":\"Piura\",\"PUN\":\"Puno\",\"SAM\":\"San Mart\u00edn\",\"TAC\":\"Tacna\",\"TUM\":\"Tumbes\",\"UCA\":\"Ucayali\"},\"RO\":{\"AB\":\"Alba\",\"AR\":\"Arad\",\"AG\":\"Arge\\u0219\",\"BC\":\"Bac\\u0103u\",\"BH\":\"Bihor\",\"BN\":\"Bistri\\u021ba-N\\u0103s\\u0103ud\",\"BT\":\"Boto\\u0219ani\",\"BR\":\"Br\\u0103ila\",\"BV\":\"Bra\\u0219ov\",\"B\":\"Bucure\\u0219ti\",\"BZ\":\"Buz\\u0103u\",\"CL\":\"C\\u0103l\\u0103ra\\u0219i\",\"CS\":\"Cara\\u0219-Severin\",\"CJ\":\"Cluj\",\"CT\":\"Constan\\u021ba\",\"CV\":\"Covasna\",\"DB\":\"D\\u00e2mbovi\\u021ba\",\"DJ\":\"Dolj\",\"GL\":\"Gala\\u021bi\",\"GR\":\"Giurgiu\",\"GJ\":\"Gorj\",\"HR\":\"Harghita\",\"HD\":\"Hunedoara\",\"IL\":\"Ialomi\\u021ba\",\"IS\":\"Ia\\u0219i\",\"IF\":\"Ilfov\",\"MM\":\"Maramure\\u0219\",\"MH\":\"Mehedin\\u021bi\",\"MS\":\"Mure\\u0219\",\"NT\":\"Neam\\u021b\",\"OT\":\"Olt\",\"PH\":\"Prahova\",\"SJ\":\"S\\u0103laj\",\"SM\":\"Satu Mare\",\"SB\":\"Sibiu\",\"SV\":\"Suceava\",\"TR\":\"Teleorman\",\"TM\":\"Timi\\u0219\",\"TL\":\"Tulcea\",\"VL\":\"V\\u00e2lcea\",\"VS\":\"Vaslui\",\"VN\":\"Vrancea\"},\"ES\":{\"C\":\"A Coru\u00f1a\",\"VI\":\"Araba\\\/\u00c1lava\",\"AB\":\"Albacete\",\"A\":\"Alicante\",\"AL\":\"Almer\u00eda\",\"O\":\"Asturias\",\"AV\":\"\u00c1vila\",\"BA\":\"Badajoz\",\"PM\":\"Baleares\",\"B\":\"Barcelona\",\"BU\":\"Burgos\",\"CC\":\"C\u00e1ceres\",\"CA\":\"C\u00e1diz\",\"S\":\"Cantabria\",\"CS\":\"Castell\u00f3n\",\"CE\":\"Ceuta\",\"CR\":\"Ciudad Real\",\"CO\":\"C\u00f3rdoba\",\"CU\":\"Cuenca\",\"GI\":\"Girona\",\"GR\":\"Granada\",\"GU\":\"Guadalajara\",\"SS\":\"Gipuzkoa\",\"H\":\"Huelva\",\"HU\":\"Huesca\",\"J\":\"Ja\u00e9n\",\"LO\":\"La Rioja\",\"GC\":\"Las Palmas\",\"LE\":\"Le\u00f3n\",\"L\":\"Lleida\",\"LU\":\"Lugo\",\"M\":\"Madrid\",\"MA\":\"M\u00e1laga\",\"ML\":\"Melilla\",\"MU\":\"Murcia\",\"NA\":\"Navarra\",\"OR\":\"Ourense\",\"P\":\"Palencia\",\"PO\":\"Pontevedra\",\"SA\":\"Salamanca\",\"TF\":\"Santa Cruz de Tenerife\",\"SG\":\"Segovia\",\"SE\":\"Sevilla\",\"SO\":\"Soria\",\"T\":\"Tarragona\",\"TE\":\"Teruel\",\"TO\":\"Toledo\",\"V\":\"Valencia\",\"VA\":\"Valladolid\",\"BI\":\"Bizkaia\",\"ZA\":\"Zamora\",\"Z\":\"Zaragoza\"},\"TZ\":{\"TZ01\":\"Arusha\",\"TZ02\":\"Dar es Salaam\",\"TZ03\":\"Dodoma\",\"TZ04\":\"Iringa\",\"TZ05\":\"Kagera\",\"TZ06\":\"Noord-Pemba\",\"TZ07\":\"Noord-Zanzibar\",\"TZ08\":\"Kigoma\",\"TZ09\":\"Kilimanjaro\",\"TZ10\":\"Zuid-Pemba\",\"TZ11\":\"Zuid-Zanzibar\",\"TZ12\":\"Lindi\",\"TZ13\":\"Mara\",\"TZ14\":\"Mbeya\",\"TZ15\":\"West-Zanzibar\",\"TZ16\":\"Morogoro\",\"TZ17\":\"Mtwara\",\"TZ18\":\"Mwanza\",\"TZ19\":\"Coast\",\"TZ20\":\"Rukwa\",\"TZ21\":\"Ruvuma\",\"TZ22\":\"Shinyanga\",\"TZ23\":\"Singida\",\"TZ24\":\"Tabora\",\"TZ25\":\"Tanga\",\"TZ26\":\"Manyara\",\"TZ27\":\"Geita\",\"TZ28\":\"Katavi\",\"TZ29\":\"Njombe\",\"TZ30\":\"Simiyu\"},\"TH\":{\"TH-37\":\"Amnat Charoen\",\"TH-15\":\"Ang Thong\",\"TH-14\":\"Ayutthaya\",\"TH-10\":\"Bangkok\",\"TH-38\":\"Bueng Kan\",\"TH-31\":\"Buri Ram\",\"TH-24\":\"Chachoengsao\",\"TH-18\":\"Chai Nat\",\"TH-36\":\"Chaiyaphum\",\"TH-22\":\"Chanthaburi\",\"TH-50\":\"Chiang Mai\",\"TH-57\":\"Chiang Rai\",\"TH-20\":\"Chonburi\",\"TH-86\":\"Chumphon\",\"TH-46\":\"Kalasin\",\"TH-62\":\"Kamphaeng Phet\",\"TH-71\":\"Kanchanaburi\",\"TH-40\":\"Khon Kaen\",\"TH-81\":\"Krabi\",\"TH-52\":\"Lampang\",\"TH-51\":\"Lamphun\",\"TH-42\":\"Loei\",\"TH-16\":\"Lopburi\",\"TH-58\":\"Mae Hong Son\",\"TH-44\":\"Maha Sarakham\",\"TH-49\":\"Mukdahan\",\"TH-26\":\"Nakhon Nayok\",\"TH-73\":\"Nakhon Pathom\",\"TH-48\":\"Nakhon Phanom\",\"TH-30\":\"Nakhon Ratchasima\",\"TH-60\":\"Nakhon Sawan\",\"TH-80\":\"Nakhon Si Thammarat\",\"TH-55\":\"Nan\",\"TH-96\":\"Narathiwat\",\"TH-39\":\"Nong Bua Lam Phu\",\"TH-43\":\"Nong Khai\",\"TH-12\":\"Nonthaburi\",\"TH-13\":\"Pathum Thani\",\"TH-94\":\"Pattani\",\"TH-82\":\"Phang Nga\",\"TH-93\":\"Phatthalung\",\"TH-56\":\"Phayao\",\"TH-67\":\"Phetchabun\",\"TH-76\":\"Phetchaburi\",\"TH-66\":\"Phichit\",\"TH-65\":\"Phitsanulok\",\"TH-54\":\"Phrae\",\"TH-83\":\"Phuket\",\"TH-25\":\"Prachin Buri\",\"TH-77\":\"Prachuap Khiri Khan\",\"TH-85\":\"Ranong\",\"TH-70\":\"Ratchaburi\",\"TH-21\":\"Rayong\",\"TH-45\":\"Roi Et\",\"TH-27\":\"Sa Kaeo\",\"TH-47\":\"Sakon Nakhon\",\"TH-11\":\"Samut Prakan\",\"TH-74\":\"Samut Sakhon\",\"TH-75\":\"Samut Songkhram\",\"TH-19\":\"Saraburi\",\"TH-91\":\"Satun\",\"TH-17\":\"Sing Buri\",\"TH-33\":\"Sisaket\",\"TH-90\":\"Songkhla\",\"TH-64\":\"Sukhothai\",\"TH-72\":\"Suphan Buri\",\"TH-84\":\"Surat Thani\",\"TH-32\":\"Surin\",\"TH-63\":\"Tak\",\"TH-92\":\"Trang\",\"TH-23\":\"Trat\",\"TH-34\":\"Ubon Ratchathani\",\"TH-41\":\"Udon Thani\",\"TH-61\":\"Uthai Thani\",\"TH-53\":\"Uttaradit\",\"TH-95\":\"Yala\",\"TH-35\":\"Yasothon\"},\"TR\":{\"TR01\":\"Adana\",\"TR02\":\"Ad\u0131yaman\",\"TR03\":\"Afyon\",\"TR04\":\"A\u011fr\u0131\",\"TR05\":\"Amasya\",\"TR06\":\"Ankara\",\"TR07\":\"Antalya\",\"TR08\":\"Artvin\",\"TR09\":\"Ayd\u0131n\",\"TR10\":\"Bal\u0131kesir\",\"TR11\":\"Bilecik\",\"TR12\":\"Bing\u00f6l\",\"TR13\":\"Bitlis\",\"TR14\":\"Bolu\",\"TR15\":\"Burdur\",\"TR16\":\"Bursa\",\"TR17\":\"\u00c7anakkale\",\"TR18\":\"\u00c7ank\u0131r\u0131\",\"TR19\":\"\u00c7orum\",\"TR20\":\"Denizli\",\"TR21\":\"Diyarbak\u0131r\",\"TR22\":\"Edirne\",\"TR23\":\"Elaz\u0131\u011f\",\"TR24\":\"Erzincan\",\"TR25\":\"Erzurum\",\"TR26\":\"Eski\u015fehir\",\"TR27\":\"Gaziantep\",\"TR28\":\"Giresun\",\"TR29\":\"G\u00fcm\u00fc\u015fhane\",\"TR30\":\"Hakkari\",\"TR31\":\"Hatay\",\"TR32\":\"Isparta\",\"TR33\":\"\u0130\u00e7el\",\"TR34\":\"\u0130stanbul\",\"TR35\":\"\u0130zmir\",\"TR36\":\"Kars\",\"TR37\":\"Kastamonu\",\"TR38\":\"Kayseri\",\"TR39\":\"K\u0131rklareli\",\"TR40\":\"K\u0131r\u015fehir\",\"TR41\":\"Kocaeli\",\"TR42\":\"Konya\",\"TR43\":\"K\u00fctahya\",\"TR44\":\"Malatya\",\"TR45\":\"Manisa\",\"TR46\":\"Kahramanmara\u015f\",\"TR47\":\"Mardin\",\"TR48\":\"Mu\u011fla\",\"TR49\":\"Mu\u015f\",\"TR50\":\"Nev\u015fehir\",\"TR51\":\"Ni\u011fde\",\"TR52\":\"Ordu\",\"TR53\":\"Rize\",\"TR54\":\"Sakarya\",\"TR55\":\"Samsun\",\"TR56\":\"Siirt\",\"TR57\":\"Sinop\",\"TR58\":\"Sivas\",\"TR59\":\"Tekirda\u011f\",\"TR60\":\"Tokat\",\"TR61\":\"Trabzon\",\"TR62\":\"Tunceli\",\"TR63\":\"\u015eanl\u0131urfa\",\"TR64\":\"U\u015fak\",\"TR65\":\"Van\",\"TR66\":\"Yozgat\",\"TR67\":\"Zonguldak\",\"TR68\":\"Aksaray\",\"TR69\":\"Bayburt\",\"TR70\":\"Karaman\",\"TR71\":\"K\u0131r\u0131kkale\",\"TR72\":\"Batman\",\"TR73\":\"\u015e\u0131rnak\",\"TR74\":\"Bart\u0131n\",\"TR75\":\"Ardahan\",\"TR76\":\"I\u011fd\u0131r\",\"TR77\":\"Yalova\",\"TR78\":\"Karab\u00fck\",\"TR79\":\"Kilis\",\"TR80\":\"Osmaniye\",\"TR81\":\"D\u00fczce\"},\"US\":{\"AL\":\"Alabama\",\"AK\":\"Alaska\",\"AZ\":\"Arizona\",\"AR\":\"Arkansas\",\"CA\":\"Californi\\u00eb\",\"CO\":\"Colorado\",\"CT\":\"Connecticut\",\"DE\":\"Delaware\",\"DC\":\"District of Columbia\",\"FL\":\"Florida\",\"GA\":\"Georgia\",\"HI\":\"Hawaii\",\"ID\":\"Idaho\",\"IL\":\"Illinois\",\"IN\":\"Indiana\",\"IA\":\"Iowa\",\"KS\":\"Kansas\",\"KY\":\"Kentucky\",\"LA\":\"Louisiana\",\"ME\":\"Maine\",\"MD\":\"Maryland\",\"MA\":\"Massachusetts\",\"MI\":\"Michigan\",\"MN\":\"Minnesota\",\"MS\":\"Mississippi\",\"MO\":\"Missouri\",\"MT\":\"Montana\",\"NE\":\"Nebraska\",\"NV\":\"Nevada\",\"NH\":\"New Hampshire\",\"NJ\":\"New Jersey\",\"NM\":\"New Mexico\",\"NY\":\"New York\",\"NC\":\"North Carolina\",\"ND\":\"North Dakota\",\"OH\":\"Ohio\",\"OK\":\"Oklahoma\",\"OR\":\"Oregon\",\"PA\":\"Pennsylvania\",\"RI\":\"Rhode Island\",\"SC\":\"South Carolina\",\"SD\":\"South Dakota\",\"TN\":\"Tennessee\",\"TX\":\"Texas\",\"UT\":\"Utah\",\"VT\":\"Vermont\",\"VA\":\"Virginia\",\"WA\":\"Washington\",\"WV\":\"West Virginia\",\"WI\":\"Wisconsin\",\"WY\":\"Wyoming\",\"AA\":\"Armed Forces (AA)\",\"AE\":\"Armed Forces (AE)\",\"AP\":\"Armed Forces (AP)\"},\"ZA\":{\"EC\":\"Oost-Kaap\",\"FS\":\"Vrijstaat\",\"GP\":\"Gauteng\",\"KZN\":\"KwaZoeloe-Natal\",\"LP\":\"Limpopo\",\"MP\":\"Mpumalanga\",\"NC\":\"Noord-Kaap\",\"NW\":\"Noordwest\",\"WC\":\"West-Kaap\"},\"CH\":{\"AG\":\"Aargau\",\"AR\":\"Appenzell Ausserrhoden\",\"AI\":\"Appenzell Innerrhoden\",\"BL\":\"Basel-Landschaft\",\"BS\":\"Basel-Stadt\",\"BE\":\"Bern\",\"FR\":\"Fribourg\",\"GE\":\"Gen\\u00e8ve\",\"GL\":\"Glarus\",\"GR\":\"Graub\u00fcnden\",\"JU\":\"Jura\",\"LU\":\"Luzern\",\"NE\":\"Neuch\u00e2tel\",\"NW\":\"Nidwalden\",\"OW\":\"Obwalden\",\"SH\":\"Schaffhausen\",\"SZ\":\"Schwyz\",\"SO\":\"Solothurn\",\"SG\":\"St. Gallen\",\"TG\":\"Thurgau\",\"TI\":\"Ticino\",\"UR\":\"Uri\",\"VS\":\"Valais\",\"VD\":\"Vaud\",\"ZG\":\"Zug\",\"ZH\":\"Z\u00fcrich\"}}","i18n_select_state_text":"Selecteer een optie\u2026","locale":"{\"AE\":{\"postcode\":{\"required\":false,\"hidden\":true},\"state\":{\"required\":false}},\"AF\":{\"state\":{\"required\":false}},\"AO\":{\"postcode\":{\"required\":false,\"hidden\":true},\"state\":{\"label\":\"Provincie\"}},\"AT\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"AU\":{\"city\":{\"label\":\"Voorstad\"},\"postcode\":{\"label\":\"Postcode\"},\"state\":{\"label\":\"Provincie\"}},\"AX\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"BD\":{\"postcode\":{\"required\":false},\"state\":{\"label\":\"District\"}},\"BE\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false,\"label\":\"Provincie\"}},\"BH\":{\"postcode\":{\"required\":false},\"state\":{\"required\":false}},\"BI\":{\"state\":{\"required\":false}},\"BO\":{\"postcode\":{\"required\":false,\"hidden\":true}},\"BS\":{\"postcode\":{\"required\":false,\"hidden\":true}},\"CA\":{\"state\":{\"label\":\"Provincie\"}},\"CH\":{\"postcode\":{\"priority\":65},\"state\":{\"label\":\"Kanton\",\"required\":false}},\"CL\":{\"city\":{\"required\":true},\"postcode\":{\"required\":false},\"state\":{\"label\":\"Regio\"}},\"CN\":{\"state\":{\"label\":\"Provincie\"}},\"CO\":{\"postcode\":{\"required\":false}},\"CZ\":{\"state\":{\"required\":false}},\"DE\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"DK\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"EE\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"FI\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"FR\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"GP\":{\"state\":{\"required\":false}},\"GF\":{\"state\":{\"required\":false}},\"HK\":{\"postcode\":{\"required\":false},\"city\":{\"label\":\"Plaats\"},\"state\":{\"label\":\"Regio\"}},\"HU\":{\"state\":{\"label\":\"County\"}},\"ID\":{\"state\":{\"label\":\"Provincie\"}},\"IE\":{\"postcode\":{\"required\":false,\"label\":\"Eircode\"},\"state\":{\"label\":\"County\"}},\"IS\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"IL\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"IM\":{\"state\":{\"required\":false}},\"IT\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":true,\"label\":\"Provincie\"}},\"JP\":{\"state\":{\"label\":\"Prefectuur\",\"priority\":66},\"postcode\":{\"priority\":65}},\"KR\":{\"state\":{\"required\":false}},\"KW\":{\"state\":{\"required\":false}},\"LB\":{\"state\":{\"required\":false}},\"MQ\":{\"state\":{\"required\":false}},\"MT\":{\"state\":{\"required\":false}},\"NL\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false,\"label\":\"Provincie\"}},\"NG\":{\"postcode\":{\"label\":\"Postcode\",\"required\":false,\"hidden\":true},\"state\":{\"label\":\"Provincie\"}},\"NZ\":{\"postcode\":{\"label\":\"Postcode\"},\"state\":{\"required\":false,\"label\":\"Regio\"}},\"NO\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"NP\":{\"state\":{\"label\":\"Provincie\"},\"postcode\":{\"required\":false}},\"PL\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"PT\":{\"state\":{\"required\":false}},\"RE\":{\"state\":{\"required\":false}},\"RO\":{\"state\":{\"label\":\"County\",\"required\":true}},\"SG\":{\"state\":{\"required\":false},\"city\":{\"required\":false,\"hidden\":true}},\"SK\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"SI\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"SR\":{\"postcode\":{\"required\":false,\"hidden\":true}},\"ES\":{\"postcode\":{\"priority\":65},\"state\":{\"label\":\"Provincie\"}},\"LI\":{\"postcode\":{\"priority\":65},\"state\":{\"label\":\"Gemeente\",\"required\":false}},\"LK\":{\"state\":{\"required\":false}},\"LU\":{\"state\":{\"required\":false}},\"MD\":{\"state\":{\"label\":\"Gemeente\\\/district\"}},\"SE\":{\"postcode\":{\"priority\":65},\"state\":{\"required\":false}},\"TR\":{\"postcode\":{\"priority\":65},\"state\":{\"label\":\"Provincie\"}},\"US\":{\"postcode\":{\"label\":\"Postcode\"},\"state\":{\"label\":\"Provincie\"}},\"GB\":{\"postcode\":{\"label\":\"Postcode\"},\"state\":{\"label\":\"County\",\"required\":false}},\"ST\":{\"postcode\":{\"required\":false,\"hidden\":true},\"state\":{\"label\":\"District\"}},\"VN\":{\"state\":{\"required\":false},\"postcode\":{\"priority\":65,\"required\":false,\"hidden\":false},\"address_2\":{\"required\":false,\"hidden\":true}},\"WS\":{\"postcode\":{\"required\":false,\"hidden\":true}},\"YT\":{\"state\":{\"required\":false}},\"ZA\":{\"state\":{\"label\":\"Provincie\"}},\"ZW\":{\"postcode\":{\"required\":false,\"hidden\":true}},\"default\":{\"first_name\":{\"label\":\"Voornaam\",\"required\":true,\"class\":[\"form-row-first\"],\"autocomplete\":\"given-name\",\"priority\":10},\"last_name\":{\"label\":\"Achternaam\",\"required\":true,\"class\":[\"form-row-last\"],\"autocomplete\":\"family-name\",\"priority\":20},\"company\":{\"label\":\"Bedrijfsnaam\",\"class\":[\"form-row-wide\"],\"autocomplete\":\"organization\",\"priority\":30,\"required\":false},\"country\":{\"type\":\"country\",\"label\":\"Land\",\"required\":true,\"class\":[\"form-row-wide\",\"address-field\",\"update_totals_on_change\"],\"autocomplete\":\"country\",\"priority\":40},\"address_1\":{\"label\":\"Straat en huisnummer\",\"placeholder\":\"Straatnaam en huisnummer\",\"required\":true,\"class\":[\"form-row-wide\",\"address-field\"],\"autocomplete\":\"address-line1\",\"priority\":50},\"address_2\":{\"label\":\"Appartement, suite, unit enz.\",\"label_class\":[\"screen-reader-text\"],\"placeholder\":\"Appartement, suite, unit etc. (optioneel)\",\"class\":[\"form-row-wide\",\"address-field\"],\"autocomplete\":\"address-line2\",\"priority\":60,\"required\":false},\"city\":{\"label\":\"Plaats\",\"required\":true,\"class\":[\"form-row-wide\",\"address-field\"],\"autocomplete\":\"address-level2\",\"priority\":70},\"state\":{\"type\":\"state\",\"label\":\"Staat \\\/ County\",\"required\":true,\"class\":[\"form-row-wide\",\"address-field\"],\"validate\":[\"state\"],\"autocomplete\":\"address-level1\",\"priority\":80},\"postcode\":{\"label\":\"Postcode\",\"required\":true,\"class\":[\"form-row-wide\",\"address-field\"],\"validate\":[\"postcode\"],\"autocomplete\":\"postal-code\",\"priority\":90}}}"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/pb-add-on-woocommerce/assets/js/country-select.js?ver=5.0.19"></script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/pb-add-on-woocommerce/assets/js/checkout.js?ver=5.0.19"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var _zxcvbnSettings = {"src":"https:\/\/onlinemasterclasses.empoweredlearning.nl\/wp-includes\/js\/zxcvbn.min.js"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-includes/js/zxcvbn-async.min.js?ver=1.0"></script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/ld-content-cloner/public/js/ld-content-cloner-public.js?ver=1.0.0"></script>
+<link rel="https://api.w.org/" href="https://onlinemasterclasses.empoweredlearning.nl/wp-json/">
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://onlinemasterclasses.empoweredlearning.nl/xmlrpc.php?rsd">
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://onlinemasterclasses.empoweredlearning.nl/wp-includes/wlwmanifest.xml"> 
+<link rel="shortlink" href="https://onlinemasterclasses.empoweredlearning.nl/?p=8010">
+<link rel="alternate" type="application/json+oembed" href="https://onlinemasterclasses.empoweredlearning.nl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fonlinemasterclasses.empoweredlearning.nl%2Fmijn-account%2F">
+<link rel="alternate" type="text/xml+oembed" href="https://onlinemasterclasses.empoweredlearning.nl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fonlinemasterclasses.empoweredlearning.nl%2Fmijn-account%2F&amp;format=xml">
+	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<meta name="robots" content="noindex,follow">
+<meta name="redi-version" content="1.1.3">
+    <link rel="alternate" type="application/rss+xml" href="https://onlinemasterclasses.empoweredlearning.nl/feed/" title="Academie voor toezichthouders en commissarissen latest posts">
+    <link rel="alternate" type="application/rss+xml" href="https://onlinemasterclasses.empoweredlearning.nl/comments/feed/" title="Academie voor toezichthouders en commissarissen latest comments">
+    <link rel="pingback" href="https://onlinemasterclasses.empoweredlearning.nl/xmlrpc.php">
+
+<style></style></head>
+
+
+<body data-rsssl="1" class="userrole_"><div role="dialog" aria-live="polite" aria-label="cookieconsent" aria-describedby="cookieconsent:desc" class="cc-window cc-banner cc-type-info cc-theme-edgeless cc-bottom cc-color-override-1033890112 " style=""><!--googleoff: all--><span id="cookieconsent:desc" class="cc-message">Door onze website te bezoeken gaan wij ervan uit dat u akkoord gaat met de registratie van uw bezoek en ingevoerde gegevens. <a aria-label="learn more about cookies" role="button" tabindex="0" class="cc-link" href="https://onlinemasterclasses.empoweredlearning.nl/registratie-van-uw-gegevens/" target="_blank">Lees meer</a></span><div class="cc-compliance"><a aria-label="dismiss cookie message" role="button" tabindex="0" class="cc-btn cc-dismiss">Sluit</a></div><!--googleon: all--></div>
+
+<div class="mobile-header hide-on-desktop hide-on-tablet">
+    <a href="#mobile-menu"></a>
+    Academie voor toezichthouders en commissarissen</div>
+
+<div class="topmenuwrapper ">
+    <div class="grid-container">
+                    <div id="user_toolbar" class="grid-100 tablet-grid-100 hide-on-mobile">
+                                    <a class="" href="https://onlinemasterclasses.empoweredlearning.nl/winkelmand/"><i class="fa fa-shopping-cart"></i> Winkelmand</a>
+                    <a class="" href="https://onlinemasterclasses.empoweredlearning.nl/mijn-account/"><i class="fa fa-lg fa-sign-in" aria-hidden="true"></i> Inloggen / Account
+                        aanmaken</a>
+                            </div>
+            </div>
+</div>
+
+<div class="grid-container">
+    <header id="header">
+        <figure id="logo" class="grid-25 tablet-grid-25 mobile-grid-100"><a href="https://onlinemasterclasses.empoweredlearning.nl/" title="Academie voor toezichthouders en commissarissen" rel="home"><img src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/images/logo.png" alt="Academie voor toezichthouders en commissarissen"></a></figure>
+            </header>
+</div>
+
+
+
+<div class="fotowrapper" style="background-image: url('https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/images/header.jpg');">
+
+
+    <div class="quotes">
+        <div class="grid-container">
+                                        <div class="push-50 tablet-push-50 mobile-push-50 grid-50 mobile-grid-50 tablet-grid-50 paarsvlak">
+                    <h3>Academie voor Toezichthouders en Commissarissen</h3>
+                </div>
+                    </div>
+    </div>
+</div>
+
+    <div class="mainmenuwrapper">
+        <div class="grid-container">
+
+            <nav id="mainmenu" class="grid-100 tablet-grid-100 hide-on-mobile">
+                                    <ul class="mainmenu">
+                        <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl"><i class="fa fa-home"></i></a></li>
+                        <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/beschikbare-online-masterclasses/">Aanbod</a></li>
+                        <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/meer-informatie/">Meer informatie</a></li>
+                        <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/contact/">Contact</a></li>
+                        <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/mijn-account/">Inloggen / Account aanmaken</a></li>
+                    </ul>
+                            </nav>
+        </div>
+    </div>
+
+<div class="mainwrapper">
+    <div class="grid-container">
+
+
+        
+
+<section id="content" class="grid-100 tablet-grid-100 mobile-grid-100 grid-parent">
+    <article>
+
+
+
+            <header><h1 class="page-title grid-100 tablet-grid-100 mobile-grid-100">Mijn account</h1></header>
+
+            <div class="entry-content grid-100 tablet-grid-100 mobile-grid-100">
+
+                
+                <div class="woocommerce"><div class="woocommerce-notices-wrapper"></div>
+
+<div class="u-columns col2-set" id="customer_login">
+
+	<div class="u-column1 col-1">
+
+
+		<h2>Inloggen</h2>
+
+        <p>Zodra u bent ingelogd heeft u toegang tot uw afgenomen Online Colleges.</p>
+
+		<form class="woocommerce-form woocommerce-form-login login" method="post">
+
+			
+			<p class="woocommerce-form-row woocommerce-form-row--wide form-row form-row-wide">
+				<label for="username">E-mailadres&nbsp;<span class="required">*</span></label>
+				<input type="text" class="woocommerce-Input woocommerce-Input--text input-text" name="username" id="username" autocomplete="username" value="">			</p>
+			<p class="woocommerce-form-row woocommerce-form-row--wide form-row form-row-wide">
+				<label for="password">Wachtwoord&nbsp;<span class="required">*</span></label>
+				<input class="woocommerce-Input woocommerce-Input--text input-text" type="password" name="password" id="password" autocomplete="current-password">
+			</p>
+
+			
+			<p class="form-row">
+				<input type="hidden" id="woocommerce-login-nonce" name="woocommerce-login-nonce" value="7edf4ca03f"><input type="hidden" name="_wp_http_referer" value="/mijn-account/">				<button type="submit" class="woocommerce-Button button" name="login" value="Inloggen">Inloggen</button>
+				<label class="woocommerce-form__label woocommerce-form__label-for-checkbox inline">
+					<input class="woocommerce-form__input woocommerce-form__input-checkbox" name="rememberme" type="checkbox" id="rememberme" value="forever"> <span>Onthouden</span>
+				</label>
+			</p>
+			<p class="woocommerce-LostPassword lost_password">
+				<a href="https://onlinemasterclasses.empoweredlearning.nl/mijn-account/lost-password/">Wachtwoord vergeten?</a>
+			</p>
+
+			
+		</form>
+
+
+	</div>
+
+	<div class="u-column2 col-2">
+
+		<h2>Nog geen account?</h2>
+
+        <p>Heeft u nog geen account? Dan kunt u hieronder uw account aanmaken.</p>
+
+                <form enctype="multipart/form-data" method="post" id="wppb-register-user-registratieformulier" class="wppb-user-forms wppb-register-user wppb-user-logged-out" action="">
+			<ul><li class="wppb-form-field wppb-default-first-name" id="wppb-form-element-3">
+			<label for="first_name">Voornaam<span class="wppb-required" title="Dit veld is verplicht">*</span></label>
+			<input class="text-input default_field_firstname " name="first_name" maxlength="70" type="text" id="first_name" value="" required=""></li><li class="wppb-form-field wppb-default-last-name" id="wppb-form-element-4">
+			<label for="last_name">Achternaam<span class="wppb-required" title="Dit veld is verplicht">*</span></label>
+			<input class="text-input default_field_lastname " name="last_name" maxlength="70" type="text" id="last_name" value="" required=""></li><li class="wppb-form-field wppb-default-nickname" id="wppb-form-element-18">
+			<label for="nickname">Schermnaam<span class="wppb-required" title="Dit veld is verplicht">*</span></label>
+			<input class="text-input default_field_nickname " name="nickname" maxlength="70" type="text" id="nickname" value="" required=""><span class="wppb-description-delimiter">Deze naam  wordt gebruikt in diverse weergaves en opgeslagen als naam op uw certificaat. Bij een aanpassing kunnen we alleen op uw verzoek uw naam laten veranderen op uw certificaat.</span></li><li class="wppb-form-field wppb-default-e-mail" id="wppb-form-element-8">
+			<label for="email">E-mailadres<span class="wppb-required" title="Dit veld is verplicht">*</span></label>
+			<input class="text-input default_field_email " name="email" maxlength="70" type="email" id="email" value="" required=""></li><li class="wppb-form-field wppb-default-password" id="wppb-form-element-15">
+			<label for="passw1">Wachtwoord<span class="wppb-required" title="Dit veld is verplicht">*</span></label>
+			<input class="text-input " name="passw1" maxlength="70" type="password" id="passw1" value="" autocomplete="off" required=""><span class="wppb-description-delimiter"> <br>Het wachtwoord moet een minimale sterkte hebben van Zwak.</span><span id="pass-strength-result">Sterkte-indicator</span>
+        <input type="hidden" value="" name="wppb_password_strength" id="wppb_password_strength"></li><li class="wppb-form-field wppb-default-repeat-password" id="wppb-form-element-16">
+			<label for="passw2">Herhaal wachtwoord<span class="wppb-required" title="Dit veld is verplicht">*</span></label>
+			<input class="text-input " name="passw2" maxlength="70" type="password" id="passw2" value="" autocomplete="off" required=""></li></ul><ul><li class="wppb-form-field wppb-send-credentials-checkbox"><label for="send_credentials_via_email"><input id="send_credentials_via_email" type="checkbox" name="send_credentials_via_email" value="sending">Stuur deze aanmeldingsgegevens via e-mail.</label></li></ul>			<p class="form-submit">
+				                				<input name="register" type="submit" id="register" class="submit button" value="Registreren">
+                				<input name="action" type="hidden" id="action" value="register">
+				<input name="form_name" type="hidden" id="form_name" value="registratieformulier">
+				<input type="hidden" name="wppb_referer_url" value="https://onlinemasterclasses.empoweredlearning.nl/">			</p><!-- .form-submit -->
+			<input type="hidden" id="register_registratieformulier_nonce_field" name="register_registratieformulier_nonce_field" value="73e7b1c594"><input type="hidden" name="_wp_http_referer" value="/mijn-account/">		</form>
+		
+        
+	</div>
+
+</div>
+
+</div>
+
+            </div>
+
+            <div class="entry-content">
+
+                
+                
+                <div class="clear"></div>
+
+                
+                
+
+
+
+            </div>
+
+
+
+
+    </article>
+</section>
+
+</div><!-- #container -->
+</div> <!-- #wrapper -->
+
+<div class="wrapper_footer">
+    <div class="grid-container">
+        <footer id="footer">
+            <div class="grid-100 tablet-grid-100 mobile-grid-100">
+
+                © 2023                <a href="http://www.empoweringcenter.nl/" target="_blank">Empowering Center</a> |
+                				<a href="https://onlinemasterclasses.empoweredlearning.nl/disclaimer/">Disclaimer</a> |
+                <a href="https://onlinemasterclasses.empoweredlearning.nl/privacybeleid/">Privacybeleid</a> |
+                Uitgevoerd in opdracht van <a href="https://academievoorleiderschap.nl/" target="_blank">Avicenna - Academie voor Leiderschap</a> |
+                Technische realisatie: <a href="https://www.sieronline.nl" target="_blank">Sieronline</a>
+
+            </div>
+
+
+        </footer><!-- #footer -->
+    </div><!-- #container -->
+</div> <!-- #wrapper -->
+
+		<script type="text/javascript">
+			jQuery(document).on( "wppbAddRequiredAttributeEvent", wppbAddRequired );
+			function wppbAddRequired(event) {
+				var element = wppbEventTargetRequiredElement( event.target );
+				if( jQuery( element ).attr( "wppb_cf_temprequired" ) ){
+					jQuery( element  ).removeAttr( "wppb_cf_temprequired" );
+					jQuery( element  ).attr( "required", "required" );
+				}
+			}
+
+			jQuery(document).on( "wppbRemoveRequiredAttributeEvent", wppbRemoveRequired );
+			function wppbRemoveRequired(event) {
+				var element = wppbEventTargetRequiredElement( event.target );
+				if ( jQuery( element ).attr( "required" ) ) {
+					jQuery( element ).removeAttr( "required" );
+					jQuery( element ).attr( "wppb_cf_temprequired", "wppb_cf_temprequired" );
+				}
+			}
+
+			jQuery(document).on( "wppbToggleRequiredAttributeEvent", wppbToggleRequired );
+			function wppbToggleRequired(event) {
+				if ( jQuery( event.target ).attr( "required" ) ) {
+					jQuery( event.target ).removeAttr( "required" );
+					jQuery( event.target ).attr( "wppb_cf_temprequired", "wppb_cf_temprequired" );
+				}else if( jQuery( event.target ).attr( "wppb_cf_temprequired" ) ){
+					jQuery( event.target ).removeAttr( "wppb_cf_temprequired" );
+					jQuery( event.target ).attr( "required", "required" );
+				}
+			}
+
+			function wppbEventTargetRequiredElement( htmlElement ){
+				if ( htmlElement.nodeName == "OPTION" ){
+					// <option> is the target element, so we need to get the parent <select>, in order to apply the required attribute
+					return htmlElement.parentElement;
+				}else{
+					return htmlElement;
+				}
+			}
+
+		</script>
+		<script type="text/javascript">
+						function wppbHideActions( liElement ){
+							jQuery( "input[type='text'], input[type='email'], input[type='number'], input[type='hidden'], textarea, select option, input[type='checkbox'], input[type='radio']", jQuery( liElement ) ).each( function(){
+								/* do this for cascading conditional fields meaning if a field is hidden and another field is dependent on it than hide it as well */
+								if( jQuery( this )[0].hasAttribute("value") ){
+									jQuery( this ).attr( "conditional-value", jQuery( this ).attr("value") );
+									jQuery( this ).removeAttr("value");
+									jQuery( this ).trigger("change");
+								}
+								else{
+									jQuery( this ).attr( "conditional-value", jQuery( this ).text() );
+									jQuery( this ).trigger("change");
+								}
+								
+								/* we do this so we do not send them in $_POST so we do not change their value */
+								/* the repeater field hidden count needs to be in the $_POST */
+								// for select the name attribute is on the parent not the option tag
+								if( jQuery( this ).is("option") )
+									current = jQuery( this ).parent();
+								else
+									current = jQuery( this );									
+								if( current[0].hasAttribute("name") && current.attr("name").substring(0, 20) != "wppb_repeater_field_" ){
+									current.attr( "conditional-name", current.attr("name") );
+									current.removeAttr("name");
+								}
+								
+								// Trigger a custom event that will remove the HTML attribute -required- for hidden fields. This is necessary for browsers to allow form submission.
+								jQuery( this ).trigger( "wppbRemoveRequiredAttributeEvent" );
+							} )
+						}
+						function wppbShowActions( liElement ){
+							jQuery( "input[type='text'], input[type='email'], input[type='number'], input[type='hidden'], textarea, select option, input[type='checkbox'], input[type='radio']", jQuery( liElement ) ).each( function(){
+								if( jQuery( this )[0].hasAttribute("conditional-value") ){
+									jQuery( this ).attr( "value", jQuery( this ).attr("conditional-value") );
+									jQuery( this ).removeAttr("conditional-value");
+									jQuery( this ).trigger("change");
+
+									// Trigger a custom event that will add the HTML attribute -required- back again, for previously hidden fields.
+									jQuery( this ).trigger( "wppbAddRequiredAttributeEvent" );
+								}
+								
+								// for select the name attribute is on the parent not the option tag
+								if( jQuery( this ).is("option") )
+									current = jQuery( this ).parent();
+								else
+									current = jQuery( this );
+								if( current[0].hasAttribute("conditional-name") ){
+									current.attr( "name", current.attr("conditional-name") );
+									current.removeAttr("conditional-name");
+								}
+							} )
+						}
+					 </script>    <style type="text/css">
+            </style>
+    <script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-includes/js/comment-reply.min.js?ver=5.0.19"></script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js?ver=1.0.5"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var pwsL10n = {"unknown":"Sterkte wachtwoord onbekend","short":"Erg zwak","bad":"Zwak","good":"Gemiddeld","strong":"Sterk","mismatch":"Verkeerde combinatie"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-admin/js/password-strength-meter.min.js?ver=5.0.19"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var wc_password_strength_meter_params = {"min_password_strength":"3","i18n_password_error":"Een sterker wachtwoord invoeren.","i18n_password_hint":"Hint: het wachtwoord moet minimaal twaalf tekens lang zijn. Gebruik hoofd- en kleine letters, nummers en tekens zoals ! \" ? $ % ^ & ) om het sterker te maken."};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/js/frontend/password-strength-meter.min.js?ver=3.5.10"></script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.70"></script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var woocommerce_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=3.5.10"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var wc_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%","cart_hash_key":"wc_cart_hash_74d0c44c8b5c279011f042e1ac17997e","fragment_name":"wc_fragments_74d0c44c8b5c279011f042e1ac17997e"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=3.5.10"></script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/plugins/woocommerce-checkout-field-editor/assets/js/wc-address-i18n-override.js?ver=1.0"></script>
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-includes/js/wp-embed.min.js?ver=5.0.19"></script>
+            <script type="text/javascript">
+                function check_pass_strength() {
+                    var pass1 = jQuery('#passw1').val(), pass2 = jQuery('#passw2').val(), strength;
+
+                    jQuery('#pass-strength-result').removeClass('short bad good strong');
+                    if ( ! pass1 ) {
+                        jQuery('#pass-strength-result').html( pwsL10n.empty );
+                        return;
+                    }
+
+                    strength = wp.passwordStrength.meter( pass1, wp.passwordStrength.userInputBlacklist(), pass2 );
+
+                    switch ( strength ) {
+                        case 2:
+                            jQuery('#pass-strength-result').addClass('bad').html( pwsL10n.bad );
+                            jQuery('#wppb_password_strength').val('bad');
+                            break;
+                        case 3:
+                            jQuery('#pass-strength-result').addClass('good').html( pwsL10n.good );
+                            jQuery('#wppb_password_strength').val('good');
+                            break;
+                        case 4:
+                            jQuery('#pass-strength-result').addClass('strong').html( pwsL10n.strong );
+                            jQuery('#wppb_password_strength').val('strong');
+                            break;
+                        case 5:
+                            jQuery('#pass-strength-result').addClass('short').html( pwsL10n.mismatch );
+                            jQuery('#wppb_password_strength').val('short');
+                            break;
+                        default:
+                            jQuery('#pass-strength-result').addClass('short').html( pwsL10n['short'] );
+                            jQuery('#wppb_password_strength').val('short');
+                    }
+                }
+                jQuery( document ).ready( function() {
+                    // Binding to trigger checkPasswordStrength
+                    jQuery('#passw1').val('').keyup( check_pass_strength );
+                    jQuery('#passw2').val('').keyup( check_pass_strength );
+                    jQuery('#pass-strength-result').show();
+                });
+            </script>
+        
+<nav id="mobile-menu">
+    <div>
+                    <ul class="">
+                <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl">Home</a></li>
+                <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/beschikbare-online-masterclasses/">Aanbod Online Colleges</a></li>
+                <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/meer-informatie/">Meer informatie</a></li>
+                <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/winkelmand/">Winkelmand</a></li>
+                <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/contact/">Contact</a></li>
+                <li><a class="" href="https://onlinemasterclasses.empoweredlearning.nl/mijn-account/">Inloggen / Account aanmaken</a></li>
+            </ul>
+            </div>
+</nav>
+
+<script>
+    $(document).ready(function () {
+
+        // $('.mainmenuwrapper li:contains("Uw deelnemers")').addClass("kerndocent");
+        // $('#mobile-menu li:contains("Uw deelnemers")').addClass("kerndocent");
+
+        $(".comments-answers > .h5 > .icon").on("click", function () {
+            var currentActive = $(".active"),
+                commentList = $(this).parent().siblings(".commentlist"),
+                same = commentList.hasClass("active"),
+                icon = $(this);
+
+
+            currentActive.slideUp().removeClass("active");
+            icon.text("+");
+
+            if (!same) {
+                commentList.slideDown().addClass("active");
+                icon.text("-");
+            }
+        });
+
+
+        var num = 150; //number of pixels before modifying styles
+
+        
+        $(window).bind('scroll', function () {
+            if ($(window).scrollTop() > num) {
+                $('.topmenuwrapper').addClass('fixed element-animation');
+                $('.mainmenuwrapper').addClass('fixed element-animation');
+            } else {
+                $('.topmenuwrapper').removeClass('fixed element-animation');
+                $('.mainmenuwrapper').removeClass('fixed element-animation');
+            }
+        });
+
+        
+    });
+</script>
+
+<!-- GravityForms Required Field -->
+<script>
+    jQuery(document).ready(function () {
+
+            //jQuery('.learndash_join_button').addClass('hvr-float');
+            //jQuery('.gform_button').addClass('hvr-float');
+            //jQuery('.wpProQuiz_button').addClass('hvr-float');
+
+            initTabGroups();
+
+            function ToggleEditMode(wrapper, mode) {
+                wrapper.siblings().each(function () {
+                    $(this).find(".editbtn").toggle(mode);
+                });
+            }
+
+            var originalText;
+
+            $(".questionwrapper > .inner .editbtn").on("click", function () {
+                var target = $(this),
+                    wrapper = target.closest(".questionwrapper");
+
+                // Toggle editclass
+                wrapper.toggleClass("edit");
+
+                var editMode = wrapper.hasClass("edit");
+
+                ToggleEditMode(wrapper, !editMode);
+
+                var element,
+                    contentwrapper;
+
+                // If Annuleren is clicked;
+                if (!editMode) {
+                    // Create a paragraph with the original text
+                    element = $("<p />").append(originalText);
+                    // Get the textarea contents
+                    contentwrapper = wrapper.find("form");
+                    // Replace the textarea with the paragraph
+                    contentwrapper.replaceWith(element);
+                    // Change the buttontext
+                    target.html("Wijzig uw antwoord");
+                    // Remove the savebutton
+                    wrapper.find(".savebtn").remove();
+                    return;
+                }
+
+                // If Wijzigen is clicked;
+                // Create saveform
+                var form = $("<form />").attr({
+                    method: "post",
+                    action: "https://onlinemasterclasses.empoweredlearning.nl/mijn-account/"
+                }).addClass("editform");
+                // Create answer ID hidden field
+                var aID = $("<input />").attr({
+                    type: "hidden",
+                    value: wrapper.data("id"),
+                    name: "answerid"
+                });
+
+                // Create a new textarea element
+                element = $("<textarea />").attr({name: "content"});
+                // Get the paragraph
+                contentwrapper = wrapper.find(".answer-content").children("p").first();
+                // Get the content in the paragraph
+                var content = contentwrapper.text();
+                console.log(content);
+                // Backup content for later use (cancel)
+                originalText = content;
+                // Set the new textareas text to the paragraphs text
+                element.text(content);
+                // Create submit button
+                var saveBtn = $("<button />").text("Opslaan").addClass("savebtn");
+
+                // Append all to form
+                form.append(aID).append(element).append(saveBtn);
+
+                // Replace the paragraph with the form
+                contentwrapper.replaceWith(form);
+
+                // Set buttontext
+                target.html("Annuleren");
+
+                // If the savebutton is clicked
+                saveBtn.on("click", function (e) {
+                    e.preventDefault();
+
+                    // Get the textarea
+                    contentwrapper = wrapper.children("form");
+                    // Get the text from textarea;
+                    var content = contentwrapper.children("textarea").val();
+
+                    // If the content is not the same, submit query
+                    if (content !== originalText) {
+                        form.submit();
+                        return;
+                    }
+                    // Else toggle it back to a P again
+                    // Toggle editclass
+                    wrapper.toggleClass("edit");
+                    // Create new paragraph element
+                    element = $("<p />");
+                    // Set the text in the paragraph
+                    element.append(content);
+                    // Replace the textarea with the paragraph
+                    contentwrapper.replaceWith(element);
+                    // Enable Edit Mode again
+                    ToggleEditMode(wrapper, true);
+                    // Set buttontext
+                    target.html("Wijzig uw antwoord");
+                    // Remove the savebutton
+                    saveBtn.remove();
+                });
+            });
+        }
+    );
+
+    function initTabGroups() {
+        var tabGroupElements = jQuery(".group-navbar").children("li");
+        if (tabGroupElements.length <= 0) return;
+
+        function setActiveTab(listElement) {
+            var link = listElement.children("a").first(),
+                groupId = link.attr("title");
+            listElement.parent().find(".active").removeClass("active");
+            openGroup("group-" + groupId);
+            link.addClass("active");
+
+            // Set export group id
+            $(".export").children(".group").val(groupId);
+        };
+
+        tabGroupElements.on("click", function (e) {
+            e.preventDefault();
+            setActiveTab($(this));
+        });
+        setActiveTab(tabGroupElements.first());
+
+        function openGroup(groupName) {
+            var x = document.getElementsByClassName("tabgroup");
+            for (var i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            document.getElementById(groupName).style.display = "block";
+        }
+    }
+</script>
+
+<link href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/assets/css/jquery.mmenu.all.css" type="text/css" rel="stylesheet">
+<script src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/assets/js/jquery.mmenu.min.all.js" type="text/javascript"></script>
+
+<!-- Add fancyBox -->
+<link rel="stylesheet" href="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/assets/css/jquery.fancybox.css?v=2.1.5" type="text/css" media="screen">
+<script type="text/javascript" src="https://onlinemasterclasses.empoweredlearning.nl/wp-content/themes/empoweredlearning/assets/js/jquery.fancybox.js?v=2.1.5"></script>
+<script type="text/javascript">
+    jQuery(document).ready(function () {
+        jQuery(".fancybox").fancybox({
+            helpers: {
+                overlay: {
+                    locked: false
+                }
+            },
+            beforeShow: function () {
+                $("body").css({'overflow-y': 'hidden'});
+            },
+            afterClose: function () {
+                $("body").css({'overflow-y': 'visible'});
+            },
+            maxWidth: 1500,
+            fitToView: true
+        });
+
+        $(".entry-content img[class*='wp-image-']").parent().fancybox();
+    });
+</script>
+
+
+<script type="text/javascript">
+    jQuery(document).ready(function () {
+        jQuery("#mobile-menu").mmenu({
+            // options
+        }, {
+            // configuration
+            classNames: {
+                selected: "current-menu-item"
+            }
+        });
+    });
+</script>
+
+<style type="text/css">
+
+    /*.wpProQuiz_questionList {*/
+        /*margin-bottom: 10px !important;*/
+        /*background: #febe11 !important;*/
+        /*border: 2px dotted #662483 !important;*/
+        /*padding: 15px !important;*/
+        /*list-style: none !important;*/
+        /*border-radius: 10px !important;*/
+        /*-webkit-border-radius: 10px !important;*/
+    /*}*/
+
+    /*.wpProQuiz_questionListItem {*/
+        /*background: #fff !important;*/
+        /*border-radius: 10px !important;*/
+        /*-webkit-border-radius: 10px !important;*/
+    /*}*/
+
+    .wpProQuiz_questionList textarea { border:0px !important; -webkit-appearance: none;}
+
+
+</style>
+
+<link rel="stylesheet" type="text/css" href="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.css"><script src="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.js"></script><script>
+    window.addEventListener("load", function(){
+        window.cookieconsent.initialise({
+            "palette": {
+                "popup": {
+                    "background": "rgba(225,225,225,0.9)",
+                    "text": "#404040"
+                },
+                "button": {
+                    "background": "#727271",
+                    "text": "#ffffff"
+                }
+            },
+            "theme": "edgeless",
+            "content": {
+                "message": "Door onze website te bezoeken gaan wij ervan uit dat u akkoord gaat met de registratie van uw bezoek en ingevoerde gegevens.",
+                "dismiss": "Sluit",
+                "link": "Lees meer",
+                "href": "https://onlinemasterclasses.empoweredlearning.nl/registratie-van-uw-gegevens/"
+            }
+        })});
+</script>
+
+
+</body></html>

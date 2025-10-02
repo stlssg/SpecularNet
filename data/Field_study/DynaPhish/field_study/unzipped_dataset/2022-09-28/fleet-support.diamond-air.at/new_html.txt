@@ -1,0 +1,442 @@
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"><head>
+
+<meta charset="utf-8">
+<!-- 
+	Website by Marketing as a Service <http://www.maas.at>
+
+	This website is powered by TYPO3 - inspiring people to share!
+	TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+	TYPO3 is copyright 1998-2018 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+	Information and contribution at https://typo3.org/
+-->
+
+<base href="//fleet-support.diamond-air.at/">
+
+
+<meta name="generator" content="TYPO3 CMS">
+
+
+<link rel="stylesheet" type="text/css" href="http://fast.fonts.net/cssapi/1141c2ba-2f7b-4be7-b8c8-a6e2c5dccb46.css" media="all">
+<link rel="stylesheet" type="text/css" href="typo3temp/compressor/a3709b37b3-228c5fa22e136ff8b3af77091995793f.css.1612251335.gzip" media="all">
+<link rel="stylesheet" type="text/css" href="typo3temp/compressor/merged-9512f42a15c0f261fe90d19fe0b1d928-bfb3834a9d8a387eca143de650a4808f.css.1664396715.gzip" media="all">
+
+
+
+<!--[if lt IE 9]><script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js" type="text/javascript"></script><![endif]-->
+<!--[if lt IE 9]><script src="https://oss.maxcdn.com/libs/html5shiv/3.7.2/html5shiv.js" type="text/javascript"></script><![endif]-->
+
+<script src="typo3temp/compressor/merged-ef458d600aca80a6b536844576428135-baec2d19ffeb2c731bbec315148e541d.js.1629355400.gzip" type="text/javascript"></script>
+
+<script type="text/javascript">
+/*<![CDATA[*/
+/*TYPO3RsaEncryptionPublicKeyUrl*/
+var TYPO3RsaEncryptionPublicKeyUrl = 'https:\/\/fleet-support.diamond-air.at\/index.php?eID=RsaPublicKeyGenerationController';
+
+/*]]>*/
+</script>
+
+
+
+		<title>Login :: Diamond Fleet Support Portal</title>
+		<link rel="canonical" href="https://fleet-support.diamond-air.at/en/login/">
+		<link rel="alternate" hreflang="en" href="https://fleet-support.diamond-air.at/en/login/">
+		<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+		<link rel="apple-touch-icon" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon.png">
+		<link rel="apple-touch-icon" sizes="57x57" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon-57x57.png">
+		<link rel="apple-touch-icon" sizes="60x60" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon-60x60.png">
+		<link rel="apple-touch-icon" sizes="72x72" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon-72x72.png">
+		<link rel="apple-touch-icon" sizes="76x76" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon-76x76.png">
+		<link rel="apple-touch-icon" sizes="114x114" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon-114x114.png">
+		<link rel="apple-touch-icon" sizes="120x120" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon-120x120.png">
+		<link rel="apple-touch-icon" sizes="144x144" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon-144x144.png">
+		<link rel="apple-touch-icon" sizes="152x152" href="typo3conf/ext/theme_dai/Resources/Public/favicon/apple-touch-icon-152x152.png">
+		
+	
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+
+
+	
+		
+
+	
+
+	
+	
+		
+
+	<div id="masterhead">
+		
+	
+			<div id="privacy-info" style="display: none;">
+				<div class="wrapper small">
+					<p>We use cookies to ensure that we give you the best experience on our website and to improve the relevance of our communications with you. If you continue without changing your settings, we’ll assume that you are happy to receive all cookies on the Diamond Aircraft website. However, if you would like to, you can change your cookie settings at any time. You can find detailed information about how cookies are used on this website by clicking on "<a href="http://www.diamond-air.at/en/privacy-notice/">Data Privacy</a>".</p>
+					<div class="pull-right">
+						<button class="btn btn-sm btn-info accept">Accept</button>
+						
+					</div>
+				</div>
+			</div>
+		
+
+		<div class="container">
+			<p class="sr-only"><a href="#content"></a></p>
+			<div id="branding" class="pull-left">
+				<figure>
+					<a href="en/"><img class="img-responsive" src="typo3conf/ext/theme_dai/Resources/Public/img/logo.png" alt=""></a>
+				</figure>
+				<p class="sr-only"><br>
+					</p>
+			</div>
+			<a id="navigation-toggle" class="navbar-toggle hidden-print" data-toggle="collapse" href="#navigation-panel" aria-controls="navigation-panel" aria-expanded="false" role="button">
+				<span class="sr-only"></span>
+				<div class="hamburger-menu">
+					<span></span>
+					<span></span>
+					<span></span>
+				</div>
+			</a>
+			<div id="navigation-panel" class="navbar-collapse collapse">
+				<nav id="product-navigation" class="fleet-support">
+					<ul></ul>
+				</nav>
+				<nav id="main-navigation">
+					<ul class="login"><li><a href="en/login/" class="btn btn-primary"><em class="fa fa-login" aria-hidden="true"></em>&nbsp;Login</a></li><li></li></ul>
+				</nav>
+			</div>
+		</div>
+		
+		<hr class="sr-only">
+	</div>
+
+
+	
+	
+		<div id="main" role="main">
+			<!-- TYPO3SEARCH_begin -->
+			
+				<div id="feature" class="layout0">
+					
+
+	<div id="c3017" class="csc-default" style="margin-bottom:15px;">
+
+	<div class="aircraft-header">
+		<div class="container">
+			<figure>
+				
+					<img src="content/_processed_/5/e/csm_header_imprint_141811a035.jpg" width="1170" height="430" alt="">
+				
+				
+					<figcaption>
+						<p class="hero">Fleet Support <small>Login</small></p>
+					</figcaption>
+				
+			</figure>
+		</div>
+	</div>
+
+</div>
+
+
+				</div>
+			
+			
+
+	
+
+	<div id="in-page-navigation-sticky-wrapper" class="sticky-wrapper" style="height: 1px;"><div id="in-page-navigation">
+		<div class="page-info">
+			<div class="container">
+				<a title="To the homepage" href="en/"><em class="dai dai-diamond" aria-hidden="true"></em></a> <a href="en/login/">Login</a>
+			</div>
+		</div>
+		
+	</div></div>
+
+
+	<div id="content" class="container">
+		<div id="c2954" class="csc-default" style="margin-bottom:15px;">
+
+
+<div id="row-2954" class="row">
+	
+		
+	<div class="col-sm-6">
+		<div id="c2961" class="csc-default" style="margin-bottom:15px;"><div class="csc-header csc-header-n1"><h2 class="csc-firstHeader">Not a member?</h2></div><p>Join the Diamond Fleet Support!
+</p>
+<p><a href="en/sign-up/" class="btn btn-primary"><em class="icon icon-edit"></em> Sign up now</a></p></div>
+	</div>
+	
+
+		
+	<div class="col-sm-6">
+		<div id="c2955" class="csc-default" style="margin-bottom:15px;"><div class="csc-header csc-header-n1"><h2 class="csc-firstHeader">User login</h2></div>
+
+<p>Enter your email address and password here in order to log in on the website:</p>
+<br>
+<!-- ###LOGIN_FORM### -->
+<form class="form-horizontal" action="en/login/" target="_top" method="post" onsubmit="; return true;">
+	<input type="hidden" name="logintype" value="login">
+	<input type="hidden" name="pid" value="88">
+	<input type="hidden" name="redirect_url" value="en/">
+	<input type="hidden" name="tx_felogin_pi1[noredirect]" value="0">
+	
+	<fieldset>
+		<div class="form-group">
+			<label class="control-label col-xs-3" for="user">E-mail address</label>
+			<div class="col-xs-9">
+				<input id="user" class="form-control" type="text" name="user" value="">
+			</div>
+		</div>
+		<div class="form-group">
+			<label class="control-label col-xs-3" for="pass">Password</label>
+			<div class="col-xs-9">
+				<input id="pass" class="form-control" type="password" name="pass" value="" data-rsa-encryption="">
+			</div>
+		</div>
+
+		
+
+		<div class="form-group">
+			<div class="col-xs-9 col-xs-offset-3">
+				<input class="btn btn-primary" type="submit" name="submit" value="Login">
+			</div>
+		</div>
+	</fieldset>
+</form>
+
+<!--###FORGOTP_VALID###-->
+<div class="row">
+	<div class="col-xs-9 col-xs-offset-3">
+		<p><a href="en/login/?tx_felogin_pi1%5Bforgot%5D=1" rel="nofollow">Forgot your password?</a></p>
+	</div>
+</div>
+<!--###FORGOTP_VALID###-->
+
+<!-- ###LOGIN_FORM### -->
+
+</div>
+	</div>
+	
+
+	
+	
+	
+</div>
+
+
+
+
+</div>
+	</div>
+
+
+			<!-- TYPO3SEARCH_end -->
+			
+		</div>
+	
+	
+		<div id="bottom">
+			
+
+	<div id="breadcrumb-navigation">
+		<div class="container">
+			<hr class="sr-only">
+			<p class="sr-only">You are here:</p>
+			<nav>
+				<ol class="breadcrumb"><li><a href="en/"><em class="dai dai-diamond" aria-hidden="true"></em> Diamond Fleet Support Portal</a></li><li><a href="en/login/">Login</a></li></ol>
+			</nav>
+		</div>
+	</div>
+
+
+			<a id="to-top" class="smooth-scroll-to" href="#"><em class="fa fa-arrow-up" aria-hidden="true"></em><span class="sr-only">To top</span></a>
+			
+
+	
+		<hr class="sr-only">
+		<div id="complementary" class="container">
+			<div id="c4723" class="csc-default" style="margin-bottom:15px;"><div id="c3" class="csc-default" style="margin-bottom:15px;">
+
+
+<div id="row-3" class="row">
+	
+		
+	<div class="col-xs-0 col-sm-0 col-md-8 col-lg-0">
+		<div id="c5" class="csc-default" style="margin-bottom:15px;">
+
+
+<div id="row-5" class="row">
+	
+	
+	
+		
+	<div class="col-md-3">
+		<nav id="c7" class="csc-default" style="margin-bottom:15px;"><div class="csc-header csc-header-n1"><h4 class="csc-firstHeader">Products</h4></div><ul class="csc-menu csc-menu-def"><li><a href="http://www.diamond-air.at/en/twin-engine-aircraft/" title="Twin Engine Aircraft">Twin Engine Aircraft</a></li><li><a href="http://www.diamond-air.at/en/single-engine-aircraft/" title="Single Engine Aircraft">Single Engine Aircraft</a></li><li><a href="http://www.diamond-air.at/en/special-mission-aircraft/" title="Special Mission Aircraft">Special Mission Aircraft</a></li><li><a href="http://www.diamond-air.at/en/pre-owned-aircraft/" title="Diamond Aircraft offers a variety of pre-owned aircraft.">Pre-Owned Aircraft</a></li><li><a href="http://www.diamond-air.at/en/training-and-simulation/" title="Flight Training can be completed at the factory with the whole aircraft fleet. In addition Diamond Aircraft develops its own Simulators; Diamond Simulation is part of the Diamond Group and designs simulation hardware and software. Diamond Simulation solely concentrates on Diamond aircraft: the focus is on our own products for which we are the specialists.">Training and Simulation</a></li><li><a href="http://www.diamond-air.at/en/training-and-simulation/diamond-simulation/" title="We have taken flight training to the next level: built out of authentic Diamond Aircraft parts, real avionics, high-end visuals and sophisticated instructor operating stations, our flight simulators are as innovative as our airplanes.">Diamond Simulation</a></li></ul></nav>
+	</div>
+	
+
+		
+	<div class="col-md-3">
+		<nav id="c8" class="csc-default" style="margin-bottom:15px;"><div class="csc-header csc-header-n1"><h4 class="csc-firstHeader">Services</h4></div><ul class="csc-menu csc-menu-def"><li><a href="http://www.diamond-air.at/en/services/service-and-support/" title="Service and Support">Service and Support</a></li><li><a href="http://fleet-support.diamond-air.at/" title="Fleet Support Portal">Fleet Support Portal</a></li><li><a href="http://service-center.diamond-air.at/en/" title="Service Center Portal">Service Center Portal</a></li><li><a href="http://www.diamond-air.at/en/services/sales-partner/" title="Sales Partner">Sales Partner</a></li><li><a href="http://www.diamond-air.at/en/services/flight-schools/" title="Flight Schools">Flight Schools</a></li><li><a href="http://support.diamond-air.at/login+M52087573ab0.html" target="_blank" title="Distributor Login">Distributor Login</a></li><li><a href="http://support.diamond-air.at/pilottraining+M52087573ab0.html" target="_blank" title="Pilot Training">Pilot Training</a></li><li><a href="http://www.diamond-air.at/en/services/austro-engine-upgrade/" title="Austro Engine Upgrade">Austro Engine Upgrade</a></li><li><a href="http://www.diamond-air.at/en/services/continental-cd-155-upgrade/" title="Continental CD-155 Upgrade">Continental CD-155 Upgrade</a></li></ul></nav>
+	</div>
+	
+
+		
+	<div class="col-md-3">
+		<nav id="c9" class="csc-default" style="margin-bottom:-15px;"><div class="csc-header csc-header-n1"><h4 class="csc-firstHeader">About</h4></div><ul class="csc-menu csc-menu-1"><li><a href="http://www.diamond-air.at/en/about-dai/why-diamond/" title="Diamond Aircraft Ind. has as a family business a lot of advantages.">Why Diamond</a></li><li><a href="http://www.diamond-air.at/en/about-dai/safety-concept/" title="Diamond Aircraft Safety Concept">Safety Concept</a></li><li><a href="http://www.diamond-air.at/en/about-dai/diamond-group/" title="The following are members of the Diamond Group: Diamond Airborne Sensing, Diamond Simulation, Diamond Informatics, Austro Engine, Diamond Aircraft Canada, Diamond Aircraft China">Diamond Group</a></li><li><a href="http://www.diamondaircraft.com" title="Diamond Aircraft Canada">Diamond Aircraft Canada</a></li><li><a href="http://www.diamond-air.at/en/about-dai/research-projects/" title="Diamond Research Projects">Research Projects</a></li><li><a href="http://www.diamond-air.at/en/about-dai/history/" title="History">History</a></li><li><a href="http://www.diamond-air.at/en/contact/" title="Contact">Contact</a></li></ul></nav>
+	</div>
+	
+
+		
+	<div class="col-md-3">
+		<nav id="c10" class="csc-default" style="margin-bottom:15px;"><div class="csc-header csc-header-n1"><h4 class="csc-firstHeader">More</h4></div><ul class="csc-menu csc-menu-def"><li><a href="http://www.pilotshop.at/" target="_blank" title="Pilotshop">Pilotshop</a></li><li><a href="http://www.diamond-air.at/en/careers/" title="Jobs and Career – Let your dreams Take off with Diamond">Careers</a></li><li><a href="http://www.diamond-air.at/en/imprint/" title="Imprint">Imprint</a></li><li><a href="http://www.diamond-air.at/en/privacy-notice/" title="Privacy notice">Privacy notice</a></li><li><a href="http://support.diamond-air.at/fileadmin/uploads/files/after_sales_support/AGBs/DAI_Terms%20and%20Conditions_2016-12.pdf" target="_blank" title="GTC">GTC</a></li><li><a href="http://www.diamond-air.at/content/user_upload/General_Conditions_of_Purchase_DAI.pdf" title="GCP">GCP</a></li></ul></nav>
+	</div>
+	
+
+	
+</div>
+
+
+
+
+</div>
+	</div>
+	
+
+		
+	<div class="col-xs-0 col-sm-0 col-md-4 col-lg-0">
+		<div id="c347" class="csc-default" style="margin-bottom:15px;">
+
+
+<div id="row-347" class="row">
+	
+		
+	<div class="col-sm-6">
+		<nav id="c136" class="csc-default" style="margin-bottom:15px;"><div class="csc-header csc-header-n1"><h4 class="csc-firstHeader">Media center</h4></div><ul class="csc-menu csc-menu-def"><li><a href="http://www.diamond-air.at/en/media-center/press-releases/" title="Here you can follow our press releases, including the latest news regarding Diamond Aircraft. The provided text and photographs can be used for journalistic reports.">Press Releases</a></li><li><a href="http://www.diamond-air.at/en/media-center/events/" title="Events">Events</a></li><li><a href="http://www.diamond-air.at/en/media-center/images/" title="Images">Images</a></li><li><a href="http://www.youtube.com/user/DiamondAircraftMedia" target="_blank" title="Diamond Aircraft offers a collection of photo – and video material for watching and downloading, including Youtube links.">Videos</a></li><li><a href="http://www.diamond-air.at/en/media-center/downloads/" title="Downloads">Downloads</a></li></ul></nav>
+	</div>
+	
+
+		
+	<div class="col-sm-6">
+		<div id="c3094" class="csc-default" style="margin-bottom:15px;"><div class="csc-header csc-header-n1"><h4 class="csc-firstHeader">Follow us #WeFlyDiamondAircraft</h4></div><p><a href="https://www.youtube.com/user/DiamondAircraftMedia" target="_blank"><i class="fa fa-youtube fa-lg"><i class="sr-only">YouTube-channel</i></i></a>&nbsp;&nbsp;&nbsp;<a href="https://www.facebook.com/diamondaircraftind" target="_blank"><i class="fa fa-facebook-square fa-lg"><i class="sr-only">Facebook</i></i></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/diamondaircraftind" target="_blank"><i class="fa fa-instagram fa-lg"><i class="sr-only">Instagram</i></i></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/company/diamondaircraft/" target="_blank"><i class="fa fa-linkedin fa-lg"><i class="sr-only">LinkedIn</i></i></a>&nbsp;&nbsp;&nbsp;<a href="https://www.xing.com/companies/diamondaircraftindustriesgmbh" target="_blank"><i class="fa fa-xing fa-lg"><i class="sr-only">Xing</i></i></a></p></div>
+	</div>
+	
+
+	
+	
+	
+</div>
+
+
+
+
+</div><div id="c6371" class="csc-default" style="margin-bottom:15px;"><h4>Stay connected with Diamond.</h4>
+<p><a class="btn btn-primary" style="color: #fff;" target="_blank" href="http://airmail.diamondaircraft.com/DiamondAircraft">Register for our Newsletter</a></p></div>
+	</div>
+	
+
+	
+	
+	
+</div>
+
+
+
+
+</div></div>
+		</div>
+	
+
+
+			
+
+	<hr class="sr-only">
+	<footer id="footer" class="container small text-center">
+		<p class="copyright">© 2022, Diamond Aircraft Industries</p>
+	</footer>
+
+
+		</div>
+<script src="typo3temp/compressor/merged-3a781ed28bf70de1dc50e7581776f950-b9c446ad6f32b3ac56dd9df11be17e4a.js.1612197727.gzip" type="text/javascript"></script>
+
+<script src="typo3temp/compressor/merged-a29412e02fb11d3c3eb2334225b1b912-293383ab2c9c5e04e0513cead8d35dc3.js.1612269358.gzip" type="text/javascript"></script>
+
+<script type="text/javascript">
+/*<![CDATA[*/
+/*f0eb255908337cf97eca5061b081d47e*/
+jQuery(document).ready(function() {(function($){
+	$(window).load(function(){
+		$('.row.equal-height').adxEqualColumnHeight();
+	});
+})(jQuery);});
+
+/*f56364b31d97cf7780ad552c89fe5a6b*/
+(function($){ $(document).ready(function(){ $(document).on('click', '.link-content-element', function(event){ var $anchor = $(this).find('a:first'); if ($anchor.length){ $anchor.attr('href', $anchor.attr('href').search(/^http/) === -1 ? $('base').attr('href') + $anchor.attr('href') : $anchor.attr('href')); if ($anchor.attr('target') == '_blank') { window.open($anchor.attr('href')); } else { window.location.href = $anchor.attr('href'); } return false; } }); }); })(jQuery);
+
+/*TS_inlineFooter*/
+
+
+;(function($) {
+	$('.magnificpopup-iframe').magnificPopup({
+		type: 'iframe',
+		tClose: 'Close (Esc)',
+		tLoading: 'Loading image #%curr%...',
+		disableOn: 0,
+		mainClass: '',
+		preloader: 1,
+		closeOnContentClick: 0,
+		closeOnBgClick: 1,
+		closeBtnInside: 0,
+		showCloseBtn: 1,
+		enableEscapeKey: 1,
+		modal: 0,
+		alignTop: 0,
+		fixedContentPos: 'auto',
+		fixedBgPos: 'auto',
+		overflowY: 'auto',
+		removalDelay: 0,
+		closeMarkup: '<button title="%title%" class="mfp-close"><i class="mfp-close-icn">&times;</i></button>'
+	});
+})(window.jQuery || window.Zepto);
+
+
+;(function($) {
+	$('.csc-textpic-imagewrap,.news-img-wrap,.image-gallery,.image-gallery-download').each(function() {
+		$(this).magnificPopup({
+			delegate: 'a:isImageFile',
+			tClose: 'Close (Esc)',
+			type: 'image',
+			tLoading: 'Loading image #%curr%...',
+			mainClass: 'mfp-img-mobile',
+			gallery: {
+				enabled: 1,
+				preload: [1,2],
+				navigateByImgClick: 1,
+				arrowMarkup: '<button title="%title%" type="button" class="mfp-arrow mfp-arrow-%dir%"></button>',
+				tPrev: 'Previous (Left arrow key)',
+				tNext: 'Next (Right arrow key)',
+				tCounter: '%curr% of %total%'
+			},
+			image: {
+				cursor: 'mfp-zoom-out-cur',
+				titleSrc: 'title',
+				verticalGap: 88,
+				verticalFit: 1,
+				tError: '<a href="%url%">The image</a> could not be loaded.'
+			},
+			removalDelay: 0
+		});
+	});
+})(window.jQuery || window.Zepto);
+
+/*]]>*/
+</script>
+
+
+
+</body></html>

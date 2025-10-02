@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="en"><head>
+  		<meta charset="utf-8">
+    <title>Anne's Landscaping Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta name="description" content="Anne's Landscaping Services">
+	<meta name="author" content="411Locals">
+	
+	<!-- Stylesheets -->
+	<link rel="stylesheet" href="/theme/milk/css/core.css?v=1629961549">
+	<link rel="stylesheet" href="/theme/milk/css/app.css?v=1686211610">
+	
+	<link rel="stylesheet" href="/theme/milk/css/fontawesome.css?v=1627546606">
+	
+	<link rel="stylesheet" href="/data/css/font.css">
+	<link rel="stylesheet" href="/data/css/select2.css">
+	<link rel="stylesheet" href="/data/css/jquery.splitter.css">
+	
+	<link rel="stylesheet" href="/data/css/ui/jquery-ui.css">
+	<link rel="stylesheet" href="/data/css/ui/jquery.ui.core.css">
+	<link rel="stylesheet" href="/data/css/ui/jquery.ui.theme.css">
+	<link rel="stylesheet" href="/data/css/ui/jquery.ui.datepicker.css">
+	
+	<link rel="stylesheet" href="/data/css/fullcalendar.css">
+	<link rel="stylesheet" href="/data/css/spectrum.min.css">
+	
+	<link rel="stylesheet" href="/theme/milk/css/ui/jquery-ui.css?v=1629961549">
+	<link rel="stylesheet" href="/theme/milk/css/order.css?v=1676965446">
+	
+	<link rel="stylesheet" href="/data/css/bootstrap-tour.css">
+	<link rel="stylesheet" href="/data/css/jquery.fancybox-1.3.4.css">
+	
+	
+	<!-- COLORS THEMES -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/pink.css"> -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/pinterest.css"> -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/red.css"> -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/black.css"> -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/teal.css"> -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/blue.css"> -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/light_blue.css"> -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/green.css"> -->
+	<!-- <link rel="stylesheet" href="./assets/css/themes/google.css"> -->
+	
+	<!-- HTML5 shim, for IE6-8 support of HTML5 elements -->
+	<!--[if lt IE 9]><script src="assets/js/html5shiv.js"></script><![endif]-->
+	
+	<!-- Fav icon -->
+    <link rel="shortcut icon" href="/data/vendor_assets/c1b7527c44a1e11a9ab68ec6aec81320/logo_favicon.ico">
+	<script type="text/javascript" src="/data/js/jquery.js?version=3.5.1"></script>
+    <link rel="stylesheet" href="/theme/milk/css/login.css?v=1679054921" type="text/css">
+</head>
+<body class="login_page"> <!--  style="background-image: url(https://book.anneslandscapingservices.com/files/TnAMhZmgbpnKm8EToZaMBt5EleHcIfhrs4hwKW0XlyKq7jYuNag5uDYJUpoX);" -->
+	<div class="container">
+    	<div class="row">
+    	  <div class="span5 system-msgs-content visible-desktop">
+    	       <div class="login-msg">"People rarely succeed in unless they have fun in what they are doing."</div>
+    	   </div>
+    	   <div class="span7">
+        	   	<div class="login-containment">
+    	           <div class="login-content">
+        	           <div class="logo-content" style="">
+                           <img src="/data/vendor_assets/c1b7527c44a1e11a9ab68ec6aec81320/logo.png" alt="411Locals" class="logo logotype centered" width="178px;">
+                       </div>
+                       <div class="system-msgs">
+            	           				            	       </div>
+            	       <div class="login-form-content" "="">
+                           <form method="POST" action="" accept-charset="UTF-8">
+        					                	            <div class="input-content">
+                	              <label>E-mail</label> 	
+                                  <input id="email" type="email" name="loginName" value="">
+                                </div>
+                                <div class="clearfix"></div>
+                	            <div class="input-content">
+                	              <label class="pull-left">Password</label> 
+                	              <a class="fpass pull-right" href="/lostpassword" tabindex="-1">Forgot your password?</a>	
+                                  <input type="password" id="password" name="loginPass">
+                                </div>
+                                                                <label class="login-label" tabindex="-1"><input type="checkbox" name="private_device">This is a private device</label>
+                	            <button type="submit" name="submit" class="login-btn input-block-level">Login</button>
+        						<div class="clearfix"></div>
+        					                	       </form>
+                	       <div class="clearfix"></div>
+                	   </div>
+            	   
+            	   </div>
+        	   </div>
+    	           	       <div class="clearfix"></div>    	   
+		   </div>
+		   <div class="clearfix"></div>
+		   <div class="copyright-text">Copyright © 2023 <a href="https://411locals.com/" target="_blank">411Locals</a></div>
+      	   <div class="clearfix"></div>
+	  </div>
+   	</div>
+   	<!-- / Right side -->
+<!-- / Container -->
+        	<script type="text/javascript">
+		var TRANSLATION = '{"cancel":"Cancel","yes":"Yes","ok":"Ok","no":"No","delete":"Delete","error":"Error","save":"Save","add":"Add","always":"Always","confirm":"Confirm","confirm_job":"Confirm Job","unconfirm":"Unconfirm","press_unconfirm":"Press to Unconfirm","confirmed":"Confirmed","service_popup":"Please select service","move_job":"Move job","move_confirm":"Are you sure you want to move this job to","resize_confirm":"Are you sure you want to change this job","delete_confirmation":"Please confirm that you want to delete this record","error_cleaner":"There is no appropriate cleaner in this team!","success_schedule":"Team was changed!","success_work":"Work time was changed!","error_save_booking":"You have to save this booking first!","error_save_cont_person_client":"You have to add client first!","error_save_apptime":"You have to choose appointment time first!","error_past_apptime":"This booking appointment time was past!","max_rate":"Set max value for rate!","new_datetime":"Are you sure you want to set new appointment time?","search_word_short":"Search word is too short!","inexisting_client":"Inexisting client!","inexisting_user":"Inexisting user!","inexisting_company":"Inexisting company!","added_to_spamlist":"E-mail added to spam list.","removed_from_spamlist":"E-mail removed from spam list.","already_in_spamlist":"E-mail already in spam list.","not_in_spamlist":"E-mail not in spam list.","discard_message":"Discard message?","discard_all_messages":"Discard all messages?","view":"View","assignment":"assignment","unit_confirmation":"Unit Confirmation","client_confirmation":"Client Confirmation","u_sure":"Are you sure?","u_sure_confirm_all":"Are you sure you want to confirm all the jobs?","assign_sms":"Assign to","assign_sms_order":"order","assign_sms_booking":"booking","assign_email":"Assign email thread to","email_already_assigned":"Email thread already assigned to","no_other_orders":"NO OTHER ORDERS","blank_sender":"Blank sender","set_sms":"Set","as_sender":"as sender of this message","client":"client","contractor":"contractor","cleaner":"cleaner","no_results":"No results.","already_assigned":"Message already assigned.","assigned_to_other":"Assigned to Other","error_assign":"Error assigning message!","success_assign":"Message assigned to","error_notify":"Error sending notification to","error_notify_pro":"Error sending notification to the pro","success_notify":"Notification sent to","message_sent":"Message sent!","send":"Send","schedule":"Schedule","cancel_message":"Cancel message","message_cancelled":"Message cancelled.","type_comment":"Please type a comment or assign new operator","reject_quote_reason":"Please type a rejection reason","public":"Public","filter_name":"Filter name","choose_quotes":"Please Check Quotes","choose_user":"Please Select User","client_phone_short":"Client phone is too short!","client_phone_invalid":"Client phone is not valid!","company_phone_short":"Company phone is too short!","company_phone_involid":"Company phone is not valid!","merge":"Merge","error_schedule_rights":"You can not view next days!","total_prop":"Total for this property","total_service":"Total for the service","saving_in_progress":"Saving is in progress","choose_def_status":"Please choose default status","missing_attr":"Please choose attribute before you could save columns","add_attr":"Service attributes were added successfully","choose_reason_first":"Please choose cancellation reason","cant_choose_past_date":"You can`t choose date in the past","choose_cancel_date_first":"Please choose cancellation date","sending":"Sending","sent":"Email sent","send_again":"Send again","error_sending":"Email sending","note":"Note","attach_files":"Attach files","upload_file":"Select files","warning_payment":"Warning, you are changing the default payment method for the order. If you want to change the payment method for the specific booking - please change it below!","decline_job_error":"You have to choose reason to decline the job!","next":"Next","back":"Back","skip":"Skip","error_contractor_pro":"You are trying to add pro of diffrent contractor!","app_same_date":"You have chosen today or a past date. Are you sure?","attachment_limit":"Maximum limit of files reached!","attachment_size_warning":"Attachment size is over the recommended 10MB limit. <br\/><br\/>Contacts using email services with smaller attachment limits may not receive this message! <br\/><br\/>Additionally you may experience some delay, depending on the file size. <br\/><br\/>Send anyway?","confirm_order_reload":"Data you have entered may not be saved.","no_booking":"No booking data available.","booking_found":"Booking found.","close_complaint":"Are you sure you want to close this complaint?","charge":"Charge","process":"Process","sipclient_browser_dont_support_websockets":"Your browser don`t support WebSockets.","sipclient_browser_dont_support_webrtc":"Your browser don`t support WebRTC.","sipclient_general_error":"Failed to start the SIP client","microphone_denied_message":"Please allow your microphone from browser settings and reload","card_assigned_regular":"Card assigned to regular"}';
+		var BASE_URL = '/';
+		var CURRENT_URL = '';
+		var THEME_URL = 'theme/milk';
+		var HOT_KEYS = '';
+		var ERROR_MESSAGES = '';
+		var SCHEDULE_VIEW = '';
+		var BACKWARD_BOOK = '';
+        var SCHEDULE_SAMEDAY = '';
+		var CAN_RESIZE_JOB = '';
+		var CAN_MOVE_JOB = '';
+		var DEVICE = '';
+		var EXPAND_ALL = '0';
+        var API_KEY_GOOGLE_MAPS_JS = 'AIzaSyDoXZvweSTESvgw2WSQOdSi9RrPKIgZGLE';
+	</script>
+	<!-- JavaScript -->
+	<script src="/data/js/ui/jquery-ui.js"></script>
+	<script src="/data/js/jquery-migrate.js"></script>
+	<script src="/data/js/ui/jquery-ui-timepicker-addon.js"></script>
+	<script src="/data/js/fullcalendar.js"></script>
+	
+	<script type="text/javascript" src="/theme/milk/js/bootstrap.js"></script>
+	<script type="text/javascript" src="/data/js/jquery.hotkeys.js"></script>
+	<script type="text/javascript" src="/data/js/jquery.cookie.js"></script>
+	<script type="text/javascript" src="/data/js/select2.js"></script>
+	<script type="text/javascript" src="/theme/milk/js/system.js?1686211610"></script>
+    <script type="text/javascript" src="/data/js/jqgrowl.js?1627546606"></script>    <script type="text/javascript" src="/data/js/functions.js?1688727940"></script>	
+	<script type="text/javascript" src="/data/js/bootstrap-tour.js"></script>
+	<script type="text/javascript" src="/data/js/tour.js"></script>
+	
+	
+<div id="jqgrowlContainer" style="position: absolute; top: 8px;"></div><ul id="jqgrowlClone"><ul><li class="jqgrowl-title"></li><li class="jqgrowl-msg"></li><li class="jqgrowl-icon"></li><li class="jqgrowl-close"><i class="icon-times fa fa-times"></i></li></ul></ul></body></html>

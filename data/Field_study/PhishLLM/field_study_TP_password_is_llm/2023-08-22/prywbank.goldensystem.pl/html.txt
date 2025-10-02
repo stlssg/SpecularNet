@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="en"><head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>PB-CRM | Logowanie</title>
+        <!-- Tell the browser to be responsive to screen width -->
+        <meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+        <!-- Bootstrap 3.3.7 -->
+        <link rel="stylesheet" href="https://prywbank.goldensystem.pl/themes/default/css/bootstrap.min.css">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="https://prywbank.goldensystem.pl/themes/default/css/font-awesome.min.css">
+        <!-- Ionicons -->
+        <link rel="stylesheet" href="https://prywbank.goldensystem.pl/themes/default/css/ionicons.min.css">
+        <!-- Theme style -->
+        <link rel="stylesheet" href="https://prywbank.goldensystem.pl/themes/default/css/main.min.css">
+        <!-- iCheck for checkboxes and radio inputs -->
+        <link rel="stylesheet" href="https://prywbank.goldensystem.pl/themes/default/css/icheck-flat.css">
+
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,300italic,400italic,600italic">
+        <style type="text/css">
+            .login-page, .register-page {
+                background: #113142;
+                background: -moz-linear-gradient(top, #113142 0%,#253740 100%);
+                background: -webkit-linear-gradient(top, #113142 0%,#253740 100%);
+                background: linear-gradient(to bottom, #113142 0%,#253740 100%);
+                filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#113142', endColorstr='#253740',GradientType=0 );
+            }
+
+            .login-box, .register-box {
+                width: 360px;
+                margin: 0 auto;
+                margin-top: 0 !important;
+                padding-top: 5%;
+                margin-bottom: 0 !important;
+            }
+
+            .login-logo, .register-logo {
+                border-top: 45px solid white;
+                font-size: 35px;
+                text-align: center;
+                padding: 35px;
+                border-radius: 6px 6px 0 0;
+                font-weight: 300;
+                background: #0f2b3a69 !important;
+                margin-bottom: 0;
+            }
+
+            .login-logo a, .register-logo a {
+                color: #fff;
+            }
+
+            .login-box-body, .register-box-body {
+                background: #fff;
+                padding: 33px;
+                border-top: 0;
+                color: #666;
+                border-radius: 0 0 6px 6px;
+            }
+
+            .form-control {
+                border-radius: 5px;
+                box-shadow: none;
+                background-color: #f2f6fa;
+                border-color: #d6dee9;
+            }
+
+            .form-control::placeholder {
+                color: #4c637b;
+            }
+
+            .login-box-body .form-control-feedback, .register-box-body .form-control-feedback {
+                color: #4c637b;
+            }
+
+            #to-recover {
+                background-color: #f2f6fa;
+                color: #a8adb5;
+                border-color: #d6dee9;
+                border-radius: 6px !important;
+            }
+
+            button[name='userlogin'] {
+                background: #67ba2f !important;
+                border: none;
+                padding: 12px;
+                border-radius: 4px !important;
+                text-transform: uppercase;
+                font-size: 16px;
+            }  
+
+            button[name='userlogin']:hover {
+                background: #5ba529 !important;
+            }    
+
+            .login-box-msg, .register-box-msg {
+                margin: 0;
+                text-align: center;
+                font-size: 16px;
+                color: white;
+                padding: 0;
+            }  
+
+            body.hold-transition.login-page::before {
+                display: block;
+                content: "";
+                background: url('https://prywbank.goldensystem.pl/themes/default/img/mn.jpg');
+                width: 100%;
+                height: 100%;
+                opacity: 0.05;
+                position: absolute;
+                top: 0;
+            }      
+        </style>
+    </head>
+    <body class="hold-transition login-page">
+        <div id="loginbox" class="login-box"> 
+            <div class="login-logo">
+                <img width="145" src="https://prywbank.goldensystem.pl/themes/default/img/syg.png" style="margin-top: -177px;">
+                <a href="https://prywbank.goldensystem.pl/">
+                    <span style="display: inline-block; margin-top: -50px;">
+                        Prywatni Bankierzy
+                    </span>
+                </a>
+                <p class="login-box-msg">Zaloguj się, aby przejść do panelu</p>  
+            </div>
+            <div class="login-box-body">   
+                <form id="loginform" method="post" class="form-vertical" action="https://prywbank.goldensystem.pl/index.php/page/accounts">
+
+                    <div class="form-group has-feedback main_input_box">
+                        <input type="text" name="username" class="add-on form-control" placeholder="Nazwa użytkownika">
+                        <span class="glyphicon glyphicon-user form-control-feedback"></span>
+                    </div>
+                    <div class="form-group has-feedback main_input_box">
+                        <input type="password" name="userpass" class="add-on form-control" placeholder="Hasło">
+                        <span class="glyphicon glyphicon-lock form-control-feedback"></span>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-12">
+                            <a href="#" class="btn btn-default btn-block btn-flat" id="to-recover">Odzyskaj hasło</a>
+                        </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                        <div class="col-xs-12">
+                            <button name="userlogin" class=" btn btn-primary btn-block btn-flat">Zaloguj</button>
+                        </div>
+                    </div>
+                </form>
+                <form id="recoverform" action="#" class="form-vertical" style="display: none">
+                    <p class="normal_text">Wpisz swój adres E-mail, aby otrzymać instrukcję resetowania hasła.</p>
+                    
+                    <div class="form-group has-feedback main_input_box">
+                        <input type="userpass" class="add-on form-control" placeholder="E-mail">
+                        <span class="glyphicon glyphicon-envelope form-control-feedback"></span>
+                    </div>
+                   
+                    <div class="row">
+                        <div class="col-xs-8">
+                            <span class="pull-left"><a href="#" class="btn btn-danger btn-block btn-flat" id="to-login">« Wróć</a></span>
+                        </div>
+                        <div class="col-xs-4">
+                            <span class="pull-right"><a class="btn btn-success btn-block btn-flat">Odzyskaj</a></span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <script src="https://prywbank.goldensystem.pl/themes/default/js/jquery.min.js"></script>
+        <!-- Bootstrap 3.3.7 -->
+        <script src="https://prywbank.goldensystem.pl/themes/default/js/bootstrap.min.js"></script>
+        <!-- iCheck -->
+        <script src="https://prywbank.goldensystem.pl/themes/default/js/icheck.min.js"></script>
+        <script>
+          $(function () {
+            $('input').iCheck({
+              checkboxClass: 'icheckbox_square-blue',
+              radioClass: 'iradio_square-blue',
+              increaseArea: '20%' // optional
+            });
+          });
+        </script>
+        <script src="https://prywbank.goldensystem.pl/themes/default/js/matrix.login.js"></script> 
+    
+
+</body></html>

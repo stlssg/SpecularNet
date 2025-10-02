@@ -1,0 +1,4 @@
+//html/BODY/DIV[2]/FORM[1]/INPUT[1]	[0, 0, 0, 0]
+//html/BODY/DIV[2]/FORM[1]/INPUT[2]	[0, 0, 0, 0]
+//html/BODY/DIV[2]/FORM[1]/INPUT[3]	[770, 155, 1100, 203]
+//html/BODY/DIV[2]/FORM[1]/INPUT[4]	[770, 218, 1100, 266]

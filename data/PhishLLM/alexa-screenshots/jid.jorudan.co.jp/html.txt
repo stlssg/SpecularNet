@@ -1,0 +1,110 @@
+<html lang="ja"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="乗換案内PREMIUMログインページです">
+<meta name="keywords" content="ジョルダン,PREMIUM,乗換案内">
+<meta name="author" content="ジョルダン">
+<link rel="icon" href="com/img/user/favicon.ico">
+<link rel="stylesheet" type="text/css" href="com/css/normalize.css">
+<link rel="stylesheet" type="text/css" href="com/css/user_v4.css?20211108">
+<title>乗換案内PREMIUMログイン｜ジョルダン</title> 
+<!--[if lt IE 9]>
+<script src="com/js/html5shiv.js"></script>
+<![endif]-->
+</head>
+<body>
+<div id="header">
+<h1><a href="https://www.jorudan.co.jp/info/news/"><img src="com/img/user/logo_premium.png" alt="乗換案内PREMIUM"></a></h1>
+</div>
+
+<div id="wrapper">
+<div id="contents">
+<h2>ログイン</h2>
+<div class="textbox">
+<!--div class="user_tips">
+<dl>
+<dt>【ご注意】【既にJIDをお持ちの方】</dt>
+<dd>他のサービスにて、既にJIDを取得された場合でも、本サービス会員登録のお手続きが必要です。（お持ちのJIDではログインできません）</dd>
+</dl>
+</div-->
+<!-- $ENTER-ERROR$ --><!--
+    <div class="user_error_mssg">
+    	<div class="user_error_midashi">
+    		<p>$ERROR-HEAD$</p>
+        </div>
+        <div class="u_m_setsumei">
+            <p class="u_m_error">$ERROR-BODY$</p>
+        </div>
+    </div>
+--><!-- $LEAVE-ERROR$ -->
+<div class="mainlogin">
+    <div class="login_midashi">
+		<span>本サービス会員の方</span>
+    </div>
+    <div class="login_form">
+    <form action="login.cgi" method="post">
+<input type="hidden" name="force" value="1661679659">
+<input type="hidden" name="nexturl" value="https://www.jorudan.co.jp/webuser/redirect.cgi?url=">
+<input type="hidden" name="charcode" value="UTF-8">
+<input type="hidden" name="serviceid" value="hp">
+		<div class="input-label">JIDまたはメールアドレス</div>
+		<input type="text" name="jid" value="" maxlength="128" placeholder="JIDまたはメールアドレス">
+		<div class="input-label">パスワード</div>
+		<input type="password" name="pass" value="" maxlength="64" placeholder="パスワード">
+    	<p class="link"><a href="/account/?c=reset&amp;srvid=hp" class="more">JID・パスワードを忘れた場合</a></p>
+        <div class="btn_login">
+        	<input class="btn" type="submit" value="JID・メールアドレスでログイン" name="login">
+        </div>
+    </form>
+    <div class="btn_login_social">
+        	<a href="/account/fa/login.html?srvid=hp&amp;returl=https%3A%2F%2Fwww.jorudan.co.jp%2Fwebuser%2Fredirect.cgi%3Furl%3D">その他IDでログイン</a>
+        </div>
+    <div class="btn_login_asahi">
+        	<a href="https://www.jorudan.co.jp/info/annai/asahi.html"><span>朝日新聞デジタル<span class="small">プレミアムコースをご契約の方</span></span></a>
+        </div>
+    </div>
+</div>
+<div class="firsttime">
+    <div class="firsttime_midashi">
+		<span>はじめての方</span>
+	</div>
+    <div class="firsttime_setsumei">
+		<p class="firsttime_p">ご登録は無料です。</p>
+		<p>初回のみ登録完了から<span class="gold">15日間、有料機能がお試し利用</span>できます。<br>お試し期間終了後は自動的に有効期限切れとなり、無料版でのご利用となります。自動的に課金されることはございません。<br><br>機能制限なしの乗換案内、便利な機能をぜひお試しください。</p>
+    <p class="link"><a href="https://www.jorudan.co.jp/info/news/" class="more">詳細を見る</a></p>
+    </div>
+    <div class="btn_jid_touroku">
+    <form action="register.cgi" method="post">
+<input type="hidden" name="force" value="1661679659">
+<input type="hidden" name="nexturl" value="https://www.jorudan.co.jp/webuser/redirect.cgi?url=">
+<input type="hidden" name="charcode" value="UTF-8">
+<input type="hidden" name="serviceid" value="hp">
+    <input class="btn" type="submit" value="新規会員登録をする" name="register">
+    </form>
+    </div>
+</div>
+
+<div class="clear"></div>
+    
+<div class="bnr_link">
+    <a href="https://www.amazon.co.jp/gp/product/jorudancode/B08R9BFMQZ?tag=jorudan02-22" target="_blank">
+        <img class="pc" src="https://www.jorudan.co.jp/com/img/bnr/w685_premium_amazon2.gif" alt="Amazonで乗換案内PREMIUMを購入">
+        <img class="sp" src="https://www.jorudan.co.jp/com/img/bnr/w600_premium_amazon2.png" alt="Amazonで乗換案内PREMIUMを購入">
+    </a></div>
+
+</div><!-- textbox end -->
+</div><!-- contents end -->
+	
+	
+
+</div><!-- wrapper end -->
+
+<div id="footer">
+<p class="premium"><a href="https://www.jorudan.co.jp/info/news/"><img src="com/img/user/logo_premium_about.png" alt="乗換案内PUREMIUM"><span><br></span>について詳しくはこちら</a></p>
+<hr>
+<p class="logo"><a href="https://www.jorudan.co.jp/"><img src="com/img/user/logo_jorudan_foot.png" alt="ジョルダン"></a></p>
+<p class="copy">Copyright © 1996<script type="text/javascript">document.write("-"+new Date().getFullYear());</script>-2022 Jorudan Co.,Ltd. All Rights Reserved.</p>
+</div><!--/#footer-->
+
+
+</body></html>

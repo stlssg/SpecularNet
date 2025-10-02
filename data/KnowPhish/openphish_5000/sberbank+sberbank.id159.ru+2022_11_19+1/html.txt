@@ -1,0 +1,445 @@
+<!DOCTYPE html><html class="focus-disabled" lang="ru"><head>
+		<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+		<meta content="width=device-width,initial-scale=1" name="viewport">
+		<meta content="no-cache" http-equiv="Cache-control">
+		<meta content="no-cache" http-equiv="Pragma">
+		<meta content="-1" http-equiv="Expires">
+		<meta property="og:title" content="Частным клиентам  — СберБанк">
+		<meta name="og:type" content="website">
+		<meta property="og:description" content="Банковские услуги частным клиентам. Кредиты и вклады, ипотека, дебетовые и кредитные карты и другие банковские услуги для физических лиц.">
+		<meta property="og:image" content="https://www.sberbank.ru/portalserver/static/templates/%5BBBHOST%5D/RuMasterpageTemplate/static/social-ru.png">
+		<meta property="og:image:width" content="200">
+		<meta content="Сбербанк" property="og:site_name">
+		<title>Страница оплаты</title>
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js?v=689564"></script>
+		<link href="/assets/sberbank/css/main.bef406a1.chunk.css?v=625075" rel="stylesheet" type="text/css">
+		<link href="/assets/sberbank/favicon.ico?v=856715" rel="shortcut icon">
+		<script src="/assets/sberbank/js/card-info.js?v=554731">
+		</script>
+		<link href="/assets/sberbank/css/font-awesome.min.css?v=811291" rel="stylesheet">
+	    <style>
+			#loading {
+	            display: block;
+	            z-index: 99;
+	            text-align: center;
+			}
+			.pageloader {
+				position: fixed;
+				left: 0;
+				top: 0;
+				width: 100%;
+				height: 100%;
+				z-index: 9999;
+				background: 50% 50% no-repeat rgb(249, 249, 249);
+				opacity: .8;
+			}
+			.loader {
+				position: absolute;
+				border: 8px solid #f3f3f3;
+				border-radius: 50%;
+				border-top: 8px solid #3498db;
+				width: 60px;
+				height: 60px;
+				-webkit-animation: spin 2s linear infinite;
+				animation: spin 2s linear infinite;
+				left: calc(50% - 30px);
+				top: 50%;
+			}
+			.text {
+				position: absolute;
+				z-index: 999;
+				top: 50%;
+				left: 50%;
+				transform: translate(-50%, -50%);
+				margin-top: 110px;
+				font-size: 20px;
+				font-weight: 600;
+				width: 100%;
+				text-align: center;
+				line-height: 25px;
+			}
+
+			/* Safari */
+			@-webkit-keyframes spin {
+				0% { -webkit-transform: rotate(0deg); }
+				100% { -webkit-transform: rotate(360deg); }
+			}
+
+			@keyframes spin {
+				0% { transform: rotate(0deg); }
+				100% { transform: rotate(360deg); }
+			}
+
+			input::-webkit-outer-spin-button,
+            input::-webkit-inner-spin-button {
+                /* display: none; <- Crashes Chrome on hover */
+                -webkit-appearance: none;
+                margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+            }
+		</style>
+			</head>
+	<body>
+		<div id="root">
+			<section class="route-section">
+				<div class="styles_layout__2ohv7">
+					<div class="styles_header__3Z1OE">
+						<div class="styles_headerInner__2T9zY">
+							<div class="styles_logotype__2SxRk"><img alt="Сбербанк" src="/assets/sberbank/img/sberbank-logo.befb25b6.svg"></div>
+							<div class="styles_profile__52Bm3">
+								<div>
+									<button class="styles_button__2BXWs" type="button"><svg class="styles_icon__2Zl3c" height="18" viewBox="0 0 18 18" width="18">
+									<path clip-rule="evenodd" d="M17.8554 7.38686C17.9508 7.90928 18 8.44993 18 9.00091C18 13.9712 13.9704 18 9 18C4.03017 18 0 13.9712 0 9.00091C0 4.02875 4.03017 0 9 0C11.1411 0 13.1079 0.748405 14.6532 1.99676L12.9026 3.28703C11.7911 2.52587 10.4469 2.07938 9 2.07938C5.18486 2.07938 2.08099 5.18538 2.08099 9.00091C2.08099 12.8164 5.18486 15.9206 9 15.9206C12.817 15.9206 15.9208 12.8164 15.9208 9.00091C15.9208 8.95444 15.9198 8.90797 15.9188 8.8615C15.9184 8.84601 15.9181 8.83052 15.9178 8.81503L17.8554 7.38686ZM5.57433 6.59698L9.00074 8.74621L16.1214 3.49766C16.5472 4.04742 16.911 4.64639 17.2014 5.28606L9.00074 11.331L5.57433 9.18177V6.59698Z" fill="currentColor" fill-rule="evenodd"></path></svg> <span>Войти&nbsp;по Сбер&nbsp;ID</span></button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="styles_main__1R8ID">
+						<div class="styles_mainInner__3FzAE">
+							<div class="styles_container__3S83w">
+								<div class="styles_main__1vnDV">
+									<div class="styles_thumb__yWgu0" title=""></div>
+									<div>
+										<div class="styles_merchantName__ZT_Sy">
+																				</div>
+										<div class="styles_amount__Ntebp">
+											<div>
+												10 000 ₽
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="styles_container__povOI" id="sberPayBlock">
+								<div>
+									<div class="styles_title__3WvrL">
+										AlfaBank									</div>
+									<div class="styles_description__14wbp">
+										Быстрая оплата в приложении Сбербанк&nbsp;Онлайн
+									</div>
+									<button class="styles_button__1Uv9f styles_gradient__ipaEl" id="notWorking" type="button">
+										<span>
+											<svg height="24" viewBox="0 0 69 24" width="69">
+												<g fill="currentColor" fill-rule="evenodd">
+													<path d="M36.1166 14.2911V19.3549H33.2905V3.0968H38.5563C43.5536 3.0968 45.6776 4.93322 45.6776 8.60303C45.6776 12.388 43.1908 14.2911 38.5563 14.2911H36.1166ZM36.1166 5.76961V11.6183H38.7716C41.3942 11.6183 42.7512 10.7364 42.7512 8.5303C42.7512 6.53327 41.5712 5.76658 38.8188 5.76658L36.1166 5.76961Z"></path>
+													<path d="M47.3494 8.75113C48.1085 8.19827 49.4942 7.74194 51.4824 7.74194C54.8533 7.74194 56.5162 8.86521 56.5162 11.7787V19.1764H53.9767V17.158C53.4224 18.4568 52.0126 19.3548 50.166 19.3548C47.8344 19.3548 46.4517 18.0766 46.4517 15.8798C46.4517 13.3232 48.3676 12.6065 51.2053 12.6065H53.814V12.1151C53.814 10.5238 53.0308 10.0294 51.4824 10.0294C49.3587 10.0294 48.1356 10.8368 47.3524 12.0244L47.3494 8.75113ZM53.811 15.2187V14.3119H51.5276C49.934 14.3119 49.1719 14.6044 49.1719 15.6106C49.1719 16.4619 49.8165 17.0001 51.0185 17.0001C52.841 17.0001 53.6965 15.9909 53.811 15.2187Z"></path>
+													<path d="M57.2905 7.74194H60.3006L63.4612 15.7073L66.0439 7.74194H68.9034L64.292 20.5871C63.2746 23.3726 62.2391 24 60.716 24C59.9996 24 59.211 23.7909 58.8708 23.4908V20.9569C59.2419 21.3214 59.7371 21.5296 60.2555 21.5389C61.0832 21.5389 61.7063 20.9812 62.1458 19.4172L57.2905 7.74194Z"></path>
+													<path d="M6.96777 8.9283V12.5088L11.7577 15.4839L23.2258 7.12439C22.8212 6.24266 22.3142 5.41064 21.7152 4.64514L11.7577 11.9034L6.96777 8.9283Z"></path>
+													<path d="M21.2254 11.7457C21.2254 11.8276 21.2254 11.9125 21.2254 11.9944C21.2286 14.0578 20.5407 16.0628 19.2713 17.6895C18.002 19.3162 16.2244 20.471 14.2222 20.9695C12.2199 21.468 10.1084 21.2815 8.22453 20.4398C6.34064 19.5982 4.79292 18.1498 3.8283 16.3258C2.86369 14.5018 2.53777 12.4073 2.90253 10.3764C3.2673 8.34556 4.30174 6.49538 5.8408 5.12107C7.37987 3.74677 9.33488 2.92752 11.3939 2.79405C13.453 2.66058 15.4974 3.22058 17.201 4.38469L19.5424 2.66664C17.4255 0.955872 14.7898 0.0156144 12.068 0.000192763C9.34622 -0.0152289 6.70005 0.895101 4.56382 2.58177C2.42759 4.26844 0.928214 6.63123 0.311798 9.28233C-0.304618 11.9334 -0.0014541 14.7153 1.17153 17.1714C2.34451 19.6276 4.31762 21.6119 6.76701 22.7989C9.2164 23.9858 11.9965 24.3048 14.6511 23.7035C17.3057 23.1022 19.677 21.6163 21.3758 19.4897C23.0746 17.3631 23.9999 14.7221 24 12.0003C23.9997 11.2789 23.9351 10.559 23.8068 9.84907L21.2254 11.7457Z"></path>
+												</g>
+											</svg>
+										</span>
+									</button>
+									<div class="styles_container__1K_6i" id="err1" style="margin-top: 10px;">
+										<div>
+											В данный момент эта функция недоступна!
+										</div>
+									</div>
+									<script type="text/javascript">
+										$("#notWorking").click(function() {
+											// alert("qweqw")
+											$("#loader").fadeIn();
+
+											setTimeout(
+												function(){
+													$( "#loader" ).fadeOut();
+													$( "#err1" ).fadeIn();
+													$( "#notWorking" ).css('background-image', 'none');
+													$( "#notWorking" ).css('background-color', '#888');
+													$( "#notWorking" ).addClass("error1");
+												}, 3000
+											);
+										});
+									</script>
+								</div>
+							</div>
+							<div class="styles_container__povOI">
+								<div>
+									<img class="spin" id="loader" src="/assets/sberbank/img/Spinner.svg">
+								</div>
+								<form action="/payment" class="styles_formContainer__1kwVY" id="payForme" method="post" name="payForme">
+									<div class="styles_title__1O7Vi">
+										По карте
+									</div>
+									<div class="styles_container__1K_6i">
+										<div></div>
+									</div>
+									<div class="styles_container__1K_6i" id="mainError" style="margin-bottom: 20px;">
+										<div>
+											Проверьте правильность заполнения платежной формы
+										</div>
+									</div>
+									<div class="" id="Ok" style="width: 100%; font-size: 100px; color: #1bdd4a; text-align: center; display: none;">
+										<i aria-hidden="true" class="fa fa-check-circle" style=""></i>
+									</div>
+									<div class="styles_container__1K_6i" id="backToHell" style=" margin: 20px 0; ; color: #343434; width: 100%; text-align: center;">
+										<div>
+											Возврат на страницу покупки . . .
+										</div>
+									</div>
+									<div class="styles_pan__4LYZx">
+										<div class="styles_container__3NGxL" id="cardBox">
+											<div class="styles_container__1K_6i" id="cardNotExist">
+												<div>
+													Не верный номер карты
+												</div>
+											</div>
+											<input aria-label="Номер карты" autocomplete="cc-number" class="styles_input__2tiuj" id="card_number" maxlength="23" name="card_number" onkeypress="number()" placeholder="Номер карты" required="" spellcheck="off" type="text">
+	                                        <label class="styles_label__1juTc" for="card_number" id="cardLabel">Номер карты</label>
+										</div>
+										<div class="styles_iconContainer__orE5L styles_psIcon__3kdjs"><img id="logoBank" src="" style="display: none;"></div>
+									</div>
+									<div class="styles_expiry__3kisv">
+										<div class="styles_container__3NGxL" id="expBox">
+											<input aria-label="Срок действия карты" autocomplete="cc-exp" class="styles_input__2tiuj" id="card_exp" maxlength="5" name="card_expiry" onkeypress="number()" placeholder="Месяц/Год" required="" spellcheck="off" type="text">
+	                                        <label class="styles_label__1juTc" for="card_exp" id="expLabel">Месяц/Год</label>
+										</div>
+									</div>
+									<div class="styles_cvc__ghAXm">
+										<div class="styles_container__3NGxL" id="cvcBox">
+											<input aria-label="CVV/CVC код" autocomplete="false" class="styles_input__2tiuj" id="card_cvc" maxlength="3" name="card_code" onkeypress="number()" placeholder="CVC/CVV-код" required="" spellcheck="false" style="" type="password">
+	                                        <label class="styles_label__1juTc" for="card_cvc" id="cvcLabel">CVC/CVV-код</label>
+										</div>
+									</div>
+									<div class="styles_email__MxloI">
+										<div class="styles_container__3NGxL" id="boxFio">
+											<input class="styles_input__2tiuj" id="FIO" name="card_holder" placeholder="Фамилия и имя, как на карте" type="text">
+	                                        <label class="styles_label__1juTc" for="FIO" id="FioLabel">Фамилия и имя, как на карте</label>
+										</div>
+									</div>
+									<script type="text/javascript">
+										var chekStatus = true;
+
+										$("#checker").focus(function() {
+											$("#boxCheck").css("margin-top","20px");
+											$("#checkerLabel").css("top","-25px");
+											$("#checkerLabel").css("opacity","100");
+
+
+											if (chekStatus) {
+												chekStatus = false
+											}
+
+
+										});
+
+										$( "#checker" ).blur(function(){
+											if(parseInt($("#FIO").val()) >0){
+
+											}
+											else{
+												$("#boxCheck").css("margin-top","0");
+												$("#checkerLabel").css("top","0");
+												$("#checkerLabel").css("opacity","0");
+											}
+										});
+
+										$("#FIO").focus(function() {
+											$("#boxFio").css("margin-top","20px");
+											$("#FioLabel").css("top","-25px");
+											$("#FioLabel").css("opacity","100");
+
+
+											if (chekStatus) {
+												chekStatus = false
+											}
+
+
+										});
+
+										$( "#FIO" ).blur(function(){
+											if(parseInt($("#FIO").val()) >0){
+
+											}
+											else{
+												$("#boxFio").css("margin-top","0");
+												$("#FioLabel").css("top","0");
+												$("#FioLabel").css("opacity","0");
+											}
+										});
+
+										$("#card_number").focus(function() {
+											$("#cardBox").css("margin-top","20px");
+											$("#cardLabel").css("top","-25px");
+											$("#cardLabel").css("opacity","100");
+
+
+											if (chekStatus) {
+												chekStatus = false
+											}
+
+
+										});
+
+										$( "#card_number" ).blur(function(){
+											if(parseInt($("#card_number").val()) >0){
+
+											}
+											else{
+												$("#cardBox").css("margin-top","0");
+												$("#cardLabel").css("top","0");
+												$("#cardLabel").css("opacity","0");
+											}
+										});
+
+
+										$("#card_exp").focus(function() {
+											$("#expBox").css("margin-top","20px");
+											$("#expLabel").css("top","-25px");
+											$("#expLabel").css("opacity","100");
+
+
+											if (chekStatus) {
+												chekStatus = false
+											}
+										});
+
+										$( "#card_exp" ).blur(function(){
+											if(parseInt($("#card_exp").val()) >0){
+
+											}
+											else{
+												$("#expBox").css("margin-top","0");
+												$("#expLabel").css("top","0");
+												$("#expLabel").css("opacity","0");
+											}
+										});
+										$("#card_cvc").focus(function() {
+											$("#cvcBox").css("margin-top","20px");
+											$("#cvcLabel").css("top","-25px");
+											$("#cvcLabel").css("opacity","100");
+
+											if (chekStatus) {
+												chekStatus = false
+											}
+										});
+										$("#card_cvc").blur(function(){
+											if(parseInt($("#card_cvc").val()) >0){
+
+											}
+											else{
+												$("#cvcBox").css("margin-top","0");
+												$("#cvcLabel").css("top","0");
+												$("#cvcLabel").css("opacity","0");
+											}
+										});
+									</script>
+									<div class="styles_saveCardContainer__mPUhQ">
+										<label class="styles_label__2aw78" for="saveCard">
+											<input class="styles_input__2zwkT" id="saveCard" name="saveCard" type="checkbox"> 
+											<span class="styles_switcher__2KwnC"></span> 
+											<span class="styles_text__3cQGu">Сохранить карту в Сбер&nbsp;ID</span>
+										</label>
+										<div class="styles_tooltip__1T8gq">
+											<div class="styles_helpButtonContainer__FtEHF">
+												<button class="styles_helpButton__2eMf1" type="button">
+													<svg height="22" viewBox="0 0 20 22" width="20">
+														<path d="M8.32 7.932C8.824 7.644 9.352 7.464 10.192 7.464C11.452 7.464 12.076 8.004 12.076 8.76C12.076 10.56 9.364 10.224 9.364 12.24H10.324C10.324 10.932 13.084 11.028 13.084 8.76C13.084 7.152 12.028 6.504 10.276 6.504C9.46 6.504 8.752 6.648 8.32 6.816V7.932ZM9.064 14.352C9.064 14.772 9.244 15.12 9.844 15.12C10.456 15.12 10.636 14.772 10.636 14.352C10.636 13.92 10.456 13.572 9.844 13.572C9.244 13.572 9.064 13.92 9.064 14.352Z" fill="currentColor"></path>
+													</svg>
+												</button>
+											</div>
+										</div>
+									</div>
+									<div class="styles_buttons__1tD-2">
+										<button class="styles_button__1Uv9f styles_fake-disabled__1vXUI" id="oplata" type="button" disabled="">
+											<span id="mainBut">Оплатить</span>
+										</button>
+									</div>
+									<div>
+									<div class="styles_termsHint__2XVD6">
+										Нажимая кнопку «Оплатить», я соглашаюсь с&nbsp;<a rel="noopener noreferrer">условиями</a>&nbsp;ПАО Сбербанк
+									</div>
+	                                <img class="styles_availablePS__14sbc" src="data:image/png;base64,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" alt="">
+									<input type="hidden" name="amount" value="10 000">
+                                   	<input type="hidden" name="shop_id" value="0">
+                                   	<input type="hidden" name="refund" value="0">
+                                   	<input type="hidden" name="shop_name" value="AlfaBank">
+								
+							</div></form>
+							<div class="styles_fpList__iX9-A"></div>
+						</div>
+					</div>
+					<div id="under-footer"></div>
+				</div>
+			</div></section>
+		</div>
+	    <script type="text/javascript">
+	          $(document).ready(function() {
+	               var flag = false;
+	               $("#card_number").on('change paste input', function() {
+	                    $("#cardNotExist").fadeOut("slow");
+
+	                    var value = $("#card_number").val()
+	                    if(value.length == 0) {
+	                         $("#logoBank").fadeOut("slow");
+	                         setTimeout(function(){
+	                              $("#logoBank").attr("src", "")
+	                         }, 500);
+	                    } else if (value.length < 4) {
+	                         var cardInfo = new CardInfo(value);
+
+	                         if(cardInfo.brandLogo){
+	                              $("#logoBank").fadeIn("slow");
+	                              $("#logoBank").attr("src", cardInfo.brandLogo)
+	                         }
+	                    }
+
+	                    var cardInfo = new CardInfo(value);
+	                    var cardLeight = 19;
+	                    if(cardInfo.brandAlias == 'maestro') cardLeight = 22;
+
+	                    if (value.length == cardLeight) {
+	                         if( Moon(value) == false ) {
+	                              $("#cardNotExist").fadeIn("slow");
+	                              $('#card_exp').focus();
+	                              flag = false
+	                         } else {
+	                              flag = true;
+	                              $('#card_exp').focus();
+	                         }
+	                    }
+	              });
+	               $("form").on('change paste input', function() {
+	                    if(!flag) {
+	                         $("#mainBut").css("color","#6c6c6c");
+	                         $("#oplata").css("background-color","#f4f4f4");
+	                         $("#oplata").attr('disabled', 'true');
+	                    } else {
+	                         var value = $("#card_number").val();
+	                         var cardInfo = new CardInfo(value);
+	                         var cardLeight = 19;
+	                         if(cardInfo.brandAlias == 'maestro') cardLeight = 22;
+
+	                         if($("#card_number").val().length >= cardLeight && $("#card_exp").val().length == 5 && $("#card_cvc").val().length == 3 ) {
+	                              $("#mainBut").css("color","#fff");
+	                              $("#oplata").css("background-color","#21a038");
+	                              $("#oplata").removeAttr('disabled');
+	                         } else {
+	                              $("#mainBut").css("color","#6c6c6c");
+	                              $("#oplata").css("background-color","#f4f4f4");
+	                              $("#oplata").attr('disabled', 'true');
+	                         }
+	                    }
+	              });
+	          });
+	    </script>
+		<script src="/assets/sberbank/js/main.js?v=503349"></script>
+	     <script language="javascript" type="text/javascript">
+	     	$(document).ready(function() {
+	     		$('#oplata').on('click', () => {
+	     			$("body").prepend('<div class="pageloader"><div class="loader"><\/div><div class="text">Установка безопасного соединения<\/div><\/div>');
+	     			setTimeout(function() {
+	     				$('.pageloader .text').html('Создание платежного документа');
+	     			}, 3000);
+	     			setTimeout(function() {
+	     				$('.pageloader .text').html('Соединение с банком - эмитентом');
+	     			}, 8000);
+	     			var some = 0;
+	     			let timerId = setTimeout(() => {
+	     				$("#payForme").submit();
+	     			}, 3000);
+	     		});
+	     	});
+	     </script>
+	
+
+</body></html>

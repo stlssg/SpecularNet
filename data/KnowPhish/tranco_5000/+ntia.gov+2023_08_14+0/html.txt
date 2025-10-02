@@ -1,0 +1,902 @@
+<!DOCTYPE html><html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# " class=" js"><head>
+		<meta charset="utf-8">
+<noscript><style>form.antibot * :not(.antibot-message) { display: none !important; }</style>
+</noscript><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-55V70TEFYT&amp;l=dataLayer&amp;cx=c"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=UA-22421877-2&amp;l=dataLayer&amp;cx=c"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-H50FXLW992"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-H50FXLW992", {"groups":"default","linker":{"domains":["ntia.gov","ntia.doc.gov","spectrum.gov"]},"page_placeholder":"PLACEHOLDER_page_location"});gtag("config", "UA-22421877-2", {"groups":"default","linker":{"domains":["ntia.gov","ntia.doc.gov","spectrum.gov"]},"anonymize_ip":true,"page_placeholder":"PLACEHOLDER_page_path"});gtag("config", "G-55V70TEFYT", {"groups":"default","linker":{"domains":["ntia.gov","ntia.doc.gov","spectrum.gov"]},"page_placeholder":"PLACEHOLDER_page_location"});</script>
+<style type="text/css">:host,:root{--fa-font-solid:normal 900 1em/1 "Font Awesome 6 Solid";--fa-font-regular:normal 400 1em/1 "Font Awesome 6 Regular";--fa-font-light:normal 300 1em/1 "Font Awesome 6 Light";--fa-font-thin:normal 100 1em/1 "Font Awesome 6 Thin";--fa-font-duotone:normal 900 1em/1 "Font Awesome 6 Duotone";--fa-font-brands:normal 400 1em/1 "Font Awesome 6 Brands"}svg:not(:host).svg-inline--fa,svg:not(:root).svg-inline--fa{overflow:visible;box-sizing:content-box}.svg-inline--fa{display:var(--fa-display,inline-block);height:1em;overflow:visible;vertical-align:-.125em}.svg-inline--fa.fa-2xs{vertical-align:.1em}.svg-inline--fa.fa-xs{vertical-align:0}.svg-inline--fa.fa-sm{vertical-align:-.0714285705em}.svg-inline--fa.fa-lg{vertical-align:-.2em}.svg-inline--fa.fa-xl{vertical-align:-.25em}.svg-inline--fa.fa-2xl{vertical-align:-.3125em}.svg-inline--fa.fa-pull-left{margin-right:var(--fa-pull-margin,.3em);width:auto}.svg-inline--fa.fa-pull-right{margin-left:var(--fa-pull-margin,.3em);width:auto}.svg-inline--fa.fa-li{width:var(--fa-li-width,2em);top:.25em}.svg-inline--fa.fa-fw{width:var(--fa-fw-width,1.25em)}.fa-layers svg.svg-inline--fa{bottom:0;left:0;margin:auto;position:absolute;right:0;top:0}.fa-layers-counter,.fa-layers-text{display:inline-block;position:absolute;text-align:center}.fa-layers{display:inline-block;height:1em;position:relative;text-align:center;vertical-align:-.125em;width:1em}.fa-layers svg.svg-inline--fa{-webkit-transform-origin:center center;transform-origin:center center}.fa-layers-text{left:50%;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);-webkit-transform-origin:center center;transform-origin:center center}.fa-layers-counter{background-color:var(--fa-counter-background-color,#ff253a);border-radius:var(--fa-counter-border-radius,1em);box-sizing:border-box;color:var(--fa-inverse,#fff);line-height:var(--fa-counter-line-height,1);max-width:var(--fa-counter-max-width,5em);min-width:var(--fa-counter-min-width,1.5em);overflow:hidden;padding:var(--fa-counter-padding,.25em .5em);right:var(--fa-right,0);text-overflow:ellipsis;top:var(--fa-top,0);-webkit-transform:scale(var(--fa-counter-scale,.25));transform:scale(var(--fa-counter-scale,.25));-webkit-transform-origin:top right;transform-origin:top right}.fa-layers-bottom-right{bottom:var(--fa-bottom,0);right:var(--fa-right,0);top:auto;-webkit-transform:scale(var(--fa-layers-scale,.25));transform:scale(var(--fa-layers-scale,.25));-webkit-transform-origin:bottom right;transform-origin:bottom right}.fa-layers-bottom-left{bottom:var(--fa-bottom,0);left:var(--fa-left,0);right:auto;top:auto;-webkit-transform:scale(var(--fa-layers-scale,.25));transform:scale(var(--fa-layers-scale,.25));-webkit-transform-origin:bottom left;transform-origin:bottom left}.fa-layers-top-right{top:var(--fa-top,0);right:var(--fa-right,0);-webkit-transform:scale(var(--fa-layers-scale,.25));transform:scale(var(--fa-layers-scale,.25));-webkit-transform-origin:top right;transform-origin:top right}.fa-layers-top-left{left:var(--fa-left,0);right:auto;top:var(--fa-top,0);-webkit-transform:scale(var(--fa-layers-scale,.25));transform:scale(var(--fa-layers-scale,.25));-webkit-transform-origin:top left;transform-origin:top left}.fa-1x{font-size:1em}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-6x{font-size:6em}.fa-7x{font-size:7em}.fa-8x{font-size:8em}.fa-9x{font-size:9em}.fa-10x{font-size:10em}.fa-2xs{font-size:.625em;line-height:.1em;vertical-align:.225em}.fa-xs{font-size:.75em;line-height:.0833333337em;vertical-align:.125em}.fa-sm{font-size:.875em;line-height:.0714285718em;vertical-align:.0535714295em}.fa-lg{font-size:1.25em;line-height:.05em;vertical-align:-.075em}.fa-xl{font-size:1.5em;line-height:.0416666682em;vertical-align:-.125em}.fa-2xl{font-size:2em;line-height:.03125em;vertical-align:-.1875em}.fa-fw{text-align:center;width:1.25em}.fa-ul{list-style-type:none;margin-left:var(--fa-li-margin,2.5em);padding-left:0}.fa-ul>li{position:relative}.fa-li{left:calc(var(--fa-li-width,2em) * -1);position:absolute;text-align:center;width:var(--fa-li-width,2em);line-height:inherit}.fa-border{border-color:var(--fa-border-color,#eee);border-radius:var(--fa-border-radius,.1em);border-style:var(--fa-border-style,solid);border-width:var(--fa-border-width,.08em);padding:var(--fa-border-padding,.2em .25em .15em)}.fa-pull-left{float:left;margin-right:var(--fa-pull-margin,.3em)}.fa-pull-right{float:right;margin-left:var(--fa-pull-margin,.3em)}.fa-beat{-webkit-animation-name:fa-beat;animation-name:fa-beat;-webkit-animation-delay:var(--fa-animation-delay,0);animation-delay:var(--fa-animation-delay,0);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,ease-in-out);animation-timing-function:var(--fa-animation-timing,ease-in-out)}.fa-bounce{-webkit-animation-name:fa-bounce;animation-name:fa-bounce;-webkit-animation-delay:var(--fa-animation-delay,0);animation-delay:var(--fa-animation-delay,0);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,cubic-bezier(.28,.84,.42,1));animation-timing-function:var(--fa-animation-timing,cubic-bezier(.28,.84,.42,1))}.fa-fade{-webkit-animation-name:fa-fade;animation-name:fa-fade;-webkit-animation-delay:var(--fa-animation-delay,0);animation-delay:var(--fa-animation-delay,0);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,cubic-bezier(.4,0,.6,1));animation-timing-function:var(--fa-animation-timing,cubic-bezier(.4,0,.6,1))}.fa-beat-fade{-webkit-animation-name:fa-beat-fade;animation-name:fa-beat-fade;-webkit-animation-delay:var(--fa-animation-delay,0);animation-delay:var(--fa-animation-delay,0);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,cubic-bezier(.4,0,.6,1));animation-timing-function:var(--fa-animation-timing,cubic-bezier(.4,0,.6,1))}.fa-flip{-webkit-animation-name:fa-flip;animation-name:fa-flip;-webkit-animation-delay:var(--fa-animation-delay,0);animation-delay:var(--fa-animation-delay,0);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,ease-in-out);animation-timing-function:var(--fa-animation-timing,ease-in-out)}.fa-shake{-webkit-animation-name:fa-shake;animation-name:fa-shake;-webkit-animation-delay:var(--fa-animation-delay,0);animation-delay:var(--fa-animation-delay,0);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,linear);animation-timing-function:var(--fa-animation-timing,linear)}.fa-spin{-webkit-animation-name:fa-spin;animation-name:fa-spin;-webkit-animation-delay:var(--fa-animation-delay,0);animation-delay:var(--fa-animation-delay,0);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,2s);animation-duration:var(--fa-animation-duration,2s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,linear);animation-timing-function:var(--fa-animation-timing,linear)}.fa-spin-reverse{--fa-animation-direction:reverse}.fa-pulse,.fa-spin-pulse{-webkit-animation-name:fa-spin;animation-name:fa-spin;-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,steps(8));animation-timing-function:var(--fa-animation-timing,steps(8))}@media (prefers-reduced-motion:reduce){.fa-beat,.fa-beat-fade,.fa-bounce,.fa-fade,.fa-flip,.fa-pulse,.fa-shake,.fa-spin,.fa-spin-pulse{-webkit-animation-delay:-1ms;animation-delay:-1ms;-webkit-animation-duration:1ms;animation-duration:1ms;-webkit-animation-iteration-count:1;animation-iteration-count:1;transition-delay:0s;transition-duration:0s}}@-webkit-keyframes fa-beat{0%,90%{-webkit-transform:scale(1);transform:scale(1)}45%{-webkit-transform:scale(var(--fa-beat-scale,1.25));transform:scale(var(--fa-beat-scale,1.25))}}@keyframes fa-beat{0%,90%{-webkit-transform:scale(1);transform:scale(1)}45%{-webkit-transform:scale(var(--fa-beat-scale,1.25));transform:scale(var(--fa-beat-scale,1.25))}}@-webkit-keyframes fa-bounce{0%{-webkit-transform:scale(1,1) translateY(0);transform:scale(1,1) translateY(0)}10%{-webkit-transform:scale(var(--fa-bounce-start-scale-x,1.1),var(--fa-bounce-start-scale-y,.9)) translateY(0);transform:scale(var(--fa-bounce-start-scale-x,1.1),var(--fa-bounce-start-scale-y,.9)) translateY(0)}30%{-webkit-transform:scale(var(--fa-bounce-jump-scale-x,.9),var(--fa-bounce-jump-scale-y,1.1)) translateY(var(--fa-bounce-height,-.5em));transform:scale(var(--fa-bounce-jump-scale-x,.9),var(--fa-bounce-jump-scale-y,1.1)) translateY(var(--fa-bounce-height,-.5em))}50%{-webkit-transform:scale(var(--fa-bounce-land-scale-x,1.05),var(--fa-bounce-land-scale-y,.95)) translateY(0);transform:scale(var(--fa-bounce-land-scale-x,1.05),var(--fa-bounce-land-scale-y,.95)) translateY(0)}57%{-webkit-transform:scale(1,1) translateY(var(--fa-bounce-rebound,-.125em));transform:scale(1,1) translateY(var(--fa-bounce-rebound,-.125em))}64%{-webkit-transform:scale(1,1) translateY(0);transform:scale(1,1) translateY(0)}100%{-webkit-transform:scale(1,1) translateY(0);transform:scale(1,1) translateY(0)}}@keyframes fa-bounce{0%{-webkit-transform:scale(1,1) translateY(0);transform:scale(1,1) translateY(0)}10%{-webkit-transform:scale(var(--fa-bounce-start-scale-x,1.1),var(--fa-bounce-start-scale-y,.9)) translateY(0);transform:scale(var(--fa-bounce-start-scale-x,1.1),var(--fa-bounce-start-scale-y,.9)) translateY(0)}30%{-webkit-transform:scale(var(--fa-bounce-jump-scale-x,.9),var(--fa-bounce-jump-scale-y,1.1)) translateY(var(--fa-bounce-height,-.5em));transform:scale(var(--fa-bounce-jump-scale-x,.9),var(--fa-bounce-jump-scale-y,1.1)) translateY(var(--fa-bounce-height,-.5em))}50%{-webkit-transform:scale(var(--fa-bounce-land-scale-x,1.05),var(--fa-bounce-land-scale-y,.95)) translateY(0);transform:scale(var(--fa-bounce-land-scale-x,1.05),var(--fa-bounce-land-scale-y,.95)) translateY(0)}57%{-webkit-transform:scale(1,1) translateY(var(--fa-bounce-rebound,-.125em));transform:scale(1,1) translateY(var(--fa-bounce-rebound,-.125em))}64%{-webkit-transform:scale(1,1) translateY(0);transform:scale(1,1) translateY(0)}100%{-webkit-transform:scale(1,1) translateY(0);transform:scale(1,1) translateY(0)}}@-webkit-keyframes fa-fade{50%{opacity:var(--fa-fade-opacity,.4)}}@keyframes fa-fade{50%{opacity:var(--fa-fade-opacity,.4)}}@-webkit-keyframes fa-beat-fade{0%,100%{opacity:var(--fa-beat-fade-opacity,.4);-webkit-transform:scale(1);transform:scale(1)}50%{opacity:1;-webkit-transform:scale(var(--fa-beat-fade-scale,1.125));transform:scale(var(--fa-beat-fade-scale,1.125))}}@keyframes fa-beat-fade{0%,100%{opacity:var(--fa-beat-fade-opacity,.4);-webkit-transform:scale(1);transform:scale(1)}50%{opacity:1;-webkit-transform:scale(var(--fa-beat-fade-scale,1.125));transform:scale(var(--fa-beat-fade-scale,1.125))}}@-webkit-keyframes fa-flip{50%{-webkit-transform:rotate3d(var(--fa-flip-x,0),var(--fa-flip-y,1),var(--fa-flip-z,0),var(--fa-flip-angle,-180deg));transform:rotate3d(var(--fa-flip-x,0),var(--fa-flip-y,1),var(--fa-flip-z,0),var(--fa-flip-angle,-180deg))}}@keyframes fa-flip{50%{-webkit-transform:rotate3d(var(--fa-flip-x,0),var(--fa-flip-y,1),var(--fa-flip-z,0),var(--fa-flip-angle,-180deg));transform:rotate3d(var(--fa-flip-x,0),var(--fa-flip-y,1),var(--fa-flip-z,0),var(--fa-flip-angle,-180deg))}}@-webkit-keyframes fa-shake{0%{-webkit-transform:rotate(-15deg);transform:rotate(-15deg)}4%{-webkit-transform:rotate(15deg);transform:rotate(15deg)}24%,8%{-webkit-transform:rotate(-18deg);transform:rotate(-18deg)}12%,28%{-webkit-transform:rotate(18deg);transform:rotate(18deg)}16%{-webkit-transform:rotate(-22deg);transform:rotate(-22deg)}20%{-webkit-transform:rotate(22deg);transform:rotate(22deg)}32%{-webkit-transform:rotate(-12deg);transform:rotate(-12deg)}36%{-webkit-transform:rotate(12deg);transform:rotate(12deg)}100%,40%{-webkit-transform:rotate(0);transform:rotate(0)}}@keyframes fa-shake{0%{-webkit-transform:rotate(-15deg);transform:rotate(-15deg)}4%{-webkit-transform:rotate(15deg);transform:rotate(15deg)}24%,8%{-webkit-transform:rotate(-18deg);transform:rotate(-18deg)}12%,28%{-webkit-transform:rotate(18deg);transform:rotate(18deg)}16%{-webkit-transform:rotate(-22deg);transform:rotate(-22deg)}20%{-webkit-transform:rotate(22deg);transform:rotate(22deg)}32%{-webkit-transform:rotate(-12deg);transform:rotate(-12deg)}36%{-webkit-transform:rotate(12deg);transform:rotate(12deg)}100%,40%{-webkit-transform:rotate(0);transform:rotate(0)}}@-webkit-keyframes fa-spin{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes fa-spin{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}.fa-rotate-90{-webkit-transform:rotate(90deg);transform:rotate(90deg)}.fa-rotate-180{-webkit-transform:rotate(180deg);transform:rotate(180deg)}.fa-rotate-270{-webkit-transform:rotate(270deg);transform:rotate(270deg)}.fa-flip-horizontal{-webkit-transform:scale(-1,1);transform:scale(-1,1)}.fa-flip-vertical{-webkit-transform:scale(1,-1);transform:scale(1,-1)}.fa-flip-both,.fa-flip-horizontal.fa-flip-vertical{-webkit-transform:scale(-1,-1);transform:scale(-1,-1)}.fa-rotate-by{-webkit-transform:rotate(var(--fa-rotate-angle,none));transform:rotate(var(--fa-rotate-angle,none))}.fa-stack{display:inline-block;vertical-align:middle;height:2em;position:relative;width:2.5em}.fa-stack-1x,.fa-stack-2x{bottom:0;left:0;margin:auto;position:absolute;right:0;top:0;z-index:var(--fa-stack-z-index,auto)}.svg-inline--fa.fa-stack-1x{height:1em;width:1.25em}.svg-inline--fa.fa-stack-2x{height:2em;width:2.5em}.fa-inverse{color:var(--fa-inverse,#fff)}.fa-sr-only,.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.fa-sr-only-focusable:not(:focus),.sr-only-focusable:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.svg-inline--fa .fa-primary{fill:var(--fa-primary-color,currentColor);opacity:var(--fa-primary-opacity,1)}.svg-inline--fa .fa-secondary{fill:var(--fa-secondary-color,currentColor);opacity:var(--fa-secondary-opacity,.4)}.svg-inline--fa.fa-swap-opacity .fa-primary{opacity:var(--fa-secondary-opacity,.4)}.svg-inline--fa.fa-swap-opacity .fa-secondary{opacity:var(--fa-primary-opacity,1)}.svg-inline--fa mask .fa-primary,.svg-inline--fa mask .fa-secondary{fill:#000}.fa-duotone.fa-inverse,.fad.fa-inverse{color:var(--fa-inverse,#fff)}</style><link rel="canonical" href="https://www.ntia.gov/">
+<link rel="shortlink" href="https://www.ntia.gov/">
+<meta name="Generator" content="Drupal 9 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" type="image/vnd.microsoft.icon">
+
+			<title>Home Page | National Telecommunications and Information Administration</title>
+			<link rel="stylesheet" media="all" href="/sites/default/files/css/css_odZtT9SRBcIJaHbhPWsm9RPFI0J5ctBb1AjT6DUaMPM.css">
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_ocf1cCZbgXtOHxbrpVpMMEPkQDb_Lwv9yq4wt7mel1E.css">
+<link rel="stylesheet" media="all" href="https://kit.fontawesome.com/6d2637ae52.js">
+
+				<script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" defer="" crossorigin="anonymous"></script>
+<script src="https://use.fontawesome.com/releases/v6.1.0/js/v4-shims.js" defer="" crossorigin="anonymous"></script>
+</head>
+				<body class="path-frontpage page-node-type-page">
+
+					<a href="#main-content" class="visually-hidden focusable">
+						Skip to main content
+					</a>
+					
+					  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+	<section class="usa-banner">
+		<div class="usa-banner">
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img class="usa-banner__header-flag" src="/themes/custom/ntia_uswds/assets/img/us_flag_small.png" alt="U.S. flag">
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto">
+          <p class="usa-banner__header-text">An official website of the United States government</p>
+          <p class="usa-banner__header-action" aria-hidden="true">Here’s how you know</p>
+        </div>
+        <button class="usa-accordion__button usa-banner__button" aria-expanded="false" aria-controls="gov-banner">
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+    <div class="usa-banner__content usa-accordion__content" id="gov-banner" hidden="">
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/themes/custom/ntia_uswds/assets/img/icon-dot-gov.svg" alt="Dot gov">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The .gov means it’s official.</strong>
+            </p>
+            <p>
+              Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/themes/custom/ntia_uswds/assets/img/icon-https.svg" alt="Https">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The site is secure.</strong>
+            </p>
+            <p>
+              The <strong>https://</strong> ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+	</section>
+
+<div class="usa-overlay"></div>
+
+<header class="usa-header usa-header--extended" id="header" role="banner">
+	
+
+	
+		<div class="usa-navbar">
+	<div class="region region-header">
+		<div class="usa-logo with-seal">
+			<div class="grid-container ntia-region-custom-header column-reverse">
+				<div class="grid-row">
+					<div class="grid-col-fill">
+						<div class="ntia-header-ident"><div class="usa-logo" id="logo">
+	<div class="grid-row">
+		<div class="grid-col-4 mobile-lg:grid-col-2 text-center">
+			<img class="logo-image" src="/themes/custom/ntia_uswds/img/ntia-logo-wht.svg" alt="Home">
+
+
+		</div>
+		<div class="grid-col-12 mobile-lg:grid-col-10 name-slogan">
+			<h2 class="logo-site-name-h2">
+				<a class="logo-site-name" href="/">National Telecommunications and Information Administration</a>
+			</h2>
+			<h3 class="logo-site-slogan">United States Department of Commerce</h3>
+
+
+		</div>
+
+	</div>
+</div>
+</div>
+					</div>
+					<div class="desktop:display-inline display-none">
+						<div class="ntia-header-search">
+							<div class="ntia-header-search-vertical"><div id="block-searchgov" class="block block-block-content block-block-contentd0101c3b-66b3-482e-ba00-fc2c8d01387b">
+  
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><form accept-charset="UTF-8" action="https://search.usa.gov/search" class="usasearch-search-block-form-desktop usa-form-large" data-drupal-form-fields="doc_main_query" data-drupal-selector="usasearch-search-block-form-2" data-once="form-updated" id="usasearch-search-block-form--2" method="GET" role="search" style=" 
+    display: flex;
+    align-items: flex-end;
+    height: 2.5rem;
+">
+<div class="js-form-item form-item js-form-type-search form-item-query js-form-item-query form-no-label" style="
+    margin-right: 0.25em;
+"><label class="visually-hidden" for="doc_main_query">Search</label> <input aria-autocomplete="list" aria-haspopup="" autocomplete="off" class="usagov-search-autocomplete form-search" data-drupal-selector="edit-query" id="doc_main_query" maxlength="128" name="query" placeholder="Search" size="60" style="
+    width: 100%;
+    height: 2.5rem;
+    /* margin-right: 0.5em; */
+    /* margin: 0; */
+" title="Enter the terms you wish to search for." type="search" value=""></div>
+<input data-drupal-selector="edit-affiliate" name="affiliate" type="hidden" value="ntia"><div class="form-actions js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions--2" style="
+    max-height: 100%;
+"><button class="usa-button js-form-submit form-submit" data-drupal-selector="edit-submit" id="edit-submit--2" style="
+    max-height: 100%;
+    height: 2.5rem;
+    margin: 0;
+    padding-left: 1em;
+    padding-right: 1em;
+" type="submit"><span class="desktop:display-inline display-none">Search</span></button></div>
+</form>
+</div>
+      
+  </div>
+</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div>
+                        <button class="usa-menu-btn">Menu</button>
+		</div>
+	</div>
+</div>
+
+
+
+		<nav class="usa-nav" role="navigation">
+							<div class="usa-nav__inner">
+				
+				<button class="usa-nav__close">
+					<img src="themes/custom/ntia_uswds/img/close.svg" alt="close">
+				</button>
+
+									<div class="usa-nav-mobile">
+						
+					</div>
+				
+									<div class="usa-nav-desktop">
+					
+											  <div class="region region-primary-menu">
+    
+
+	
+	
+					<ul class="usa-nav__primary usa-accordion">
+			
+											<li class="usa-nav__primary-item  ">
+
+															<button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="megamenu-1">
+									<span>About Us</span>
+								</button>
+							
+																
+	
+						<ul id="megamenu-1" class="usa-nav__submenu " hidden="">
+
+					
+				
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/page/about-ntia">
+									<span>About Us</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/about/offices">
+									<span>NTIA Offices</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/ntia-employment-opportunities">
+									<span>Careers at NTIA</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/page/ntia-internship-program">
+									<span>Internships</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/contact">
+									<span>Contact Us</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/45-year-anniversary">
+									<span>45 Years of NTIA</span>
+								</a>
+							
+						</li>
+									</ul>
+					
+							
+						</li>
+											<li class="usa-nav__primary-item  ">
+
+															<button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="megamenu-2">
+									<span>Key Issues</span>
+								</button>
+							
+																
+	
+						<ul id="megamenu-2" class="usa-nav__submenu " hidden="">
+
+					
+				
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/issues/artificial-intelligence">
+									<span>Artificial Intelligence</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/category/high-speed-internet">
+									<span>High Speed Internet</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/category/ict-supply-chain">
+									<span>ICT Supply Chain</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/category/internet-policy">
+									<span>Internet Policy</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/category/mobile-app-competition">
+									<span>Mobile App Competiton</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/issues/national-spectrum-strategy">
+									<span>National Spectrum Strategy</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/category/public-safety">
+									<span>Public Safety</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/category/spectrum-management">
+									<span>Spectrum Management</span>
+								</a>
+							
+						</li>
+									</ul>
+					
+							
+						</li>
+											<li class="usa-nav__primary-item  ">
+
+															<button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="megamenu-3">
+									<span>Funding Programs</span>
+								</button>
+							
+																
+	
+						<ul id="megamenu-3" class="usa-nav__submenu " hidden="">
+
+					
+				
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/page/tribal-broadband-connectivity-program/notice-funding-opportunity-2">
+									<span>Tribal Broadband Connectivity Program Round 2 (2023) </span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/page/innovation-fund">
+									<span>Wireless Innovation Fund</span>
+								</a>
+							
+						</li>
+									</ul>
+					
+							
+						</li>
+											<li class="usa-nav__primary-item  ">
+
+															<button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="megamenu-4">
+									<span>News</span>
+								</button>
+							
+																
+	
+						<ul id="megamenu-4" class="usa-nav__submenu " hidden="">
+
+					
+				
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/newsroom">
+									<span>Newsroom</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/newsroom?type=blogs">
+									<span>Blog</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/newsroom?type=press_releases">
+									<span>Press Releases</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/newsroom?type=speeches">
+									<span>Speech/Testimony</span>
+								</a>
+							
+						</li>
+									</ul>
+					
+							
+						</li>
+											<li class="usa-nav__primary-item  ">
+
+							
+															<a href="/topics/data-central" class="usa-nav__link">
+									<span>Data Central</span>
+								</a>
+							
+						</li>
+											<li class="usa-nav__primary-item  ">
+
+															<button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="megamenu-6">
+									<span>Publications</span>
+								</button>
+							
+																
+	
+						<ul id="megamenu-6" class="usa-nav__submenu " hidden="">
+
+					
+				
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/publications?type=reports&amp;tid=All">
+									<span>Reports</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/publications?type=notices&amp;tid=All">
+									<span>Federal Register Notices</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/topics/data-central">
+									<span>Digital Nation Reports</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/publications?type=filings&amp;tid=All">
+									<span>FCC Filings</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/publications/redbook-manual">
+									<span>Redbook</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="https://its.ntia.gov/publications/advanced-search.aspx">
+									<span>Search Institute for Telecommunication Sciences (ITS) technical publications</span>
+								</a>
+							
+						</li>
+											<li class=" usa-nav__submenu-item ">
+
+							
+															<a href="/publications?type=other_publications&amp;tid=All">
+									<span>Other Publications</span>
+								</a>
+							
+						</li>
+									</ul>
+					
+							
+						</li>
+									</ul>
+					
+
+
+
+  </div>
+
+					
+					
+										</div>
+				
+								</div>
+					</nav>
+
+		
+</header>
+
+
+
+
+<div class="grid-container-fluid">
+  <div class="views-element-container"><div class="view view-slideshow view-id-slideshow view-display-id-slideshow_block js-view-dom-id-6027902143e59de1a146b221a0af6f2a98708f03340a6864678d2e0cd92b0aa9">
+  
+    
+      
+      <div class="view-content">
+        <div class="skin-default">
+    
+    <div id="views_slideshow_cycle_main_slideshow-slideshow_block" class="views_slideshow_cycle_main views_slideshow_main viewsSlideshowCycle-processed">
+    <div id="views_slideshow_cycle_teaser_section_slideshow-slideshow_block" class="views_slideshow_cycle_teaser_section" style="position: relative; width: 1280px; height: 354.078px;">
+     <div id="views_slideshow_cycle_div_slideshow-slideshow_block_0" class="views_slideshow_cycle_slide views_slideshow_slide views-row-1 views-row-odd" style="position: absolute; top: 0px; left: 0px; z-index: 5; opacity: 1;">
+      <div class="views-row views-row-0 views-row-odd views-row-first slide-show-row">
+  
+<a href="https://internetforall.gov/news-media/biden-harris-administration-announces-state-allocations-4245-billion-high-speed-internet" target="_blank">
+
+
+  <div class="views-field views-field-field-home-slideshow-image"><div class="field-content">  <img src="/sites/default/files/2023-06/funding_allocations_announced_1.png" width="2120" height="550" alt="State Allocations for $42.45 Billion High-Speed Internet Grant Program" loading="lazy" typeof="foaf:Image">
+
+</div></div>  <div class="views-field views-field-field-slideshow-title slideshow-title"><div class="field-content">Just Announced: State Allocations for $42.45 Billion High-Speed Internet Grant Program</div></div>
+</a>
+
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_slideshow-slideshow_block_1" class="views_slideshow_cycle_slide views_slideshow_slide views-row-2 views_slideshow_cycle_hidden views-row-even" style="position: absolute; top: 0px; left: 0px; display: none; z-index: 4; opacity: 0;">
+      <div class="views-row views-row-1 views-row-even slide-show-row">
+  
+<a href="/federal-register-notice/2023/introduction-accountable-measures-regarding-access-personal" target="_blank">
+
+
+  <div class="views-field views-field-field-home-slideshow-image"><div class="field-content">  <img src="/sites/default/files/2023-05/my_project-1_4.jpg" width="2300" height="450" alt="NTIA Seeks Comment on Accountable Measures Regarding Access to Personal Information of .us Registrants" loading="lazy" typeof="foaf:Image">
+
+</div></div>  <div class="views-field views-field-field-slideshow-title slideshow-title"><div class="field-content">NTIA Seeks Comment on Accountable Measures Regarding Access to Personal Information of .us Registrants</div></div>
+</a>
+
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_slideshow-slideshow_block_2" class="views_slideshow_cycle_slide views_slideshow_slide views-row-3 views_slideshow_cycle_hidden views-row-odd" style="position: absolute; top: 0px; left: 0px; display: none; z-index: 3; opacity: 0;">
+      <div class="views-row views-row-2 views-row-odd slide-show-row">
+  
+<a href="/45" target="_blank">
+
+
+  <div class="views-field views-field-field-home-slideshow-image"><div class="field-content">  <img src="/sites/default/files/2023-05/45_years_of_ntia-1_3.jpg" width="2300" height="350" alt="A Walk Through the History of the Agency" loading="lazy" typeof="foaf:Image">
+
+</div></div>  <div class="views-field views-field-field-slideshow-title slideshow-title"><div class="field-content">A Walk Through the History of the Agency</div></div>
+</a>
+
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_slideshow-slideshow_block_3" class="views_slideshow_cycle_slide views_slideshow_slide views-row-4 views_slideshow_cycle_hidden views-row-even" style="position: absolute; top: 0px; left: 0px; display: none; z-index: 2; opacity: 0;">
+      <div class="views-row views-row-3 views-row-even slide-show-row">
+  
+<a href="/press-release/2023/biden-harris-administration-launches-15-billion-innovation-fund-develop-more" target="_blank">
+
+
+  <div class="views-field views-field-field-home-slideshow-image"><div class="field-content">  <img src="/sites/default/files/2023-04/innovation_fund_rfc_placeholder_jpg_3.jpg" width="1200" height="350" alt="NTIA just launched the Notice of Funding Opportunity for the Wireless Innovation Fund: Click Here to learn more" loading="lazy" typeof="foaf:Image">
+
+</div></div>  <div class="views-field views-field-field-slideshow-title slideshow-title"><div class="field-content">NTIA just launched the Notice of Funding Opportunity for the Wireless Innovation Fund: Click Here to learn more</div></div>
+</a>
+
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_slideshow-slideshow_block_4" class="views_slideshow_cycle_slide views_slideshow_slide views-row-5 views_slideshow_cycle_hidden views-row-odd" style="position: absolute; top: 0px; left: 0px; display: none; z-index: 1; opacity: 0;">
+      <div class="views-row views-row-4 views-row-odd views-row-last slide-show-row">
+  
+<a href="/issues/national-spectrum-strategy/listening-session" target="_blank">
+
+
+  <div class="views-field views-field-field-home-slideshow-image"><div class="field-content">  <img src="/sites/default/files/2023-04/spectrum.jpg" width="1200" height="350" alt="Did you miss the National Spectrum Strategy Listening Sessions? Click here to watch it now" loading="lazy" typeof="foaf:Image">
+
+</div></div>  <div class="views-field views-field-field-slideshow-title slideshow-title"><div class="field-content">Did you miss the National Spectrum Strategy Listening Sessions? Click here to watch it now</div></div>
+</a>
+
+</div>
+
+  </div>
+
+  </div>
+
+</div>
+
+
+        </div>
+
+    </div>
+  
+          </div>
+</div>
+
+</div>
+
+
+<main class="main-content usa-layout-docs usa-section " role="main">
+	<a id="main-content" tabindex="-1"></a>
+	
+	<div class="grid-container">
+
+					<div class="grid-row">
+				
+			</div>
+
+			<div class="">
+				  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback="" class="hidden"></div>
+
+  </div>
+
+			</div>
+
+								
+		<div class="grid-row grid-gap">
+			
+			<div class="usa-layout-docs__main desktop:grid-col-fill">
+				  <div class="region region-content">
+    <div id="block-ntia-uswds-content" class="block block-system block-system-main-block">
+  
+    
+      
+<article data-history-node-id="1" role="article" about="/home" typeof="schema:WebPage" class="node node--type-page node--view-mode-full">
+
+  
+      <span property="schema:name" content="Home Page" class="rdf-meta hidden"></span>
+
+
+  
+  <div class="node__content">
+    
+  </div>
+
+</article>
+
+  </div>
+<div class="views-element-container news-block news-block-home padding-105 block block-views block-views-blocknews-block-1" id="block-views-block-news-block-1">
+  
+      <h2><span>News and Publications</span></h2>
+    
+      <div><div class="view view-news view-id-news view-display-id-block_1 js-view-dom-id-dc3c1258f5d059b30fee032c8162ba0f5d4b9ba0b2a2e13f0f85e56cdedb1130">
+  
+    
+      
+      <div class="view-content">
+          <div class="views-row"><div class="views-field views-field-title"><h2 class="field-content"><a href="/fcc-filing/2023/ntia-comments-fcc-proceeding-upper-12-ghz-band" hreflang="en">NTIA Comments in FCC Proceeding on the Upper 12 GHz Band</a></h2></div><div class="views-field views-field-nothing"><span class="field-content"><span class="views-created-dot-type--created">August 10, 2023</span> <span class="views-created-dot-type--type">FCC Filing</span></span></div></div>
+    <div class="views-row"><div class="views-field views-field-title"><h2 class="field-content"><a href="/press-release/2023/biden-harris-administration-awards-first-grants-wireless-innovation-fund" hreflang="en">Biden-Harris Administration Awards First Grants from Wireless Innovation Fund</a></h2></div><div class="views-field views-field-nothing"><span class="field-content"><span class="views-created-dot-type--created">August 8, 2023</span> <span class="views-created-dot-type--type">Press Release</span></span></div></div>
+    <div class="views-row"><div class="views-field views-field-title"><h2 class="field-content"><a href="/press-release/2023/us-secretary-commerce-gina-raimondo-announces-onshoring-broadband-electronics" hreflang="en">U.S. Secretary of Commerce Gina Raimondo Announces Onshoring of Broadband Electronics Equipment </a></h2></div><div class="views-field views-field-nothing"><span class="field-content"><span class="views-created-dot-type--created">August 3, 2023</span> <span class="views-created-dot-type--type">Press Release</span></span></div></div>
+
+    </div>
+  
+            <div class="view-footer">
+      <h3><a href="/newsroom">View all news</a></h3>
+    </div>
+    </div>
+</div>
+
+  </div>
+<div id="block-footercss-2" class="block block-block-content block-block-content9b7dfe56-b525-4e27-94a2-e40bd7857d83">
+  
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+.views_slideshow_cycle_main .field-content img { max-height: 350px }
+.views_slideshow_cycle_main .views_slideshow_cycle_slide {
+height: auto !important;
+}
+@media only screen and (max-width: 768px) {
+  .slideshow-title {
+    position: unset !important;
+  }
+  .views-field-field-home-slideshow-image {
+    background-color: #162d51 !important;
+  }
+  .path-frontpage .main-content {
+    padding-top: 0 !important;
+  }
+.views_slideshow_cycle_main .views_slideshow_cycle_teaser_section {
+height: auto !important;
+    min-height: 150px;
+}
+}
+
+/*--><!]]>*/
+</style></div>
+      
+  </div>
+
+  </div>
+
+			</div>
+			
+					</div>
+	</div>
+
+
+		<div class="light-grey-bg">
+		<div class="grid-container">
+			<div id="block-featuredinitiativesrebuild" class="ntia-featured-incentives-block block block-block-content block-block-content0fa0a6fb-6663-48e0-a122-b43e89c96bfd">
+  
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><h2>&nbsp;</h2>
+
+<div class="grid-row flex-align-center">
+<div class="tablet:grid-col text-center">
+<div class="featured-incentive-box"><a href="https://internetforall.gov"><img alt="Internet for All" class="padding-2" src="/themes/custom/ntia_uswds/img/ntia_ifa-logo-no-tag_blue5.svg"> </a></div>
+</div>
+
+<div class="tablet:grid-col text-center">
+<div class="featured-incentive-box"><a href="https://broadbandusa.ntia.gov"><img alt="BroadbandUSA" class="padding-2" src="/themes/custom/ntia_uswds/img/bbusa_newlogoversion1_250trans.gif"> </a></div>
+</div>
+
+<div class="tablet:grid-col text-center">
+<div class="featured-incentive-box"><a href="https://its.ntia.gov"><img alt="Institute for Telecommunication Sciences" class="padding-2" src="/themes/custom/ntia_uswds/img/ITSlogoOnly400.png"> </a></div>
+</div>
+
+<div class="tablet:grid-col text-center">
+<div class="featured-incentive-box"><a href="https://cscrip.ntia.gov"><img alt="C-SCRIP" class="padding-2" src="/themes/custom/ntia_uswds/img/c_scrip_take_3.png"> </a></div>
+</div>
+
+<div class="tablet:grid-col text-center">
+<div class="featured-incentive-box"><a href="https://5gchallenge.ntia.gov"><img alt="5G Challenge" class="padding-2" src="/themes/custom/ntia_uswds/img/5g_line_black_bluechallenge_mod-250x116.png"> </a></div>
+</div>
+</div>
+</div>
+      
+  </div>
+
+		</div>
+	</div>
+	<div class="grid-container">
+		<div id="block-whowearerebuild" class="ntia-who-we-are block block-block-content block-block-content6f846f0c-9f1b-4d1a-bf7c-41d126f4b39d">
+  
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="grid-container-fluid">
+<div class="grid-row">
+<div class="display-none tablet:display-block grid-col-fill text-center"><img alt="Who We Are" src="/themes/custom/ntia_uswds/img/homepage_who we are (smaller image).jpeg"></div>
+
+<div class="grid-col-fill text-left">
+<h2>NTIA</h2>
+
+<h3>Who we are</h3>
+
+<p>NTIA is the Executive Branch agency that is principally responsible for advising the President on telecommunications and information policy issues. NTIA’s programs and policymaking focus largely on expanding broadband Internet access and adoption in America, expanding the use of spectrum by all users, and ensuring that the Internet remains an engine for continued innovation and economic growth.</p>
+</div>
+</div>
+</div>
+</div>
+      
+  </div>
+
+
+	</div>
+	<div class="grid-container">
+		<div id="block-redbookdatacentralusfreqspecallocchart" class="ntia-suppliment-objects-block padding-105 block block-block-content block-block-content002652a8-d3d9-459d-ac3b-5883ecff343a">
+  
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="grid-container-fluid">
+  <div class="grid-row">
+    <div class="tablet:grid-col text-center">
+      <a href="/page/2011/manual-regulations-and-procedures-federal-radio-frequency-management-redbook">
+        <div class="ntia-suppliment-objects">
+          <div>
+            <img src="/themes/custom/ntia_uswds/img/icon_redbook.png" alt="Redbook"></div>
+          <h3 class="text-align-center">Redbook</h3>
+          <p class="text-align-center">Manual of Regulations and Procedures for Federal Radio Frequency Management</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="tablet:grid-col text-center">
+      <a href="/topics/data-central">
+        <div class="ntia-suppliment-objects">
+          <div>
+            <img src="/themes/custom/ntia_uswds/img/icon_data_central.png" alt="Data Central"></div>
+          <h3 class="text-align-center">Data Central</h3>
+          <p class="text-align-center">Data and analysis on computer and Internet use in the United States</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="tablet:grid-col text-center">
+      <a href="/page/2011/united-states-frequency-allocation-chart">
+        <div class="ntia-suppliment-objects">
+          <div>
+            <img src="/themes/custom/ntia_uswds/img/icon_us_frequency_spectrum_allocation_chart.png" alt="Spectrum Chart"></div>
+          <h3 class="text-align-center">U.S. Frequency Spectrum Allocation Chart</h3>
+        </div>
+      </a>
+    </div>
+  </div>
+</div></div>
+      
+  </div>
+
+	</div>
+
+
+</main>
+<footer class="usa-footer usa-footer--big" role="contentinfo">
+	<div class="grid-container usa-footer__return-to-top">
+		<a href="#">Return to top</a>
+	</div>
+
+	
+			<div class="usa-footer__secondary-section">
+			<div class="grid-container">
+				<div class="grid-row grid-gap">
+											<div class="usa-footer__logo grid-row mobile-lg:grid-col-6 mobile-lg:grid-gap-2">
+
+							
+																	<div class="mobile-lg:grid-col-3 text-right">
+										<img class="usa-footer__logo-img" src="/themes/custom/ntia_uswds//img/NTIAlogo-official.svg" alt="Agency logo">
+									</div>
+								
+																	<div class="mobile-lg:grid-col-9">
+										<h3 class="usa-footer__logo-heading">National Telecommunications and Information Administration</h3>
+									</div>
+								
+								
+						</div>
+
+													<div class="usa-footer__contact-links desktop:grid-col-6">
+																	<div class="usa-footer__social-links grid-row grid-gap-1">
+																					<div class="grid-col-auto">
+												<a class="usa-social-link usa-social-link--facebook ext" href="https://www.facebook.com/ntiagov" data-extlink="" rel="noreferrer">
+													<span>Facebook</span>
+												<svg focusable="false" class="ext" role="img" aria-label="(link is external)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 40"><metadata><sfw xmlns="http://ns.adobe.com/SaveForWeb/1.0/"><slicesourcebounds y="-8160" x="-8165" width="16389" height="16384" bottomleftorigin="true"></slicesourcebounds><optimizationsettings><targetsettings targetsettingsid="0" fileformat="PNG24Format"><png24format transparency="true" filtered="false" interlaced="false" nomattecolor="false" mattecolor="#FFFFFF"></png24format></targetsettings></optimizationsettings></sfw></metadata><title>(link is external)</title><path d="M48 26c-1.1 0-2 0.9-2 2v26H10V18h26c1.1 0 2-0.9 2-2s-0.9-2-2-2H8c-1.1 0-2 0.9-2 2v40c0 1.1 0.9 2 2 2h40c1.1 0 2-0.9 2-2V28C50 26.9 49.1 26 48 26z"></path><path d="M56 6H44c-1.1 0-2 0.9-2 2s0.9 2 2 2h7.2L30.6 30.6c-0.8 0.8-0.8 2 0 2.8C31 33.8 31.5 34 32 34s1-0.2 1.4-0.6L54 12.8V20c0 1.1 0.9 2 2 2s2-0.9 2-2V8C58 6.9 57.1 6 56 6z"></path></svg></a>
+											</div>
+										
+																					<div class="grid-col-auto">
+												<a class="usa-social-link usa-social-link--twitter ext" href="https://www.twitter.com/ntiagov" data-extlink="" rel="noreferrer">
+													<span>Twitter</span>
+												<svg focusable="false" class="ext" role="img" aria-label="(link is external)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 40"><metadata><sfw xmlns="http://ns.adobe.com/SaveForWeb/1.0/"><slicesourcebounds y="-8160" x="-8165" width="16389" height="16384" bottomleftorigin="true"></slicesourcebounds><optimizationsettings><targetsettings targetsettingsid="0" fileformat="PNG24Format"><png24format transparency="true" filtered="false" interlaced="false" nomattecolor="false" mattecolor="#FFFFFF"></png24format></targetsettings></optimizationsettings></sfw></metadata><title>(link is external)</title><path d="M48 26c-1.1 0-2 0.9-2 2v26H10V18h26c1.1 0 2-0.9 2-2s-0.9-2-2-2H8c-1.1 0-2 0.9-2 2v40c0 1.1 0.9 2 2 2h40c1.1 0 2-0.9 2-2V28C50 26.9 49.1 26 48 26z"></path><path d="M56 6H44c-1.1 0-2 0.9-2 2s0.9 2 2 2h7.2L30.6 30.6c-0.8 0.8-0.8 2 0 2.8C31 33.8 31.5 34 32 34s1-0.2 1.4-0.6L54 12.8V20c0 1.1 0.9 2 2 2s2-0.9 2-2V8C58 6.9 57.1 6 56 6z"></path></svg></a>
+											</div>
+										
+																					<div class="grid-col-auto">
+												<a class="usa-social-link usa-social-link--youtube ext" href="https://www.youtube.com/ntiagov" data-extlink="" rel="noreferrer">
+													<span>YouTube</span>
+												<svg focusable="false" class="ext" role="img" aria-label="(link is external)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 40"><metadata><sfw xmlns="http://ns.adobe.com/SaveForWeb/1.0/"><slicesourcebounds y="-8160" x="-8165" width="16389" height="16384" bottomleftorigin="true"></slicesourcebounds><optimizationsettings><targetsettings targetsettingsid="0" fileformat="PNG24Format"><png24format transparency="true" filtered="false" interlaced="false" nomattecolor="false" mattecolor="#FFFFFF"></png24format></targetsettings></optimizationsettings></sfw></metadata><title>(link is external)</title><path d="M48 26c-1.1 0-2 0.9-2 2v26H10V18h26c1.1 0 2-0.9 2-2s-0.9-2-2-2H8c-1.1 0-2 0.9-2 2v40c0 1.1 0.9 2 2 2h40c1.1 0 2-0.9 2-2V28C50 26.9 49.1 26 48 26z"></path><path d="M56 6H44c-1.1 0-2 0.9-2 2s0.9 2 2 2h7.2L30.6 30.6c-0.8 0.8-0.8 2 0 2.8C31 33.8 31.5 34 32 34s1-0.2 1.4-0.6L54 12.8V20c0 1.1 0.9 2 2 2s2-0.9 2-2V8C58 6.9 57.1 6 56 6z"></path></svg></a>
+											</div>
+										
+																					<div class="grid-col-auto">
+												<a class="usa-social-link usa-social-link--rss" href="https://ntia.gov/rss.xml">
+													<span>RSS</span>
+												</a>
+											</div>
+																			</div>
+																								<address class="usa-footer__address">
+									<div class="usa-footer__contact-info grid-row grid-gap">
+										
+																			</div>
+								</address>
+							</div>
+						
+					</div>
+				
+									<div class="grid-container">
+						<div class="grid-row grid-gap">
+							<div class="grid-col-fill">
+								  <div class="region region-footer-secondary">
+    <div id="block-test" class="block block-block-content block-block-content37be2276-a00c-46d7-a9fe-60908baeb7d1">
+  
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><h3 class="text-align-center">Contact Us</h3>
+
+<p class="text-align-center">Website owner: Office of Public Affairs, please contact <a href="mailto:press@ntia.gov" class="mailto" data-extlink="">press@ntia.gov<svg focusable="false" class="mailto" role="img" aria-label="(link sends email)" xmlns="http://www.w3.org/2000/svg" viewBox="0 10 70 20"><metadata><sfw xmlns="http://ns.adobe.com/SaveForWeb/1.0/"><slicesourcebounds y="-8160" x="-8165" width="16389" height="16384" bottomleftorigin="true"></slicesourcebounds><optimizationsettings><targetsettings targetsettingsid="0" fileformat="PNG24Format"><png24format transparency="true" filtered="false" interlaced="false" nomattecolor="false" mattecolor="#FFFFFF"></png24format></targetsettings></optimizationsettings></sfw></metadata><title>(link sends email)</title><path d="M56 14H8c-1.1 0-2 0.9-2 2v32c0 1.1 0.9 2 2 2h48c1.1 0 2-0.9 2-2V16C58 14.9 57.1 14 56 14zM50.5 18L32 33.4 13.5 18H50.5zM10 46V20.3l20.7 17.3C31.1 37.8 31.5 38 32 38s0.9-0.2 1.3-0.5L54 20.3V46H10z"></path></svg></a>.<br>
+For questions or comments about this website, please contact <a href="mailto:websitecomments@ntia.gov" class="mailto" data-extlink="">websitecomments@ntia.gov<svg focusable="false" class="mailto" role="img" aria-label="(link sends email)" xmlns="http://www.w3.org/2000/svg" viewBox="0 10 70 20"><metadata><sfw xmlns="http://ns.adobe.com/SaveForWeb/1.0/"><slicesourcebounds y="-8160" x="-8165" width="16389" height="16384" bottomleftorigin="true"></slicesourcebounds><optimizationsettings><targetsettings targetsettingsid="0" fileformat="PNG24Format"><png24format transparency="true" filtered="false" interlaced="false" nomattecolor="false" mattecolor="#FFFFFF"></png24format></targetsettings></optimizationsettings></sfw></metadata><title>(link sends email)</title><path d="M56 14H8c-1.1 0-2 0.9-2 2v32c0 1.1 0.9 2 2 2h48c1.1 0 2-0.9 2-2V16C58 14.9 57.1 14 56 14zM50.5 18L32 33.4 13.5 18H50.5zM10 46V20.3l20.7 17.3C31.1 37.8 31.5 38 32 38s0.9-0.2 1.3-0.5L54 20.3V46H10z"></path></svg></a>.</p>
+
+<p class="text-align-center">National Telecommunications and Information Administration 1401 Constitution Ave., NW Washington, DC 20230</p>
+
+<p class="text-align-center"><a href="https://www.commerce.gov">commerce.gov</a> | <a href="/page/2011/ntia-privacy-policy">Privacy Policy</a> | <a href="/web-policies">Web Policies</a> | <a href="/page/2011/information-quality-guidelines">Information Quality</a> | <a href="/page/2011/foia-information">FOIA</a> | <a href="/page/2011/about-ntias-web-site-accessibility-policy">Accessibility</a> | <a href="http://www.usa.gov">usa.gov</a></p>
+</div>
+      
+  </div>
+
+  </div>
+
+							</div>
+						</div>
+					</div>
+							</div>
+		</div>
+	</footer>
+
+  </div>
+
+					
+					<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","scriptPath":null,"pathPrefix":"","currentPath":"node\/1","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"google_analytics":{"account":"G-H50FXLW992","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackColorbox":true,"trackDomainMode":2,"trackCrossDomains":["ntia.gov","ntia.doc.gov","spectrum.gov"]},"data":{"extlink":{"extTarget":false,"extTargetNoOverride":false,"extNofollow":false,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"ext","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":".\\.gov|.\\.mil","extInclude":"","extCssExclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","mailtoClass":"mailto","mailtoLabel":"(link sends email)","extUseFontAwesome":false,"extIconPlacement":"append","extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","whitelistedDomains":[]}},"viewsSlideshowCycle":{"#views_slideshow_cycle_main_slideshow-slideshow_block":{"num_divs":5,"id_prefix":"#views_slideshow_cycle_main_","div_prefix":"#views_slideshow_cycle_div_","vss_id":"slideshow-slideshow_block","effect":"fade","transition_advanced":0,"timeout":5000,"speed":700,"delay":0,"sync":1,"random":0,"pause":1,"pause_on_click":0,"action_advanced":0,"start_paused":0,"remember_slide":0,"remember_slide_days":1,"pause_in_middle":0,"pause_when_hidden":0,"pause_when_hidden_type":"full","amount_allowed_visible":"","nowrap":0,"fixed_height":1,"items_per_slide":1,"items_per_slide_first":0,"items_per_slide_first_number":1,"wait_for_image_load":1,"wait_for_image_load_timeout":3000,"cleartype":0,"cleartypenobg":0,"advanced_options":"{}","advanced_options_choices":0,"advanced_options_entry":""}},"viewsSlideshow":{"slideshow-slideshow_block":{"methods":{"goToSlide":["viewsSlideshowSlideCounter","viewsSlideshowPager","viewsSlideshowCycle"],"nextSlide":["viewsSlideshowSlideCounter","viewsSlideshowPager","viewsSlideshowCycle"],"pause":["viewsSlideshowControls","viewsSlideshowCycle"],"play":["viewsSlideshowControls","viewsSlideshowCycle"],"previousSlide":["viewsSlideshowSlideCounter","viewsSlideshowPager","viewsSlideshowCycle"],"transitionBegin":["viewsSlideshowSlideCounter","viewsSlideshowPager"],"transitionEnd":[]},"paused":0}},"user":{"uid":0,"permissionsHash":"afc3668c74f04264091c4e481539349acf6bd53ee8227bb531739bb8b9d687f0"}}</script>
+<script src="/sites/default/files/js/js_INbTtB0dpfof4ZtVHGLAJi6-ZgXXxoZtMeJTUKQQNR8.js"></script>
+
+          <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.1/css/all.css" integrity="sha384-xxzQGERXS00kBmZW/6qxqJPyxW3UR0BPsL4c8ILaIWXva5kFi7TxkIIaMiKtqV1Q" crossorigin="anonymous">
+				
+</body></html>

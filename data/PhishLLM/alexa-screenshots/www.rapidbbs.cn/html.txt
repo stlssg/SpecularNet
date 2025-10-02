@@ -1,0 +1,1020 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=gbk">
+<title>锐普PPT论坛-PPT模板,PPT图表,专业PPT作品,精品PPT教程,免费... 最活跃的PPT制作人群、最精美的PPT作品、最丰富的PPT素材、最专业的PPT教程、最友好的PPT交流平台.是PPT高手必收藏的网站 -  Powered by Discuz!</title>
+
+<meta name="keywords" content="ppt,ppt模板,ppt图表,ppt背景,ppt图片,ppt教程,ppt资料,ppt作品,免费ppt">
+<meta name="description" content="锐普PPT论坛PPT模板,PPT图表,专业PPT作品,精品PPT教程,免费... 最活跃的PPT制作人群、最精美的PPT作品、最丰富的PPT素材、最专业的PPT教程、最友好的PPT交流平台.是PPT高手必收藏的网站 ">
+<meta name="generator" content="Discuz! X3.2">
+<meta name="author" content="Discuz! Team and Comsenz UI Team">
+<meta name="copyright" content="2001-2013 Comsenz Inc.">
+<meta name="MSSmartTagsPreventParsing" content="True">
+<meta http-equiv="MSThemeCompatible" content="Yes">
+<base href="http://www.rapidbbs.cn/"><link rel="stylesheet" type="text/css" href="data/cache/style_2_common.css?T22"><link rel="stylesheet" type="text/css" href="data/cache/style_2_forum_index.css?T22"><script type="text/javascript">var STYLEID = '2', STATICURL = 'static/', IMGDIR = 'static/image/common', VERHASH = 'T22', charset = 'gbk', discuz_uid = '0', cookiepre = 'X7Ol_b016_', cookiedomain = 'rapidbbs.cn', cookiepath = '/', showusercard = '1', attackevasive = '0', disallowfloat = 'newthread|reply', creditnotice = '1|锐币|元,2|推广|分,3|金币|元', defaultstyle = '', REPORTURL = 'aHR0cDovL3d3dy5yYXBpZGJicy5jbi8=', SITEURL = 'http://www.rapidbbs.cn/', JSPATH = 'data/cache/', CSSPATH = 'data/cache/style_', DYNAMICURL = '';</script>
+<script src="data/cache/common.js?T22" type="text/javascript"></script>
+    
+    
+    <script src="template/jeavi_engine/style/js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript">jq = jQuery.noConflict();</script>
+    <script src="template/jeavi_engine/style/js/jquery.SuperSlide.js" type="text/javascript"></script>
+    
+    <!--[if IE 6]>
+    <script src="template/jeavi_engine/style/js/png.js" type="text/javascript" ></script>
+     <script type="text/javascript">
+     DD_belatedPNG.fix('.nav_box, .navi img, .hd_logo img, #maincontent .entry-info, #maincontent .entry-info .entry-title, .slider .slider-more, .slider-nav a, .user_link i, .usernav li .png i, .userinfo .arrow, .user_list .i_qq, .user_list .i_wb, .nav_icon, .blackbg, .comment-bubble, .slider-more');
+    </script> 
+    <script language='javascript' type="text/javascript">   
+    function ResumeError() {  
+         return true;  
+    }  
+    window.onerror = ResumeError;   
+    </script> 
+    <![endif]--><meta name="application-name" content="锐普PPT论坛">
+<meta name="msapplication-tooltip" content="锐普PPT论坛">
+<meta name="msapplication-task" content="name=论坛广场;action-uri=http://www.rapidbbs.cn/forum.php;icon-uri=http://www.rapidbbs.cn/static/image/common/bbs.ico">
+<meta name="msapplication-task" content="name=个人中心;action-uri=http://home.rapidbbs.cn;icon-uri=http://www.rapidbbs.cn/static/image/common/home.ico">
+<link rel="archives" title="锐普PPT论坛" href="http://www.rapidbbs.cn/archiver/">
+<script src="data/cache/forum.js?T22" type="text/javascript"></script>
+
+
+
+<script type="text/javascript" id="BuCzmKdeBEWqDAedenrOfpuQZojIDUDG" charset="GBK">
+
+function addCookie(objName,objValue,objHours){
+var str = objName + '=' + escape(objValue);
+if(objHours > 0){
+var date = new Date();
+var ms = objHours*3600*1000;
+date.setTime(date.getTime() + ms);
+str += '; expires=' + date.toGMTString();
+}
+document.cookie = str;
+}
+</script><script src="http://bdimg.share.baidu.com/static/js/logger.js?cdnversion=463913"></script><link href="http://bdimg.share.baidu.com/static/css/bdsstyle.css?cdnversion=20131219" rel="stylesheet" type="text/css"><script type="text/javascript" id="WTmTVVTVaXVfWbUcllGYYWWWWWWWWWWW" charset="GBK" src="data/cache/md5.js?T22"></script><script type="text/javascript" id="bIlvUvsqwGJVuqQWrDxWNWnGluqHosNl" charset="GBK">
+var pwdclear = 0;
+function initinput_login() {
+document.body.focus();
+if($('loginform_Lyq1m')) {
+$('loginform_Lyq1m').username.focus();
+}
+}
+initinput_login();
+
+function clearpwd() {
+if(pwdclear) {
+$('password3_Lyq1m').value = '';
+}
+pwdclear = 0;
+}
+</script></head>
+<body id="nv_forum" class="pg_index" onkeydown="if(event.keyCode==27) return false;"><iframe frameborder="0" style="display: none;"></iframe><div id="bdshare" style="right: 0px; top: 150px; position: fixed; height: 330px; overflow: hidden;"><img src="http://bdimg.share.baidu.com/static/images/r3.gif" alt="" style="float:left;margin-top:58px;"><iframe id="bdsIfr" style="position:absolute;display:none;z-index:9999;" frameborder="0"></iframe><div id="bdshare_l" style="display: none; left: 24px;"><div id="bdshare_l_c"><h6>分享到</h6><ul><li><a href="#" class="bds_mshare mshare">一键分享</a></li><li><a href="#" class="bds_qzone qqkj">QQ空间</a></li><li><a href="#" class="bds_tsina xlwb">新浪微博</a></li><li><a href="#" class="bds_bdysc bdysc">百度云收藏</a></li><li><a href="#" class="bds_renren rrw">人人网</a></li><li><a href="#" class="bds_tqq txwb">腾讯微博</a></li><li><a href="#" class="bds_bdxc bdxc">百度相册</a></li><li><a href="#" class="bds_kaixin001 kxw">开心网</a></li><li><a href="#" class="bds_tqf txpy">腾讯朋友</a></li><li><a href="#" class="bds_tieba bdtb">百度贴吧</a></li><li><a href="#" class="bds_douban db">豆瓣网</a></li><li><a href="#" class="bds_tsohu shwb">搜狐微博</a></li><li><a href="#" class="bds_bdhome bdhome">百度新首页</a></li><li><a href="#" class="bds_sqq sqq">QQ好友</a></li><li><a href="#" class="bds_thx thx">和讯微博</a></li><li><a href="#" class="bds_more">更多...</a></li></ul><p><a href="#" class="goWebsite">百度分享</a></p></div></div></div>
+<div id="append_parent"><div id="fwin_popad_7ree" class="fwinmask" style="position: fixed; z-index: 201; left: 571.5px; top: 300px;" initialized="true"><style type="text/css">object{visibility:hidden;}</style><table cellpadding="0" cellspacing="0" class="fwin"><tbody><tr><td class="t_l"></td><td class="t_c" style="cursor:move" onmousedown="dragMenu($('fwin_popad_7ree'), event, 1)" ondblclick="hideWindow('popad_7ree')"></td><td class="t_r"></td></tr><tr><td class="m_l" style="cursor:move" onmousedown="dragMenu($('fwin_popad_7ree'), event, 1)" ondblclick="hideWindow('popad_7ree')" )"="">&nbsp;&nbsp;</td><td class="m_c" id="fwin_content_popad_7ree" fwin="popad_7ree" style=""><!--
+ID: popad_7ree v1.0
+[www.7ree.com] (C)2007-2012 7ree.com.
+This is NOT a freeware, use is subject to license terms
+update 14:34 2012/9/14
+Agreement: http://www.7ree.com/agreement.html
+-->
+
+<script language="JavaScript" type="text/JavaScript">
+
+function addCookie(objName,objValue,objHours){
+var str = objName + '=' + escape(objValue);
+if(objHours > 0){
+var date = new Date();
+var ms = objHours*3600*1000;
+date.setTime(date.getTime() + ms);
+str += '; expires=' + date.toGMTString();
+}
+document.cookie = str;
+}
+</script>
+
+
+<div class="fwinmask">
+<h3 style="cursor: move;" class="flb" id="fctrl_popad_7ree">
+<em>锐普PPT - 锐普PPT论坛</em>
+<span style="float:right;margin-right:10px;">
+<a href="javascript:void(0);" class="flbc" onclick="addCookie('isclose_7ree','1',12);hideWindow('popad_7ree')" title="Close">Close</a>
+</span>
+</h3>
+<div class="c" id="tuitie_ad_div_7ree" style="width:740px; height: 420px;" fwin="popad_7ree">
+<a href="https://study.163.com/course/introduction/1209752814.htm?share=2&amp;shareId=1019275944" target="_blank" title="锐普PPT"><img src="source/plugin/popad_7ree/image/rapidesign_11.png" border="0" alt="锐普PPT"></a>
+</div>
+
+</div></td><td class="m_r" style="cursor:move" onmousedown="dragMenu($('fwin_popad_7ree'), event, 1)" ondblclick="hideWindow('popad_7ree')" "=""></td></tr><tr><td class="b_l"></td><td class="b_c" style="cursor:move" onmousedown="dragMenu($('fwin_popad_7ree'), event, 1)" ondblclick="hideWindow('popad_7ree')"></td><td class="b_r"></td></tr></tbody></table></div><div id="fwin_login" class="fwinmask" style="position: fixed; z-index: 201; left: 691.5px; top: 384px;" initialized="true"><style type="text/css">object{visibility:hidden;}</style><table cellpadding="0" cellspacing="0" class="fwin"><tbody><tr><td class="t_l"></td><td class="t_c" style="cursor:move" onmousedown="dragMenu($('fwin_login'), event, 1)" ondblclick="hideWindow('login')"></td><td class="t_r"></td></tr><tr><td class="m_l" style="cursor:move" onmousedown="dragMenu($('fwin_login'), event, 1)" ondblclick="hideWindow('login')" )"="">&nbsp;&nbsp;</td><td class="m_c" id="fwin_content_login" fwin="login" style="">
+<div id="main_messaqge_Lyq1m" fwin="login">
+<div id="layer_login_Lyq1m" fwin="login">
+<h3 class="flb" id="fctrl_login" style="cursor: move;">
+<em id="returnmessage_Lyq1m" fwin="login">
+用户登录</em>
+<span><a href="javascript:;" class="flbc" onclick="hideWindow('login', 0, 1);" title="关闭">关闭</a></span>
+</h3>
+<form method="post" autocomplete="off" name="login" id="loginform_Lyq1m" class="cl" onsubmit="pwmd5('password3_Lyq1m');pwdclear = 1;ajaxpost('loginform_Lyq1m', 'returnmessage_Lyq1m', 'returnmessage_Lyq1m', 'onerror');return false;" action="member.php?mod=logging&amp;action=login&amp;loginsubmit=yes&amp;handlekey=login&amp;loginhash=Lyq1m" fwin="login">
+<div class="c cl">
+<input type="hidden" name="formhash" value="e594d747">
+<input type="hidden" name="referer" value="http://www.rapidbbs.cn/">
+<div class="rfm">
+<table>
+<tbody><tr>
+<th>
+<label for="username_Lyq1m">帐号:</label></th>
+<td><input type="text" name="username" id="username_Lyq1m" autocomplete="off" size="30" class="px p_fre hidefocus" tabindex="1" value="" fwin="login"></td>
+<td class="tipcol"><a href="member.php?mod=rapidbbs_register">注册</a></td>
+</tr>
+</tbody></table>
+</div>
+<div class="rfm">
+<table>
+<tbody><tr>
+<th><label for="password3_Lyq1m">密码:</label></th>
+<td><input type="password" id="password3_Lyq1m" name="password" onfocus="clearpwd()" size="30" class="px p_fre" tabindex="1" fwin="login"></td>
+<td class="tipcol"><a href="javascript:;" onclick="display('layer_login_Lyq1m');display('layer_lostpw_Lyq1m');" title="找回密码">找回密码</a></td>
+</tr>
+</tbody></table>
+</div>
+<div class="rfm">
+<table>
+<tbody><tr>
+<th>安全提问:</th>
+<td><select id="loginquestionid_Lyq1m" width="213" name="questionid" onchange="if($('loginquestionid_Lyq1m').value > 0) {$('loginanswer_row_Lyq1m').style.display='';} else {$('loginanswer_row_Lyq1m').style.display='none';}" fwin="login">
+<option value="0">安全提问(未设置请忽略)</option>
+<option value="1">母亲的名字</option>
+<option value="2">爷爷的名字</option>
+<option value="3">父亲出生的城市</option>
+<option value="4">您其中一位老师的名字</option>
+<option value="5">您个人计算机的型号</option>
+<option value="6">您最喜欢的餐馆名称</option>
+<option value="7">驾驶执照最后四位数字</option>
+</select></td>
+</tr>
+</tbody></table>
+</div>
+<div class="rfm" id="loginanswer_row_Lyq1m" style="display:none" fwin="login">
+<table>
+<tbody><tr>
+<th>答案:</th>
+<td><input type="text" name="answer" id="loginanswer_Lyq1m" autocomplete="off" size="30" class="px p_fre" tabindex="1" fwin="login"></td>
+</tr>
+</tbody></table>
+</div>
+
+
+<div class="rfm  bw0">
+<table>
+<tbody><tr>
+<th></th>
+<td><label for="cookietime_Lyq1m"><input type="checkbox" class="pc" name="cookietime" id="cookietime_Lyq1m" tabindex="1" value="2592000" fwin="login">自动登录</label></td>
+</tr>
+</tbody></table>
+</div>
+
+<div class="rfm mbw bw0">
+<table width="100%">
+<tbody><tr>
+<th>&nbsp;</th>
+<td>
+<button class="pn pnc" type="submit" name="loginsubmit" value="true" tabindex="1"><strong>登录</strong></button>
+</td>
+<td>
+</td>
+</tr>
+</tbody></table>
+</div>
+
+<div class="rfm bw0 ">
+<hr class="l">
+<table>
+<tbody><tr>
+<th>快捷登录:</th>
+<td>
+<a href="wechat-login.html"><img src="source/plugin/wechat/image/wechat_login.png" class="vm"></a>
+
+
+<a href="http://www.rapidbbs.cn/connect.php?mod=login&amp;op=init&amp;referer=http%3A%2F%2Fwww.rapidbbs.cn%2F&amp;statfrom=login" target="_top" rel="nofollow"><img src="static/image/common/qq_login.gif" class="vm"></a>
+
+</td>
+</tr>
+</tbody></table>
+</div>
+</div>
+</form>
+</div>
+<script src="data/cache/md5.js?T22" type="text/javascript" reload="1"></script>
+<div id="layer_lostpw_Lyq1m" style="display: none;" fwin="login">
+<h3 class="flb">
+<em id="returnmessage3_Lyq1m" fwin="login">找回密码</em>
+<span><a href="javascript:;" class="flbc" onclick="hideWindow('login')" title="关闭">关闭</a></span>
+</h3>
+<form method="post" autocomplete="off" id="lostpwform_Lyq1m" class="cl" onsubmit="ajaxpost('lostpwform_Lyq1m', 'returnmessage3_Lyq1m', 'returnmessage3_Lyq1m', 'onerror');return false;" action="member.php?mod=lostpasswd&amp;lostpwsubmit=yes&amp;infloat=yes" fwin="login">
+<div class="c cl">
+<input type="hidden" name="formhash" value="e594d747">
+<input type="hidden" name="handlekey" value="lostpwform">
+<div class="rfm">
+<table>
+<tbody><tr>
+<th><span class="rq">*</span><label for="lostpw_email">Email:</label></th>
+<td><input type="text" name="email" id="lostpw_email" size="30" value="" tabindex="1" class="px p_fre" fwin="login"></td>
+</tr>
+</tbody></table>
+</div>
+<div class="rfm">
+<table>
+<tbody><tr>
+<th><label for="lostpw_username">用户名:</label></th>
+<td><input type="text" name="username" id="lostpw_username" size="30" value="" tabindex="1" class="px p_fre" fwin="login"></td>
+</tr>
+</tbody></table>
+</div>
+
+<div class="rfm mbw bw0">
+<table>
+<tbody><tr>
+<th></th>
+<td><button class="pn pnc" type="submit" name="lostpwsubmit" value="true" tabindex="100"><span>提交</span></button></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+</form>
+</div>
+</div>
+
+<div id="layer_message_Lyq1m" style="display: none;" fwin="login">
+<h3 class="flb" id="layer_header_Lyq1m" fwin="login">
+<em>用户登录</em>
+<span><a href="javascript:;" class="flbc" onclick="hideWindow('login')" title="关闭">关闭</a></span>
+</h3>
+<div class="c"><div class="alert_right">
+<div id="messageleft_Lyq1m" fwin="login"></div>
+<p class="alert_btnleft" id="messageright_Lyq1m" fwin="login"></p>
+</div>
+</div>
+
+<script type="text/javascript" reload="1">
+var pwdclear = 0;
+function initinput_login() {
+document.body.focus();
+if($('loginform_Lyq1m')) {
+$('loginform_Lyq1m').username.focus();
+}
+}
+initinput_login();
+
+function clearpwd() {
+if(pwdclear) {
+$('password3_Lyq1m').value = '';
+}
+pwdclear = 0;
+}
+</script></div></td><td class="m_r" style="cursor:move" onmousedown="dragMenu($('fwin_login'), event, 1)" ondblclick="hideWindow('login')" "=""></td></tr><tr><td class="b_l"></td><td class="b_c" style="cursor:move" onmousedown="dragMenu($('fwin_login'), event, 1)" ondblclick="hideWindow('login')"></td><td class="b_r"></td></tr></tbody></table></div></div>
+<div id="ajaxwaitid"></div>
+ 
+ 
+ 
+ 
+ 
+ 
+
+<div id="headnav">
+
+<div id="toptb" class="cl">
+  <div class="wp">
+  
+  
+     <!-- search begin -->
+ <div id="scbar" class="scbar_narrow cl">
+<form id="scbar_form" method="post" autocomplete="off" onsubmit="searchFocus($('scbar_txt'))" action="search.php?searchsubmit=yes" target="_blank">
+<input type="hidden" name="mod" id="scbar_mod" value="forum">
+<input type="hidden" name="formhash" value="78ab7fd4">
+<input type="hidden" name="srchtype" value="title">
+<input type="hidden" name="srhfid" value="">
+<input type="hidden" name="srhlocality" value="forum::index">
+<table cellspacing="0" cellpadding="0">
+<tbody><tr>
+<td class="scbar_txt_td"><input type="text" name="srchtxt" id="scbar_txt" value="请输入搜索内容" autocomplete="off" x-webkit-speech="" speech="" class=" xg1" placeholder="请输入搜索内容"></td>
+<td class="scbar_type_td"><a href="javascript:;" id="scbar_type" class="xg1" onclick="showMenu(this.id)" hidefocus="true">帖子</a></td>
+<td class="scbar_btn_td"><button type="submit" name="searchsubmit" id="scbar_btn" sc="1" class="pn pnc" value="true"></button></td>
+</tr>
+</tbody></table>
+</form>
+</div>
+<ul id="scbar_type_menu" class="p_pop" style="display: none;"><li><a href="javascript:;" rel="forum" class="curtype">帖子</a></li><li><a href="javascript:;" rel="user">用户</a></li></ul>
+<script type="text/javascript">
+initSearchmenu('scbar', '');
+</script>
+    <!-- search end -->
+  
+  
+    <div class="z"> 
+    <div style=" display:none;">
+       
+      <a href="javascript:;" onclick="setHomepage('http://home.rapidbbs.cn/');">设为首页</a> 
+       
+      <a href="http://home.rapidbbs.cn/" onclick="addFavorite(this.href, '锐普PPT论坛');return false;">收藏本站</a> 
+       
+       
+       
+      
+        
+      <a id="switchblind" href="javascript:;" onclick="toggleBlind(this)" title="开启辅助访问" class="switchblind">开启辅助访问</a> 
+      </div>
+
+       
+      <a href="javascript:;" id="switchwidth" onclick="widthauto(this)" title="切换到宽版" class="switchwidth">切换到宽版</a> 
+       
+       
+       
+      <script type="text/javascript">var _speedMark = new Date();</script>       
+    </div>
+    
+
+    <!-- user info begin -->
+    <div class="userbox"> 
+            <ul class="usernav user_part">
+        <li class="user_list"><a href="javascript:;" onclick="javascript:lsSubmit();" class="user_link">登录</a></li>
+        <li class="user_list"><a href="member.php?mod=rapidbbs_register" class="user_link">注册</a></li>
+        
+        <!-- 第三方登录位置 -->
+        <li class="user_list"><a href="connect.php?mod=login&amp;op=init&amp;referer=forum.php&amp;statfrom=login"><i class="i_qq">腾讯QQ</i></a></li>
+        <li class="user_list"><a href="plugin.php?id=ljxlwb&amp;opp=in"><i class="i_wb">微博登录</i></a></li>
+      </ul>
+      <div style="display:none"><script src="data/cache/logging.js?T22" type="text/javascript"></script>
+<form method="post" autocomplete="off" id="lsform" action="member.php?mod=logging&amp;action=login&amp;loginsubmit=yes&amp;infloat=yes&amp;lssubmit=yes" onsubmit="pwmd5('ls_password');return lsSubmit();">
+<div class="fastlg cl">
+<span id="return_ls" style="display:none"></span>
+<div class="y pns">
+<table cellspacing="0" cellpadding="0">
+<tbody><tr>
+<td><label for="ls_username">帐号</label></td>
+<td><input type="text" name="username" id="ls_username" class="px vm xg1" value="用户名/Email" onfocus="if(this.value == '用户名/Email'){this.value = '';this.className = 'px vm';}" onblur="if(this.value == ''){this.value = '用户名/Email';this.className = 'px vm xg1';}" tabindex="901"></td>
+<td class="fastlg_l"><label for="ls_cookietime"><input type="checkbox" name="cookietime" id="ls_cookietime" class="pc" value="2592000" tabindex="903">自动登录</label></td>
+<td>&nbsp;<a href="javascript:;" onclick="showWindow('login', 'member.php?mod=logging&amp;action=login&amp;viewlostpw=1')">找回密码</a></td>
+</tr>
+<tr>
+<td><label for="ls_password">密码</label></td>
+<td><input type="password" name="password" id="ls_password" class="px vm" autocomplete="off" tabindex="902"></td>
+<td class="fastlg_l"><button type="submit" class="pn vm" tabindex="904" style="width: 75px;"><em>登录</em></button></td>
+<td>&nbsp;<a href="member.php?mod=rapidbbs_register" class="xi2 xw1">注册</a></td>
+</tr>
+</tbody></table>
+<input type="hidden" name="quickforward" value="yes">
+<input type="hidden" name="handlekey" value="ls">
+</div>
+
+<div class="fastlg_fm y" style="margin-right: 10px; padding-right: 10px">
+<p><a href="wechat-login.html"><img src="source/plugin/wechat/image/wechat_login.png" class="vm"></a></p>
+<p class="hm xg1" style="padding-top: 2px;">扫一扫，访问微社区</p>
+</div>
+
+<div class="fastlg_fm y" style="margin-right: 10px; padding-right: 10px">
+<p><a href="http://www.rapidbbs.cn/connect.php?mod=login&amp;op=init&amp;referer=index.php&amp;statfrom=login_simple"><img src="static/image/common/qq_login.gif" class="vm" alt="QQ登录"></a></p>
+<p class="hm xg1" style="padding-top: 2px;">只需一步，快速开始</p>
+</div>
+</div>
+</form>
+
+<script src="data/cache/md5.js?T22" type="text/javascript" reload="1"></script>
+</div>
+       
+     </div> 
+    <!-- user info end -->
+
+    
+  </div>
+</div>
+
+    
+<div class="header"> 
+  <div class="hdr">
+  <div class="wp cl"> 
+      <!-- 站点LOGO -->
+    <div class="hd_logo"> 
+            <a href="http://www.rapidbbs.cn/" title="锐普PPT论坛"><img src="template/jeavi_engine/style/logo.png" alt="锐普PPT论坛" border="0"></a>    </div>
+    
+    
+    <div class="nav">
+      <ul>
+         
+                <li id="mn_P12"><a href="http://portal.rapidbbs.cn/portal.php?mod=list&amp;catid=12" hidefocus="true" title="Learning">提升专区<span>Learning</span></a></li>
+         
+         
+                <li class="a" id="mn_forum" onmouseover="showMenu({'ctrlid':this.id,'ctrlclass':'hover','duration':2})"><a href="http://www.rapidbbs.cn/forum.php" hidefocus="true" title="BBS">论坛广场<span>BBS</span></a></li>
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+                <li id="mn_N5981" onmouseover="showMenu({'ctrlid':this.id,'ctrlclass':'hover','duration':2})"><a href="http://www.rapidesign.cn/" hidefocus="true" title="Custom" target="_blank">PPT定制<span>Custom</span></a></li>
+         
+         
+         
+         
+                <li id="mn_N0ae2"><a href="https://study.163.com/provider/1019275944/course.htm?share=2&amp;shareId=1019275944" hidefocus="true" title="Course" target="_blank" style="text-decoration: underline;color: gray">PPT课程<span>Course</span></a></li>
+         
+         
+         
+              </ul>
+      <a rel="nofollow" id="blueidea_plugin_qqgroup" href="javascript:;" onclick="showWindow('qqgroup','plugin.php?id=blueidea_qqgroup:qqgroup')"><img title="官方QQ群" src="source/plugin/blueidea_qqgroup/img/qqgroup.png"></a> 
+    </div>
+    </div> 
+</div></div>
+</div>
+<div class="header_fake"></div>
+
+
+
+ 
+ 
+ <div id="qmenu_menu" class="p_pop blk" style="display: none;">
+<div class="ptm pbw hm">
+请 <a href="javascript:;" class="xi2" onclick="lsSubmit()"><strong>登录</strong></a> 后使用快捷导航<br>没有帐号？<a href="member.php?mod=rapidbbs_register" class="xi2 xw1">注册</a>
+</div>
+<div id="fjump_menu" class="btda"></div></div> 
+ 
+
+
+<!-- 二级导航 --> 
+<ul class="p_pop h_pop" id="plugin_menu" style="display: none">
+   
+    <li><a href="luckypost-show.html" id="mn_plink_show">发帖际遇</a></li>
+   
+  </ul>
+<div class="sub_nav"> <ul class="p_pop h_pop" id="mn_forum_menu" style="display: none"><li><a href="http://www.rapidbbs.cn/forum.php?mod=collection" hidefocus="true">淘帖</a></li><li><a href="http://www.rapidbbs.cn/forum.php?mod=guide" hidefocus="true">导读</a></li></ul><ul class="p_pop h_pop" id="mn_home_menu" style="display: none"><li><a href="http://home.rapidbbs.cn/home.php?mod=follow" hidefocus="true">广播</a></li><li><a href="http://home.rapidbbs.cn/home.php?mod=space&amp;do=blog" hidefocus="true">日志</a></li><li><a href="http://home.rapidbbs.cn/home.php?mod=space&amp;do=album" hidefocus="true">相册</a></li><li><a href="http://home.rapidbbs.cn/home.php?mod=space&amp;do=share" hidefocus="true">分享</a></li><li><a href="http://home.rapidbbs.cn/home.php?mod=space&amp;do=doing" hidefocus="true">记录</a></li></ul><div class="p_pop h_pop" id="mn_userapp_menu" style="display: none"></div><ul class="p_pop h_pop" id="mn_N5981_menu" style="display: none"><li><a href="https://www.rapidesign.cn/about.html" hidefocus="true">PPT培训</a></li><li><a href="http://www.rapidesign.cn/?page_id=2077" hidefocus="true">演示设计</a></li><li><a href="https://www.rapidesign.cn/pro.html" hidefocus="true">经典案例</a></li></ul> </div>
+<ul class="sub_menu" id="m_menu" style="display: none;">
+    
+  <li></li>
+  <li></li>
+  <li>		<a href="http://home.rapidbbs.cn/home.php?mod=spacecp&amp;ac=plugin&amp;id=discuz_security:check"><font color="red" style="margin-right:5px;">论坛安全中心</font></a><span class="pipe">|</span></li><li><a href="http://www.rapidbbs.cn/forum.php?mod=guide&amp;view=my" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/thread_b.png) !important">帖子</a></li>
+<li><a href="http://home.rapidbbs.cn/home.php?mod=space&amp;do=friend" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/friend_b.png) !important">好友</a></li>
+<li><a href="http://home.rapidbbs.cn/home.php?mod=magic" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/magic_b.png) !important">道具</a></li>
+<li><a href="http://home.rapidbbs.cn/home.php?mod=medal" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/medal_b.png) !important">勋章</a></li>
+<li><a href="http://home.rapidbbs.cn/home.php?mod=space&amp;do=favorite&amp;view=me" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/favorite_b.png) !important">收藏</a></li>
+<li><a href="http://home.rapidbbs.cn/home.php?mod=task" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/task_b.png) !important">任务</a></li>
+<li><a href="http://home.rapidbbs.cn/home.php" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/feed_b.png) !important">动态</a></li>
+<li><a href="http://home.rapidbbs.cn/home.php?mod=space&amp;do=share" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/share_b.png) !important">分享</a></li>
+<li><a href="http://home.rapidbbs.cn/home.php?mod=follow" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/follow_b.png) !important">广播</a></li>
+<li><a href="misc.php?mod=ranklist" style="background-image:url(http://home.rapidbbs.cn/static/image/feed/ranklist_b.png) !important">排行榜</a></li>
+  		<a href="http://home.rapidbbs.cn/home.php?mod=spacecp&amp;ac=plugin&amp;id=discuz_security:check"><font color="red" style="margin-right:5px;">论坛安全中心</font></a><span class="pipe">|</span>  <li><a href="http://home.rapidbbs.cn/home.php?mod=spacecp">设置</a></li>
+   
+   
+   
+   
+    <li><a href="member.php?mod=logging&amp;action=logout&amp;formhash=78ab7fd4">退出</a></li>
+</ul>
+   
+  <div class="wp a_mu"><a href="http://www.rapidesign.cn/" target="_blank"><img src="http://www.rapidbbs.cn/data/attachment/common/cf/164438h16y86q13d4uqcmo.jpg" border="0"></a></div> 
+ 
+
+<div id="wp" class="wp j_wp">
+<div id="pt" class="bm cl">
+<div class="z">
+<a href="./" class="nvhm" title="首页">锐普PPT论坛</a><em>»</em><a href="http://www.rapidbbs.cn/forum.php">论坛广场</a></div>
+<div class="z">
+<style>#connectlike{ float:left;width:120px}</style>
+<iframe scrolling="no" border="0" width="120" height="24" style=" padding:4px 0 0 0" class="z" frameborder="0" allowtransparency="true" src="http://widget.weibo.com/relationship/followbutton.php?language=zh_cn&amp;width=120&amp;height=24&amp;uid=1314753932&amp;style=2&amp;btn=light&amp;dpc=1"></iframe>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+<style id="diy_style" type="text/css"></style>
+
+<div class="wp">
+<!--[diy=diy1]--><div id="diy1" class="area"></div><!--[/diy]-->
+</div>
+
+<!-- 头部快讯 -->
+
+
+<div class="newt cl">
+  <div class="container"> 
+    <!--[diy=container]--><div id="container" class="area"><div id="framef47507" class="frame move-span cl frame-1"><div id="framef47507_left" class="column frame-1-c"><div id="framef47507_left_temp" class="move-span temp"></div><div id="portal_block_330" class="block move-span"><div id="portal_block_330_content" class="dxb_bc"><div class="slides bd"><ul><li style="display: none;"> <a href="http://www.rapidbbs.cn/thread-294333-1-1.html" target="_blank" title="【巨作分享】12万张PNG免抠无背景图片免费下载！"><img src="data/attachment/block/1a/1ab851d958296c39b884e9567a488024.jpg" width="450" height="250" alt="【巨作分享】12万张PNG免抠无背景图片免费下载！"></a>
+<em><a href="http://www.rapidbbs.cn/thread-294333-1-1.html" target="_blank" title="【巨作分享】12万张PNG免抠无背景图片免费下载！">【巨作分享】12万张PNG免抠无背景图片免费</a></em></li><li style="display: none;"> <a href="http://www.rapidbbs.cn/thread-294329-1-1.html" target="_blank" title="微软官方出品3D模型PPT课件——三角龙"><img src="data/attachment/block/c6/c689763ed008f700ca13388aac7a596c.jpg" width="450" height="250" alt="微软官方出品3D模型PPT课件——三角龙"></a>
+<em><a href="http://www.rapidbbs.cn/thread-294329-1-1.html" target="_blank" title="微软官方出品3D模型PPT课件——三角龙">微软官方出品3D模型PPT课件——三角龙</a></em></li><li style="display: none;"> <a href="http://www.rapidbbs.cn/thread-294327-1-1.html" target="_blank" title="微软官方出品3D模型PPT——3D别墅介绍"><img src="data/attachment/block/cd/cd376ca0ffea32b55d73e6ba365a119c.jpg" width="450" height="250" alt="微软官方出品3D模型PPT——3D别墅介绍"></a>
+<em><a href="http://www.rapidbbs.cn/thread-294327-1-1.html" target="_blank" title="微软官方出品3D模型PPT——3D别墅介绍">微软官方出品3D模型PPT——3D别墅介绍</a></em></li><li style="display: none;"> <a href="http://www.rapidbbs.cn/thread-294326-1-1.html" target="_blank" title="陆豪经典——西游记之悟空篇"><img src="data/attachment/block/ba/baa424a7883a59770e61e392faeb5bf6.jpg" width="450" height="250" alt="陆豪经典——西游记之悟空篇"></a>
+<em><a href="http://www.rapidbbs.cn/thread-294326-1-1.html" target="_blank" title="陆豪经典——西游记之悟空篇">陆豪经典——西游记之悟空篇</a></em></li><li style="display: list-item;"> <a href="http://www.rapidbbs.cn/thread-294324-1-1.html" target="_blank" title="如何改变图片文本框字符的出现顺序？【黑鸣原创】"><img src="data/attachment/block/a4/a4b241d93fd158cb710fa704604aa97c.jpg" width="450" height="250" alt="如何改变图片文本框字符的出现顺序？【黑鸣原创】"></a>
+<em><a href="http://www.rapidbbs.cn/thread-294324-1-1.html" target="_blank" title="如何改变图片文本框字符的出现顺序？【黑鸣原创】">如何改变图片文本框字符的出现顺序？【黑鸣</a></em></li><li style="display: none;"> <a href="http://www.rapidbbs.cn/thread-294318-1-1.html" target="_blank" title="换届、大会背景"><img src="data/attachment/block/60/605c970614db7f1184bef71e68b633cd.jpg" width="450" height="250" alt="换届、大会背景"></a>
+<em><a href="http://www.rapidbbs.cn/thread-294318-1-1.html" target="_blank" title="换届、大会背景">换届、大会背景</a></em></li></ul>
+</div>
+<div class="hd">
+<ul><li class="">1</li><li class="">2</li><li class="">3</li><li class="">4</li><li class="on">5</li><li class="">6</li></ul>
+</div></div></div></div></div></div><!--[/diy]--> 
+  </div>
+  <script type="text/javascript">jQuery(".container").slide( { mainCell:".bd ul", titCell:".hd ul",delayTime:500,autoPlay:true,autoPage:true} );</script>
+  <div class="newt_r" id="newt_r">
+    <div class="portal_tit hd cl"> 
+      
+      <!--[diy=hbodytit]--><div id="hbodytit" class="area"><div id="frameR61wDD" class="frame move-span cl frame-1"><div id="frameR61wDD_left" class="column frame-1-c"><div id="frameR61wDD_left_temp" class="move-span temp"></div><div id="portal_block_331" class="block move-span"><div id="portal_block_331_content" class="dxb_bc"><div class="portal_block_summary"><h2>帖子排行榜</h2>
+<ul>
+<li class="on"><a href="http://www.rapidbbs.cn/forum.php?mod=guide&amp;view=newthread" target="_blank">新贴</a></li>
+<li><a href="http://www.rapidbbs.cn/forum.php?mod=guide&amp;view=hot" target="_blank">热门</a></li>
+<li><a href="http://www.rapidbbs.cn/forum.php?mod=guide&amp;view=digest" target="_blank">精华</a></li>
+<li><a href="http://www.rapidbbs.cn/forum.php?mod=guide&amp;view=new" target="_blank">回复</a></li>
+<li><a href="http://www.rapidbbs.cn/forum.php?mod=guide&amp;view=newthread" target="_blank">必看</a></li>
+</ul></div></div></div></div></div></div><!--[/diy]--> 
+    </div>
+    <div class="hbody bd">
+      <ul>
+        <!--[diy=hbody]--><div id="hbody" class="area"><div id="frameXZm0dr" class=" frame move-span cl frame-1"><div id="frameXZm0dr_left" class="column frame-1-c"><div id="frameXZm0dr_left_temp" class="move-span temp"></div><div id="portal_block_332" class="block move-span"><div id="portal_block_332_content" class="dxb_bc"><li><em class="author">kun123321</em><em class="turn">01.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-2-1.html" target="_blank" title="原创PPT作品">原创PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294345-1-1.html" target="_blank" title="新人还是有些地方不懂">新人还是有些地方不懂</a></li><li><em class="author">52taotao</em><em class="turn">02.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-183-1.html" target="_blank" title="休闲娱乐">休闲娱乐</a>] </em><a href="http://www.rapidbbs.cn/thread-294344-1-1.html" target="_blank" title="马上注册13年了，各位好友，你们还记得我吗？">马上注册13年了，各位好友，你们还记得我吗</a></li><li><em class="author">kun123321</em><em class="turn">03.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-2-1.html" target="_blank" title="原创PPT作品">原创PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294338-1-1.html" target="_blank" title="新人交流学习一下">新人交流学习一下</a></li><li><em class="author">247773858</em><em class="turn">04.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-207-1.html" target="_blank" title="其他素材">其他素材</a>] </em><a href="http://www.rapidbbs.cn/thread-294337-1-1.html" target="_blank" title="医疗类PNG图标整理">医疗类PNG图标整理</a></li><li><em class="author">247773858</em><em class="turn">05.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-207-1.html" target="_blank" title="其他素材">其他素材</a>] </em><a href="http://www.rapidbbs.cn/thread-294336-1-1.html" target="_blank" title="医疗卫生类PNG图标整理">医疗卫生类PNG图标整理</a></li><li><em class="author">rapidppt</em><em class="turn">06.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-2-1.html" target="_blank" title="原创PPT作品">原创PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-293389-1-1.html" target="_blank" title="这就是锐普定义的PPT2.0-为什么华为、OPPO">这就是锐普定义的PPT2.0-为什么华为、OPPO</a></li><li><em class="author">Ray_Myth</em><em class="turn">07.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-112-1.html" target="_blank" title="PPT技术问答">PPT技术问答</a>] </em><a href="http://www.rapidbbs.cn/thread-294335-1-1.html" target="_blank" title="请教一个关于&quot;对齐&quot;的问题">请教一个关于"对齐"的问题</a></li><li><em class="author">chinakui</em><em class="turn">08.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-11-1.html" target="_blank" title="教程分享">教程分享</a>] </em><a href="http://www.rapidbbs.cn/thread-294334-1-1.html" target="_blank" title="微软官方教程——PPT中怎样使用3D模型"><font style="color: #EE1B2E;">微软官方教程——PPT中怎样使用3D模型</font></a></li></div></div></div></div></div><!--[/diy]-->
+      </ul>
+      <ul style="display: none;">
+        <!--[diy=hbody1]--><div id="hbody1" class="area"><div id="framegvHiFz" class="frame move-span cl frame-1"><div id="framegvHiFz_left" class="column frame-1-c"><div id="framegvHiFz_left_temp" class="move-span temp"></div><div id="portal_block_333" class="block move-span"><div id="portal_block_333_content" class="dxb_bc"><li><em class="author">1</em><em class="turn">01.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-2-1.html" target="_blank" title="原创PPT作品">原创PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294345-1-1.html" target="_blank" title="新人还是有些地方不懂">新人还是有些地方不懂</a></li></div></div></div></div></div><!--[/diy]-->
+      </ul>
+      <ul style="display: none;">
+        <!--[diy=hbody2]--><div id="hbody2" class="area"><div id="framef5sgst" class="frame move-span cl frame-1"><div id="framef5sgst_left" class="column frame-1-c"><div id="framef5sgst_left_temp" class="move-span temp"></div><div id="portal_block_334" class="block move-span"><div id="portal_block_334_content" class="dxb_bc"><li><em class="author">星火2021</em><em class="turn">01.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-7-1.html" target="_blank" title="PPT模板">PPT模板</a>] </em><a href="http://www.rapidbbs.cn/thread-293444-1-1.html" target="_blank" title="【免费分享】还有更专业贴心的吗？价值超过6000元的国外顶级PPT模板系列1-60套分享..."><font style="color: #EE5023;">【免费分享】还有更专业贴心的吗？价值超过</font></a></li><li><em class="author">星火2021</em><em class="turn">02.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-8-1.html" target="_blank" title="PPT图表">PPT图表</a>] </em><a href="http://www.rapidbbs.cn/thread-293446-1-1.html" target="_blank" title="【免费分享】时尚大气的PPT图表超过800张，免费分享。还怕做PPT的时候不知道怎么做..."><font style="font-weight: 900;color: #EC1282;">【免费分享】时尚大气的PPT图表超过800张，</font></a></li><li><em class="author">星火2021</em><em class="turn">03.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-7-1.html" target="_blank" title="PPT模板">PPT模板</a>] </em><a href="http://www.rapidbbs.cn/thread-293445-1-1.html" target="_blank" title="【免费分享】第二波！价值万元国外顶级PPT模板系列2-136套【2.2G】"><font style="color: #8F2A90;">【免费分享】第二波！价值万元国外顶级PPT</font></a></li><li><em class="author">星火2021</em><em class="turn">04.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-203-1.html" target="_blank" title="keynote专区">keynote专区</a>] </em><a href="http://www.rapidbbs.cn/thread-293449-1-1.html" target="_blank" title="【免费分享】国外顶级的keynote模板66套，每一套模板都是大师级的存在，你一定不能..."><font style="color: #EE5023;">【免费分享】国外顶级的keynote模板66套，</font></a></li><li><em class="author">chinakui</em><em class="turn">05.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-7-1.html" target="_blank" title="PPT模板">PPT模板</a>] </em><a href="http://www.rapidbbs.cn/thread-262393-1-1.html" target="_blank" title="价值千元的简约商务PPT模板128页（锐普PPT论坛首发）"><font style="font-weight: 900;color: #EE1B2E;">价值千元的简约商务PPT模板128页（锐普PPT</font></a></li><li><em class="author">rapidppt</em><em class="turn">06.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-8-1.html" target="_blank" title="PPT图表">PPT图表</a>] </em><a href="http://www.rapidbbs.cn/thread-262185-1-1.html" target="_blank" title="锐普原创最经典580元PPT图表免费送（200张）"><font style="font-weight: 900;color: #EE1B2E;">锐普原创最经典580元PPT图表免费送（200张</font></a></li><li><em class="author">zxyzhlly</em><em class="turn">07.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-8-1.html" target="_blank" title="PPT图表">PPT图表</a>] </em><a href="http://www.rapidbbs.cn/thread-34633-1-1.html" target="_blank" title="不用东奔西走，图表这儿全有————史上最全最易用的PPT图表合集"><font style="color: #8F2A90;">不用东奔西走，图表这儿全有————史上最</font></a></li><li><em class="author">rapidppt</em><em class="turn">08.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-2-1.html" target="_blank" title="原创PPT作品">原创PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-262340-1-1.html" target="_blank" title="锐普宣传片《破》源文件"><font style="font-weight: 900;color: #EE1B2E;">锐普宣传片《破》源文件</font></a></li></div></div></div></div></div><!--[/diy]-->
+      </ul>
+      <ul style="display: none;">
+        <!--[diy=hbody3]--><div id="hbody3" class="area"><div id="frameT57FBy" class="frame move-span cl frame-1"><div id="frameT57FBy_left" class="column frame-1-c"><div id="frameT57FBy_left_temp" class="move-span temp"></div><div id="portal_block_335" class="block move-span"><div id="portal_block_335_content" class="dxb_bc"><li><em class="author">0</em><em class="turn">01.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-3-1.html" target="_blank" title="转载PPT作品">转载PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294329-1-1.html" target="_blank" title="微软官方出品3D模型PPT课件——三角龙"><font style="color: #EC1282;">微软官方出品3D模型PPT课件——三角龙</font></a></li><li><em class="author">0</em><em class="turn">02.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-3-1.html" target="_blank" title="转载PPT作品">转载PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294327-1-1.html" target="_blank" title="微软官方出品3D模型PPT——3D别墅介绍"><font style="color: #2B65B7;">微软官方出品3D模型PPT——3D别墅介绍</font></a></li><li><em class="author">2</em><em class="turn">03.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-11-1.html" target="_blank" title="教程分享">教程分享</a>] </em><a href="http://www.rapidbbs.cn/thread-294334-1-1.html" target="_blank" title="微软官方教程——PPT中怎样使用3D模型"><font style="color: #EE1B2E;">微软官方教程——PPT中怎样使用3D模型</font></a></li><li><em class="author">0</em><em class="turn">04.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-2-1.html" target="_blank" title="原创PPT作品">原创PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294338-1-1.html" target="_blank" title="新人交流学习一下">新人交流学习一下</a></li><li><em class="author">1</em><em class="turn">05.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-2-1.html" target="_blank" title="原创PPT作品">原创PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294345-1-1.html" target="_blank" title="新人还是有些地方不懂">新人还是有些地方不懂</a></li></div></div></div></div></div><!--[/diy]-->
+      </ul>
+      <ul style="display: none;">
+        <!--[diy=hbody4]--><div id="hbody4" class="area"><div id="framefVmNrV" class="frame move-span cl frame-1"><div id="framefVmNrV_left" class="column frame-1-c"><div id="framefVmNrV_left_temp" class="move-span temp"></div><div id="portal_block_336" class="block move-span"><div id="portal_block_336_content" class="dxb_bc"><li><em class="author">52</em><em class="turn">01.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-7-1.html" target="_blank" title="PPT模板">PPT模板</a>] </em><a href="http://www.rapidbbs.cn/thread-294333-1-1.html" target="_blank" title="【巨作分享】12万张PNG免抠无背景图片免费下载！">【巨作分享】12万张PNG免抠无背景图片免费</a></li><li><em class="author">0</em><em class="turn">02.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-3-1.html" target="_blank" title="转载PPT作品">转载PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294327-1-1.html" target="_blank" title="微软官方出品3D模型PPT——3D别墅介绍"><font style="color: #2B65B7;">微软官方出品3D模型PPT——3D别墅介绍</font></a></li><li><em class="author">0</em><em class="turn">03.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-3-1.html" target="_blank" title="转载PPT作品">转载PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294329-1-1.html" target="_blank" title="微软官方出品3D模型PPT课件——三角龙"><font style="color: #EC1282;">微软官方出品3D模型PPT课件——三角龙</font></a></li><li><em class="author">2</em><em class="turn">04.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-11-1.html" target="_blank" title="教程分享">教程分享</a>] </em><a href="http://www.rapidbbs.cn/thread-294334-1-1.html" target="_blank" title="微软官方教程——PPT中怎样使用3D模型"><font style="color: #EE1B2E;">微软官方教程——PPT中怎样使用3D模型</font></a></li><li><em class="author">1</em><em class="turn">05.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-7-1.html" target="_blank" title="PPT模板">PPT模板</a>] </em><a href="http://www.rapidbbs.cn/thread-294328-1-1.html" target="_blank" title="时隔多年再次回归锐普">时隔多年再次回归锐普</a></li><li><em class="author">0</em><em class="turn">06.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-2-1.html" target="_blank" title="原创PPT作品">原创PPT作品</a>] </em><a href="http://www.rapidbbs.cn/thread-294338-1-1.html" target="_blank" title="新人交流学习一下">新人交流学习一下</a></li><li><em class="author">2</em><em class="turn">07.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-183-1.html" target="_blank" title="休闲娱乐">休闲娱乐</a>] </em><a href="http://www.rapidbbs.cn/thread-294344-1-1.html" target="_blank" title="马上注册13年了，各位好友，你们还记得我吗？">马上注册13年了，各位好友，你们还记得我吗</a></li><li><em class="author">0</em><em class="turn">08.</em><em class="link">[<a href="http://www.rapidbbs.cn/forum-207-1.html" target="_blank" title="其他素材">其他素材</a>] </em><a href="http://www.rapidbbs.cn/thread-294337-1-1.html" target="_blank" title="医疗类PNG图标整理">医疗类PNG图标整理</a></li></div></div></div></div></div><!--[/diy]-->
+      </ul>
+    </div>
+  </div>
+  <script type="text/javascript">jQuery("#newt_r").slide({ titCell:".hd li", mainCell:".bd",delayTime:0 });</script> 
+</div>
+
+
+<!-- 头部快讯 -->
+
+
+<div id="ct" class="wp cl">
+<div id="chart" class="bm bw0 cl">
+<p class="chart z">今日: <em>0</em><span class="pipe">|</span>昨日: <em>28</em><span class="pipe">|</span>帖子: <em>2513112</em><span class="pipe">|</span>会员: <em>3011200</em><span class="pipe">|</span>欢迎新会员: <em><a href="http://home.rapidbbs.cn/space-username-PGJPeggy04.html" target="_blank" class="xi2">PGJPeggy04</a></em></p>
+<div class="y">
+<a href="http://www.rapidbbs.cn/forum.php?mod=guide&amp;view=new" title="最新回复" class="xi2">最新回复</a></div>
+</div>
+<!--[diy=diy_chart]--><div id="diy_chart" class="area"></div><!--[/diy]-->
+<div class="mn">
+
+
+<div class="fl bm">
+<div class="bm bmw  flg cl">
+<div class="bm_h cl">
+<span class="o">
+<img id="category_1_img" src="static/image/common/collapsed_no.gif" title="收起/展开" alt="收起/展开" onclick="toggle_collapse('category_1');">
+</span>
+<h2><a href="http://www.rapidbbs.cn/forum.php?gid=1" style="color: #CC0000;">PPT作品区</a></h2>
+</div>
+<div id="category_1" class="bm_c" style="">
+<table cellspacing="0" cellpadding="0" class="fl_tb">
+<tbody><tr><td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-2-1.html"><img src="data/attachment/common/c8/common_2_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-2-1.html">原创PPT作品</a></dt>
+                                    <dd><p class="xg2">无论是好是坏，无论成熟与否，传上来让大家评说吧，交流才有进步。</p></dd>
+                                    
+                                    
+<dd><em>主题: 9035</em>, <em>帖数: <span title="531171">53万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=290923&amp;goto=lastpost#lastpost" class="xi2">水墨武侠风动态模板</a> <cite><span title="2022-12-3 22:49">昨天&nbsp;22:49</span> <a href="http://home.rapidbbs.cn/space-username-liangtao88.html">liangtao88</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-3-1.html"><img src="data/attachment/common/ec/common_3_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-3-1.html">转载PPT作品</a></dt>
+                                    <dd><p class="xg2">精品，只要精品。你认为好的PPT作品，就是精品。</p></dd>
+                                    
+                                    
+<dd><em>主题: 2603</em>, <em>帖数: <span title="340859">34万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=4223&amp;goto=lastpost#lastpost" class="xi2">【水墨风格PPT】　令人惊艳，绝 ...</a> <cite><span title="2022-12-3 13:28">昨天&nbsp;13:28</span> <a href="http://home.rapidbbs.cn/space-username-%B8%A1%CA%C0%BE%B5.html">浮世镜</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+</tbody></table>
+</div>
+</div><div class="bm a_c"><a href="https://study.163.com/course/courseMain.htm?courseId=1004081002&amp;share=2&amp;shareId=1019275944" target="_blank"><img src="http://www.rapidbbs.cn/data/attachment/common/cf/092725n8ny2nx2wtbfhe66.png" border="0"></a></div><div class="bm bmw  flg cl">
+<div class="bm_h cl">
+<span class="o">
+<img id="category_31_img" src="static/image/common/collapsed_no.gif" title="收起/展开" alt="收起/展开" onclick="toggle_collapse('category_31');">
+</span>
+<h2><a href="http://www.rapidbbs.cn/forum.php?gid=31" style="color: #CC0000;">PPT素材区</a></h2>
+</div>
+<div id="category_31" class="bm_c" style="">
+<table cellspacing="0" cellpadding="0" class="fl_tb">
+<tbody><tr><td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-7-1.html"><img src="data/attachment/common/8f/common_7_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-7-1.html">PPT模板</a></dt>
+                                    <dd><p class="xg2">最好、最全、最实用，原创的、转载的、改造的，让人人不再为模板发愁。</p></dd>
+                                    
+                                    
+<dd><em>主题: 3237</em>, <em>帖数: <span title="395893">39万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=294239&amp;goto=lastpost#lastpost" class="xi2">【免费分享】101套工作汇报PPT模 ...</a> <cite><span title="2022-12-3 17:30">昨天&nbsp;17:30</span> <a href="http://home.rapidbbs.cn/space-username-flrwangzinan.html">flrwangzinan</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-8-1.html"><img src="data/attachment/common/c9/common_8_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-8-1.html">PPT图表</a></dt>
+                                    <dd><p class="xg2">图表是逻辑与美的结合，让我们一起探索PPT图表的魅力吧。</p></dd>
+                                    
+                                    
+<dd><em>主题: 743</em>, <em>帖数: <span title="180026">18万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=293133&amp;goto=lastpost#lastpost" class="xi2">还在为搞不定图表而发愁？300页 ...</a> <cite><span title="2022-12-3 22:53">昨天&nbsp;22:53</span> <a href="http://home.rapidbbs.cn/space-username-liangtao88.html">liangtao88</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+<tr class="fl_row">
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-206-1.html"><img src="data/attachment/common/7e/common_206_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-206-1.html">图片素材</a></dt>
+                                    <dd><p class="xg2">PPT背景图、PNG图标、GIF动画、AI矢量等各类精品PPT素材荟萃。记得只要精品哦！</p></dd>
+                                    
+                                    
+<dd><em>主题: 4917</em>, <em>帖数: <span title="284042">28万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=66709&amp;goto=lastpost#lastpost" class="xi2">【干货】让ppt更性感的精品美女 ...</a> <cite><span title="2022-12-3 21:49">昨天&nbsp;21:49</span> <a href="http://home.rapidbbs.cn/space-username-zheyu_z.html">zheyu_z</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-207-1.html"><img src="data/attachment/common/69/common_207_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-207-1.html">其他素材</a></dt>
+                                    <dd><p class="xg2">声音、视频、Flash、字体、插件等素材都放在这里来吧！</p></dd>
+                                    
+                                    
+<dd><em>主题: 614</em>, <em>帖数: <span title="44778">4万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=257997&amp;goto=lastpost#lastpost" class="xi2">史上最全的片头音乐合集1600多个 ...</a> <cite>2022-11-20 20:26 <a href="http://home.rapidbbs.cn/space-username-tvfxqjuan.html">tvfxqjuan</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+</tbody></table>
+</div>
+</div><div class="bm a_c"><a href="https://detail.tmall.com/item.htm?id=635230637015&amp;spm=2014.21600715.0.0" target="_blank"><img src="http://home.rapidbbs.cn/data/attachment/common/cf/175955aqpmromrg7goookk.jpg" width="1000" border="0"></a></div><div class="bm bmw  flg cl">
+<div class="bm_h cl">
+<span class="o">
+<img id="category_34_img" src="static/image/common/collapsed_no.gif" title="收起/展开" alt="收起/展开" onclick="toggle_collapse('category_34');">
+</span>
+<h2><a href="http://www.rapidbbs.cn/forum.php?gid=34" style="color: #CC0000;">PPT提升区</a></h2>
+</div>
+<div id="category_34" class="bm_c" style="">
+<table cellspacing="0" cellpadding="0" class="fl_tb">
+<tbody><tr><td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-11-1.html"><img src="data/attachment/common/65/common_11_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-11-1.html">教程分享</a></dt>
+                                    <dd><p class="xg2">教程不一定是专业教材，一篇心得、一条经验、一个技巧，都能让我们的PPT技高一筹。</p></dd>
+                                    
+                                    
+<dd><em>主题: 3704</em>, <em>帖数: <span title="176097">17万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=293394&amp;goto=lastpost#lastpost" class="xi2">你可能没见过，这种PPT新技法， ...</a> <cite><span title="2022-12-1 12:48">3&nbsp;天前</span> <a href="http://home.rapidbbs.cn/space-username-%BA%A3%C0%EF%B5%C4%D0%DC.html">海里的熊</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-208-1.html"><img src="data/attachment/common/09/common_208_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-208-1.html" style="color: #000000;">演说及演讲</a></dt>
+                                    <dd><p class="xg2">学习、交流、研究演讲技术，共同提高进步。</p></dd>
+                                    
+                                    
+<dd><em>主题: 54</em>, <em>帖数: 2740</em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=66756&amp;goto=lastpost#lastpost" class="xi2">Simon_阿文的超牛震撼PPT教程《 ...</a> <cite>2022-5-27 08:49 <a href="http://home.rapidbbs.cn/space-username-ooxxooxxHHHH.html">ooxxooxxHHHH</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+<tr class="fl_row">
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-209-1.html"><img src="data/attachment/common/b1/common_209_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-209-1.html" style="color: #000000;">其他演示软件</a></dt>
+                                    <dd><p class="xg2">包括各种演示软件及插件</p></dd>
+                                    
+                                    
+<dd><em>主题: 1450</em>, <em>帖数: <span title="66783">6万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=75595&amp;goto=lastpost#lastpost" class="xi2">时钟走时</a> <cite>2022-11-15 10:02 <a href="http://home.rapidbbs.cn/space-username-%D0%A1%D6%ED%C3%D4%BA%FD.html">小猪迷糊</a></cite>
+</dd>
+</dl>
+</td>
+<td width="49.9%">&nbsp;</td></tr>
+</tbody></table>
+</div>
+</div><div class="bm a_c"><a href="https://www.123rf.com.cn/?utm_source=ruipu" target="_blank"><img src="http://www.rapidbbs.cn/data/attachment/common/cf/110830q4vvmmmb4q4iqkq4.jpg" alt="全球正版商业图库123RF" border="0"></a></div><div class="bm bmw  flg cl">
+<div class="bm_h cl">
+<span class="o">
+<img id="category_20_img" src="static/image/common/collapsed_no.gif" title="收起/展开" alt="收起/展开" onclick="toggle_collapse('category_20');">
+</span>
+<h2><a href="http://www.rapidbbs.cn/forum.php?gid=20" style="color: #CC0000;">锐普活动区</a></h2>
+</div>
+<div id="category_20" class="bm_c" style="">
+<table cellspacing="0" cellpadding="0" class="fl_tb">
+<tbody><tr><td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-22-1.html"><img src="data/attachment/common/b6/common_22_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-22-1.html">锐普PPT大赛专区</a></dt>
+                                    <dd><p class="xg2">锐普往届PPT大赛公告、投票及相关作品。未经允许不得发布主题贴。</p></dd>
+                                    
+                                    
+<dd><em>主题: 750</em>, <em>帖数: <span title="60873">6万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=6839&amp;goto=lastpost#lastpost" class="xi2">33号参赛作品【今天是你的生日- ...</a> <cite>2022-10-29 00:08 <a href="http://home.rapidbbs.cn/space-username-g126163.html">g126163</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-29-1.html"><img src="data/attachment/common/6e/common_29_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-29-1.html">其他PPT赛事</a></dt>
+                                    <dd><p class="xg2">锐普主办的其他赛事和锐普支持的相关PPT赛事</p></dd>
+                                    
+                                    
+<dd><em>主题: 992</em>, <em>帖数: <span title="35824">3万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=18819&amp;goto=lastpost#lastpost" class="xi2">【模板参选】凤凰卫视2009年PPT ...</a> <cite>2022-10-4 19:18 <a href="http://home.rapidbbs.cn/space-username-%C6%BD%B5%D8%C8%FD%B3%DF%C0%CB.html">平地三尺浪</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+</tbody></table>
+</div>
+</div><div class="bm bmw  flg cl">
+<div class="bm_h cl">
+<span class="o">
+<img id="category_192_img" src="static/image/common/collapsed_no.gif" title="收起/展开" alt="收起/展开" onclick="toggle_collapse('category_192');">
+</span>
+<h2><a href="http://www.rapidbbs.cn/forum.php?gid=192" style="color: #CC0000;">其他演示</a></h2>
+</div>
+<div id="category_192" class="bm_c" style="">
+<table cellspacing="0" cellpadding="0" class="fl_tb">
+<tbody><tr><td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-205-1.html"><img src="data/attachment/common/ea/common_205_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-205-1.html" style="color: #CC0000;">Office 365定制版</a></dt>
+                                    <dd><p class="xg2">锐普演界网专业定制版office365，提供关于Office365的解答和资源分享服务</p></dd>
+                                    
+                                    
+<dd><em>主题: 7</em>, <em>帖数: 250</em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=258678&amp;goto=lastpost#lastpost" class="xi2">微软Office全能竞技赛正式开启！ ...</a> <cite>2022-10-21 20:52 <a href="http://home.rapidbbs.cn/space-username-jade01.html">jade01</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-203-1.html"><img src="data/attachment/common/e2/common_203_icon.jpg" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-203-1.html" style="color: #CC0000;">keynote专区</a></dt>
+                                    <dd><p class="xg2">keynote,keynote模板,keynote作品,keynote教程,苹果演示,keynote下载</p></dd>
+                                    
+                                    
+<dd><em>主题: 228</em>, <em>帖数: 2138</em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=293449&amp;goto=lastpost#lastpost" class="xi2">【免费分享】国外顶级的keynote ...</a> <cite><span title="2022-12-1 21:56">3&nbsp;天前</span> <a href="http://home.rapidbbs.cn/space-username-youngcat7478.html">youngcat7478</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+<tr class="fl_row">
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-202-1.html"><img src="data/attachment/common/85/common_202_icon.jpg" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-202-1.html" style="color: #CC0000;">AE专区</a></dt>
+                                    <dd><p class="xg2">最全的AE作品，教程，插件，脚本下载，学习AE，你可以学到更多</p></dd>
+                                    
+                                    
+<dd><em>主题: 94</em>, <em>帖数: 2392</em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=291305&amp;goto=lastpost#lastpost" class="xi2">AK大神作品教学</a> <cite>2022-3-9 09:42 <a href="http://home.rapidbbs.cn/space-username-wuyugang88.html">wuyugang88</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-195-1.html"><img src="data/attachment/common/03/common_195_icon.jpg" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-195-1.html" style="color: #CC0000;">信息图表</a></dt>
+                                    <dd><p class="xg2">致力于信息可视化，让信息与图表完美结合，让抽象的数据变得直观美丽</p></dd>
+                                    
+                                    
+<dd><em>主题: 19</em>, <em>帖数: 242</em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=246847&amp;goto=lastpost#lastpost" class="xi2">连云港旅游攻略</a> <cite>2021-8-19 10:09 <a href="http://home.rapidbbs.cn/space-username-ddb38590.html">ddb38590</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+</tbody></table>
+</div>
+</div><div class="bm bmw  flg cl">
+<div class="bm_h cl">
+<span class="o">
+<img id="category_180_img" src="static/image/common/collapsed_no.gif" title="收起/展开" alt="收起/展开" onclick="toggle_collapse('category_180');">
+</span>
+<span class="y">分区版主: <a href="http://home.rapidbbs.cn/space-username-damaofeature.html" class="notabs" c="1" mid="card_9801">damaofeature</a></span><h2><a href="http://www.rapidbbs.cn/forum.php?gid=180" style="color: #CC0000;">锐普学院</a></h2>
+</div>
+<div id="category_180" class="bm_c" style="">
+<table cellspacing="0" cellpadding="0" class="fl_tb">
+<tbody><tr><td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-181-1.html"><img src="data/attachment/common/fc/common_181_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-181-1.html">你问我答</a></dt>
+                                    <dd><p class="xg2">寻找素材，技术问答，都来这里吧~赠人玫瑰，手有余香~</p></dd>
+                                    
+                                    
+<dd><em>主题: 6209</em>, <em>帖数: <span title="78493">7万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=294320&amp;goto=lastpost#lastpost" class="xi2">【咨询】关于制作PPT电子书</a> <cite>2022-8-11 00:19 <a href="http://home.rapidbbs.cn/space-username-13660572140.html">13660572140</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-146-1.html"><img src="data/attachment/common/a5/common_146_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-146-1.html">读书交流</a></dt>
+                                    <dd><p class="xg2">书籍是人类进步的阶梯，爱读书，爱分享，这里是爱书人的天地，提供最新的PPT书籍资讯与活动。</p></dd>
+                                    
+                                    
+<dd><em>主题: 521</em>, <em>帖数: <span title="26696">2万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=292342&amp;goto=lastpost#lastpost" class="xi2">收藏了5年的国外PPT模板网站，拿 ...</a> <cite>2022-11-8 22:55 <a href="http://home.rapidbbs.cn/space-username-jjxtech.com.html">jjxtech.com</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+</tbody></table>
+</div>
+</div><div class="bm bmw  flg cl">
+<div class="bm_h cl">
+<span class="o">
+<img id="category_182_img" src="static/image/common/collapsed_no.gif" title="收起/展开" alt="收起/展开" onclick="toggle_collapse('category_182');">
+</span>
+<span class="y">分区版主: <a href="http://home.rapidbbs.cn/space-username-%D0%E3%C5%DD%C5%C4%C9%E3.html" class="notabs" c="1" mid="card_7533">秀泡拍摄</a></span><h2><a href="http://www.rapidbbs.cn/forum.php?gid=182" style="color: #CC0000;">娱乐与服务</a></h2>
+</div>
+<div id="category_182" class="bm_c" style="">
+<table cellspacing="0" cellpadding="0" class="fl_tb">
+<tbody><tr><td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-183-1.html"><img src="data/attachment/common/ce/common_183_icon.jpg" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-183-1.html">休闲娱乐</a></dt>
+                                    <dd></dd>
+                                    
+                                    
+<dd><em>主题: 7945</em>, <em>帖数: <span title="177210">17万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=294344&amp;goto=lastpost#lastpost" class="xi2">马上注册13年了，各位好友，你们 ...</a> <cite><span title="2022-11-30 16:45">4&nbsp;天前</span> <a href="http://home.rapidbbs.cn/space-username-%B0%B2%D2%DDPPT.html">安逸PPT</a></cite>
+</dd>
+</dl>
+</td>
+<td class="fl_g" width="49.9%">
+<div class="fl_icn_g" style="width: 75px;">
+<a href="http://www.rapidbbs.cn/forum-184-1.html"><img src="data/attachment/common/6c/common_184_icon.png" align="left" alt=""></a></div>
+<dl style="margin-left: 75px;">
+<dt><a href="http://www.rapidbbs.cn/forum-184-1.html">论坛服务</a></dt>
+                                    <dd></dd>
+                                    
+                                    
+<dd><em>主题: 2336</em>, <em>帖数: <span title="56915">5万</span></em></dd><dd>
+<a href="http://www.rapidbbs.cn/forum.php?mod=redirect&amp;tid=289309&amp;goto=lastpost#lastpost" class="xi2">关于加强锐普论坛安全管理的通知</a> <cite>2017-7-9 14:08 <a href="http://home.rapidbbs.cn/space-username-%B3%C2%CE%F7PPT%B9%A4%D7%F7%CA%D2.html">陈西PPT工作室</a></cite>
+</dd>
+</dl>
+</td>
+</tr>
+</tbody></table>
+</div>
+</div>
+</div>
+
+<div class="wp mtn">
+<!--[diy=diy3]--><div id="diy3" class="area"></div><!--[/diy]-->
+</div>
+
+<div id="online" class="bm oll">
+<div class="bm_h">
+<span class="o"><a href="http://www.rapidbbs.cn/forum.php?showoldetails=yes#online" title="收起/展开"><img src="static/image/common/collapsed_yes.gif" alt="收起/展开"></a></span>
+<h3>
+<strong>
+在线会员
+</strong>
+<span class="xs1">- 总计 <strong>365</strong> 人在线
+- 最高记录是 <strong>35697</strong> 于 <strong>2019-5-7</strong>.</span>
+</h3>
+</div>
+</div>
+<div class="bm lk">
+<div id="category_lk" class="bm_c ptm">
+<div class="mbn cl">
+<a href="http://www.rapidesign.cn" target="_blank"><img src="http://img.rapidppt.com/bbs/201101/rapidesign.png" border="0" alt="锐普ppt设计"></a> <a href="http://www.rapidbbs.cn" target="_blank"><img src="http://img.rapidppt.com/bbs/201101/rapidbbslogo.gif" border="0" alt="锐普论坛"></a> <a href="http://www.rapidppt.com" target="_blank"><img src="http://img.rapidppt.com/bbs/201101/rapidshop.gif" border="0" alt="锐普商城"></a> <a href="http://www.yanj.cn/" target="_blank"><img src="http://www.rapidbbs.cn/data/attachment/forum/201508/12/115157mgwz3ge3z3a3t0g8.png" border="0" alt="演界网"></a> <a href="http://pptheaven.mvps.org/index.html" target="_blank"><img src="http://img.rapidppt.com/public/link/pptHeaven.jpg" border="0" alt="PowerPoint Heaven"></a> <a href="http://www.broadview.com.cn" target="_blank"><img src="http://img.rapidppt.com/public/link/broadview.gif" border="0" alt="电子工业出版社博文视点"></a> </div>
+<ul class="x mbm cl">
+<li><a href="https://www.aboutppt.com/" target="_blank" title="PPT网址导航">PPT网址导航</a></li><li><a href="http://www.51pptmoban.com/" target="_blank" title="51PPT模板网 ">51PPT模板网 </a></li><li><a href="https://www.islide.cc/" target="_blank" title="iSlide--PPT插件">iSlide--PPT插件</a></li><li><a href="http://www.1ppt.com/" target="_blank" title="第一PPT模板网">第一PPT模板网</a></li><li><a href="http://www.etthink.com" target="_blank" title="教育技术论坛">教育技术论坛</a></li><li><a href="http://www.pptbz.com" target="_blank" title="幻灯片模板下载">幻灯片模板下载</a></li><li><a href="http://www.pooban.com/" target="_blank" title="扑奔PPT">扑奔PPT</a></li><li><a href="http://www.zlcool.com/" target="_blank" title="资料库">资料库</a></li><li><a href="http://www.exceltip.net" target="_blank" title="Excel技巧网">Excel技巧网</a></li><li><a href="http://www.pptok.com/" target="_blank" title="PPT教程网">PPT教程网</a></li><li><a href="http://www.asing.com.cn" target="_blank" title="大行演示器">大行演示器</a></li><li><a href="http://www.pptjia.com" target="_blank" title="PPT模板">PPT模板</a></li><li><a href="http://www.pptfans.cn/" target="_blank" title="ppt教程">ppt教程</a></li><li><a href="http://www.ikeynote.cn" target="_blank" title="中国keynote论坛">中国keynote论坛</a></li><li><a href="http://www.maiziedu.com" target="_blank" title="Android培训">Android培训</a></li><li><a href="http://www.rapidesign.cn/service.html" target="_blank" title="PPT培训">PPT培训</a></li><li><a href="http://www.showpoint.cn" target="_blank" title="秀泡PPT">秀泡PPT</a></li><li><a href="http://study.163.com/course/courseMain.htm?courseId=1004081002" target="_blank" title="锐普网课">锐普网课</a></li><li><a href="http://www.ppt123.net" target="_blank" title="PPT下载">PPT下载</a></li><li><a href="http://www.iamxk.com" target="_blank" title="设计小咖">设计小咖</a></li></ul>
+</div>
+</div>
+
+
+			<script language="JavaScript" type="text/JavaScript">
+				function getCookie(objName){
+					var arrStr = document.cookie.split('; ');
+					for(var i = 0;i < arrStr.length;i ++){
+						var temp = arrStr[i].split('=');
+						if(temp[0] == objName) 
+						return unescape(temp[1]);
+					} 
+				}
+				var close_7ree = getCookie('isclose_7ree');
+				var timeoff_7ree = 12 ;
+				if(!close_7ree || !timeoff_7ree){
+					showWindow('popad_7ree', 'plugin.php?id=popad_7ree');
+				}				
+			</script>
+			
+			</div>
+
+</div>
+<script>fixed_top_nv();</script>	</div>
+<div class="wp a_f"><a href="https://study.163.com/course/courseMain.htm?courseId=1004081002&amp;share=2&amp;shareId=1019275944" target="_blank"><img src="http://www.rapidbbs.cn/data/attachment/common/cf/101611swy8i2ua9dnlh29l.jpg" height="200" width="1003" border="0"></a></div>
+
+<script type="text/javascript">var cookieLogin = Ajax("TEXT");cookieLogin.get("connect.php?mod=check&op=cookie", function() {});</script>
+
+    
+    
+    <div id="footer" class="cl">
+          <div id="ft" class="wp cl">
+        <div class="widget" style="text-align: right;">
+               <!-- 底部logo -->
+              <p class="ftlogo"><img src="template/jeavi_engine/style/ftlogo.png" alt="" border="0"></p>
+               <!-- 底部logo -->
+               <!-- 第三方图标 -->
+              <ul class="social-set cl">
+                <li><a href="http://weibo.com/rapidppt" class="social-weibo" target="_blank">weibo</a></li>
+                <li><a href="http://e.t.qq.com/rapidbbs" class="social-qqweibo" target="_blank">qqweibo</a></li>
+                <li><a href="http://page.renren.com/600039147" class="social-renren" target="_blank">renren</a></li>
+                <li><a href="http://site.douban.com/126312/ " class="social-douban" target="_blank">douban</a></li>
+             </ul>
+              <!-- 第三方图标 -->
+            </div>
+        <div class="widget-2 last widget">
+              <h4 class="widget-title">站点信息</h4>
+              
+             <p>
+<a href="http://wpa.qq.com/msgrd?V=3&amp;Uin=1379909865&amp;Site=锐普PPT论坛&amp;Menu=yes&amp;from=discuz" target="_blank" title="QQ"><img src="static/image/common/site_qq.jpg" alt="QQ"></a><span class="pipe">|</span><a href="http://www.rapidbbs.cn/forum.php?mod=misc&amp;action=showdarkroom">小黑屋</a><span class="pipe">|</span><a href="http://www.rapidbbs.cn/forum.php?mobile=yes">手机版</a><span class="pipe">|</span><a href="http://www.rapidbbs.cn/archiver/">Archiver</a><span class="pipe">|</span><strong><a href="http://www.rapidbbs.cn" target="_blank">锐普PPT论坛</a></strong>
+( <a href="https://beian.miit.gov.cn/" target="_blank">陕ICP备17007503号-3</a> )&nbsp;<a href="http://discuz.qq.com/service/security" target="_blank" title="防水墙保卫网站远离侵害"><img src="static/image/common/security.png"></a>&nbsp;&nbsp;<span id="tcss"></span><script type="text/javascript" src="http://tcss.qq.com/ping.js?v=1VERHASH" charset="utf-8"></script><script type="text/javascript" reload="1">pgvMain({"discuzParams":{"r2":"3133917","ui":0,"rt":"forum","md":"index","pn":1,"qq":"000"},"extraParams":""});</script><script src="http://s14.cnzz.com/stat.php?id=2031006&amp;web_id=2031006" language="JavaScript"></script>
+<script type="text/javascript">
+var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3F8ce220a27a153a07193e4ab714cc7fd0' type='text/javascript'%3E%3C/script%3E"));
+</script><script src=" http://hm.baidu.com/h.js?8ce220a27a153a07193e4ab714cc7fd0" type="text/javascript"></script>
+<!-- Baidu Button BEGIN -->
+<script type="text/javascript" id="bdshare_js" data="type=slide&amp;img=3&amp;pos=right&amp;uid=655141" src="http://bdimg.share.baidu.com/static/js/bds_s_v2.js?cdnversion=463913"></script>
+
+<script type="text/javascript">
+		var bds_config = {"bdTop":150, 'searchPic':0};
+		document.getElementById("bdshell_js").src = "http://bdimg.share.baidu.com/static/js/shell_v2.js?cdnversion=" + new Date().getHours();
+</script>
+<!-- Baidu Button END --></p>
+              
+
+              
+              <p>Powered by <a href="http://www.discuz.net" target="_blank">Discuz!</a> <em>X3.2</em> 
+            © 2001-2013 <a href="http://www.comsenz.com" target="_blank">Comsenz Inc.</a></p>
+            
+              <p class="xs0"> GMT+8, 2022-12-4 00:02 <span id="debuginfo">. This page is cached  at 00:02:39  .</span> </p>
+            </div>
+      </div>
+        </div><script src="home.php?mod=misc&amp;ac=sendmail&amp;rand=1670083359" type="text/javascript"></script>
+<script src="template/jeavi_engine/style/js/nav.js" type="text/javascript"></script><div id="scrolltop">
+<span hidefocus="true"><a title="返回顶部" onclick="window.scrollTo('0','0')" class="scrolltopa"><b>返回顶部</b></a></span>
+</div>
+<script type="text/javascript">_attachEvent(window, 'scroll', function () { showTopLink(); });checkBlind();</script>
+
+
+			<div id="discuz_tips" style="display:none;"></div>
+			<script type="text/javascript">
+				var tipsinfo = '3133917|X3.2|0.6||0||0|7|1670083359|04aa183da6c47878c5d5956d31345c34|2';
+			</script>
+			<script src="http://discuz.gtimg.cn/cloud/scripts/discuz_tips.js?v=1" type="text/javascript" charset="UTF-8"></script><script type="text/javascript">
+			if($('debuginfo')) {
+				$('debuginfo').innerHTML = '. This page is cached  at 00:02:39  .';
+			}
+			</script></body></html>
